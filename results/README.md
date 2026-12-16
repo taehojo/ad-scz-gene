@@ -1,6 +1,6 @@
 # Aggregate results
 
-These are summary-level outputs only; nothing here is individual-level. Each folder is written by the scripts listed. The tables and figures the files support are listed in `MANIFEST.tsv` and the main `README.md`.
+These are summary-level outputs only; nothing here is individual-level. Each folder is written by the scripts listed. The tables and figures the files support are listed in `MANIFEST.tsv` and the [reproducibility notes](../docs/REPRODUCIBILITY_NOTES.md).
 
 | Folder | Written by | Main files → manuscript |
 |---|---|---|
@@ -11,7 +11,7 @@ These are summary-level outputs only; nothing here is individual-level. Each fol
 | `magma/` | 09, 09e, 09h | `{AD,SCZ}_genes.genes.out.txt`, `{AD,SCZ}_gene_pval.tsv`, `shared_genes.tsv` (the 29 genes) → Table 2, Figure 2 |
 | `magma/shared_gene_analysis/` | 09b, 09g, 09h, 09i | `01_shared_genes_annotated.tsv`, `03_enrich_*.tsv` (Table S13), `gwas_catalog_novelty_TIERED_2026-07-04.tsv` (Table 2 tiers, Table S6), `29gene_hypergeometric_enrichment.tsv`, `block_permutation_enrichment_1M.tsv` |
 | `magma/shared_gene_analysis_nomhc/` | 09b2 | MHC-excluded over-representation results |
-| `magma/geneset_competitive/` | 09f | MAGMA competitive gene-set results → Table S13. The KEGG gene-set file that 09f builds is not redistributed (see the main `README.md`) |
+| `magma/geneset_competitive/` | 09f | MAGMA competitive gene-set results → Table S13. The KEGG gene-set file that 09f builds is not redistributed (see the [reproducibility notes](../docs/REPRODUCIBILITY_NOTES.md)) |
 | `magma/wightman_sensitivity/` | 09j | Wightman 2021 MAGMA results and summary |
 | `susie_coloc/` | 06, 06e, 06f | `coloc_AD_loci.tsv`, `coloc_SCZ_loci.tsv` (coloc.abf at every lead-SNP locus), `coloc_H4_candidates.tsv` (PP.H4 > 0.5) and `coloc_scan_locus_status.tsv` (outcome of every lead SNP) → Table 3; `coloc_susie_*.tsv` (coloc.susie and SuSiE credible sets) and `susie_ld_diagnostic.tsv` → §3.5, Table S15 |
 | `coloc/` | 13a, 13g, 13h | `coloc_results_CANONICAL.tsv` (gene-centered windows at ACE and chr17q21.31) → §3.5; `coloc_17q21_window_sensitivity_FIXED.tsv` (window widths) and `coloc_wightman_sensitivity_17q21.tsv` (Wightman 2021 AD GWAS) → Table S15 |
@@ -29,7 +29,7 @@ These are summary-level outputs only; nothing here is individual-level. Each fol
 
 ## Status after the R1 code corrections (2026-12-15)
 
-The corrections are described in the main `README.md`. Every result file written by a corrected script has been regenerated with the corrected code, with the one exception given at the end of this section. The console output of the reruns is in `logs/R1_rerun/`.
+The corrections are described in the [reproducibility notes](../docs/REPRODUCIBILITY_NOTES.md). Every result file written by a corrected script has been regenerated with the corrected code, with the one exception given at the end of this section. The console output of the reruns is in `logs/R1_rerun/`.
 
 **Regenerated with the corrected code**
 
