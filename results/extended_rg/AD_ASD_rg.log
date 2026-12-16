@@ -1,0 +1,64 @@
+*********************************************************************
+* LD Score Regression (LDSC)
+* Version 3.0.1
+* (C) 2014-2019 Brendan Bulik-Sullivan and Hilary Finucane
+* Broad Institute of MIT and Harvard / MIT Department of Mathematics
+* GNU General Public License v3
+*********************************************************************
+Call: 
+./ldsc.py \
+--out C:\AD_Schizo\results\extended_rg\AD_ASD_rg \
+--rg C:\AD_Schizo\data\processed\AD_munged.sumstats.gz,C:\AD_Schizo\data\external_munged\ASD.sumstats.gz \
+--ref-ld-chr C:\AD_Schizo\reference\eur_w_ld_chr/ \
+--w-ld-chr C:\AD_Schizo\reference\eur_w_ld_chr/ \
+--no-intercept  
+
+Beginning analysis at Tue Jun 16 13:58:54 2026
+Reading summary statistics from C:\AD_Schizo\data\processed\AD_munged.sumstats.gz ...
+Read summary statistics for 1199311 SNPs.
+Reading reference panel LD Score from C:\AD_Schizo\reference\eur_w_ld_chr/[1-22] ... (ldscore_fromlist)
+Read reference panel LD Scores for 1290028 SNPs.
+Removing partitioned LD Scores with zero variance.
+Reading regression weight LD Score from C:\AD_Schizo\reference\eur_w_ld_chr/[1-22] ... (ldscore_fromlist)
+Read regression weight LD Scores for 1290028 SNPs.
+After merging with reference panel LD, 1169881 SNPs remain.
+After merging with regression SNP LD, 1169881 SNPs remain.
+Computing rg for phenotype 2/2
+Reading summary statistics from C:\AD_Schizo\data\external_munged\ASD.sumstats.gz ...
+Read summary statistics for 1217311 SNPs.
+After merging with summary statistics, 1169881 SNPs remain.
+1142796 SNPs with valid alleles.
+
+Heritability of phenotype 1
+---------------------------
+Total Observed scale h2: 0.0303 (0.002)
+Lambda GC: 1.2038
+Mean Chi^2: 1.2767
+Intercept: constrained to 1
+
+Heritability of phenotype 2/2
+-----------------------------
+Total Observed scale h2: 0.2016 (0.0098)
+Lambda GC: 1.1619
+Mean Chi^2: 1.1854
+Intercept: constrained to 1
+
+Genetic Covariance
+------------------
+Total Observed scale gencov: -0.0019 (0.0022)
+Mean z1*z2: -0.0013
+Intercept: constrained to 0
+
+Genetic Correlation
+-------------------
+Genetic Correlation: -0.0243 (0.0284)
+Z-score: -0.8557
+P: 0.3922
+
+
+Summary of Genetic Correlation Results
+                                               p1                                                p2      rg     se       z      p  h2_obs  h2_obs_se  h2_int h2_int_se  gcov_int gcov_int_se
+C:\AD_Schizo\data\processed\AD_munged.sumstats.gz C:\AD_Schizo\data\external_munged\ASD.sumstats.gz -0.0243 0.0284 -0.8557 0.3922  0.2016     0.0098       1        NA         0          NA
+
+Analysis finished at Tue Jun 16 13:59:04 2026
+Total time elapsed: 9.61s

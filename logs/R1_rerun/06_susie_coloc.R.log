@@ -1,0 +1,1404 @@
+This is coloc version 5.2.3
+=== [06] SuSiE-coloc start: 2026-12-15 16:48:34 ===
+[1/5] Loading sumstats and bim for CHR/BP annotation...
+  BIM SNPs: 9997231 
+   AD SNPs after CHR/BP merge: 9185706 
+   SCZ SNPs after CHR/BP merge: 7016209 
+[2/5] Defining genome-wide significant loci (P < 5e-8)...
+  Loci (plink LD r2< 0.001 ): 63 
+  Loci (plink LD r2< 0.001 ): 155 
+  AD: 3260 rsIDs on more than one row (6521 rows); for 3258 the row with the panel's alleles was kept, 2 rsIDs were removed (no row or several rows matched); 3263 rows removed
+  SCZ: no rsID occurs more than once
+[3/5] Running coloc.abf at AD loci vs SCZ...
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.12e-03  9.31e-01  7.79e-05  3.42e-02  3.23e-02 
+[1] "PP abf for shared variant: 3.23%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.001880  0.825000  0.000069  0.030200  0.143000 
+[1] "PP abf for shared variant: 14.3%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 7.95e-28  2.16e-01  2.88e-27  7.83e-01  1.25e-03 
+[1] "PP abf for shared variant: 0.125%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 7.91e-28  2.15e-01  2.87e-27  7.79e-01  6.23e-03 
+[1] "PP abf for shared variant: 0.623%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+   0.1940    0.6700    0.0246    0.0848    0.0259 
+[1] "PP abf for shared variant: 2.59%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+   0.1760    0.6070    0.0223    0.0768    0.1170 
+[1] "PP abf for shared variant: 11.7%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.01e-82  8.97e-01  1.09e-83  9.71e-02  6.23e-03 
+[1] "PP abf for shared variant: 0.623%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 9.83e-83  8.75e-01  1.06e-83  9.47e-02  3.04e-02 
+[1] "PP abf for shared variant: 3.04%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.69e-22  9.27e-12  1.83e-11  1.00e+00  1.63e-12 
+[1] "PP abf for shared variant: 1.63e-10%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.69e-22  9.27e-12  1.83e-11  1.00e+00  8.14e-12 
+[1] "PP abf for shared variant: 8.14e-10%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.007030  0.875000  0.000577  0.071800  0.045400 
+[1] "PP abf for shared variant: 4.54%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.005950  0.741000  0.000488  0.060800  0.192000 
+[1] "PP abf for shared variant: 19.2%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 7.95e-05  1.77e-02  4.39e-03  9.77e-01  6.84e-04 
+[1] "PP abf for shared variant: 0.0684%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 7.93e-05  1.76e-02  4.38e-03  9.74e-01  3.41e-03 
+[1] "PP abf for shared variant: 0.341%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.51e-08  8.50e-01  3.11e-09  7.52e-02  7.50e-02 
+[1] "PP abf for shared variant: 7.5%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.70e-08  6.54e-01  2.39e-09  5.78e-02  2.88e-01 
+[1] "PP abf for shared variant: 28.8%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.40e-08  9.32e-01  1.53e-09  5.95e-02  8.61e-03 
+[1] "PP abf for shared variant: 0.861%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.32e-08  9.01e-01  1.48e-09  5.76e-02  4.16e-02 
+[1] "PP abf for shared variant: 4.16%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.50e-06  8.80e-01  1.94e-07  1.14e-01  6.42e-03 
+[1] "PP abf for shared variant: 0.642%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.46e-06  8.58e-01  1.89e-07  1.11e-01  3.13e-02 
+[1] "PP abf for shared variant: 3.13%"
+  Skipping MHC locus ( chr6 : 32099163 - 33099163 )
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.46e-13  1.85e-01  1.07e-12  8.04e-01  1.15e-02 
+[1] "PP abf for shared variant: 1.15%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.35e-13  1.77e-01  1.02e-12  7.68e-01  5.50e-02 
+[1] "PP abf for shared variant: 5.5%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.46e-13  1.85e-01  1.07e-12  8.04e-01  1.15e-02 
+[1] "PP abf for shared variant: 1.15%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.35e-13  1.77e-01  1.02e-12  7.68e-01  5.50e-02 
+[1] "PP abf for shared variant: 5.5%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.46e-13  1.85e-01  1.07e-12  8.04e-01  1.15e-02 
+[1] "PP abf for shared variant: 1.15%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.35e-13  1.77e-01  1.02e-12  7.68e-01  5.50e-02 
+[1] "PP abf for shared variant: 5.5%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.50e-07  9.46e-01  7.69e-09  4.86e-02  4.95e-03 
+[1] "PP abf for shared variant: 0.495%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.47e-07  9.28e-01  7.54e-09  4.77e-02  2.43e-02 
+[1] "PP abf for shared variant: 2.43%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.00217   0.26600   0.00488   0.59900   0.12800 
+[1] "PP abf for shared variant: 12.8%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.00143   0.17600   0.00323   0.39600   0.42300 
+[1] "PP abf for shared variant: 42.3%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.002970  0.872000  0.000336  0.098600  0.026000 
+[1] "PP abf for shared variant: 2.6%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.002690  0.790000  0.000304  0.089300  0.118000 
+[1] "PP abf for shared variant: 11.8%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 9.36e-04  9.02e-01  9.31e-05  8.97e-02  7.12e-03 
+[1] "PP abf for shared variant: 0.712%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 9.10e-04  8.77e-01  9.05e-05  8.72e-02  3.46e-02 
+[1] "PP abf for shared variant: 3.46%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.92e-13  6.03e-02  4.55e-12  9.39e-01  6.21e-04 
+[1] "PP abf for shared variant: 0.0621%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.92e-13  6.02e-02  4.54e-12  9.37e-01  3.10e-03 
+[1] "PP abf for shared variant: 0.31%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.36e-06  7.97e-01  3.34e-07  1.96e-01  6.62e-03 
+[1] "PP abf for shared variant: 0.662%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.32e-06  7.77e-01  3.26e-07  1.91e-01  3.22e-02 
+[1] "PP abf for shared variant: 3.22%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.004080  0.895000  0.000415  0.090900  0.009190 
+[1] "PP abf for shared variant: 0.919%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.00394   0.86400   0.00040   0.08770   0.04430 
+[1] "PP abf for shared variant: 4.43%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 5.12e-34  5.01e-07  1.02e-27  1.00e+00  1.67e-08 
+[1] "PP abf for shared variant: 1.67e-06%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 5.12e-34  5.01e-07  1.02e-27  1.00e+00  8.35e-08 
+[1] "PP abf for shared variant: 8.35e-06%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 5.12e-34  5.01e-07  1.02e-27  1.00e+00  1.67e-08 
+[1] "PP abf for shared variant: 1.67e-06%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 5.12e-34  5.01e-07  1.02e-27  1.00e+00  8.35e-08 
+[1] "PP abf for shared variant: 8.35e-06%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.34e-04  9.39e-01  1.98e-05  5.58e-02  4.49e-03 
+[1] "PP abf for shared variant: 0.449%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.28e-04  9.23e-01  1.95e-05  5.49e-02  2.21e-02 
+[1] "PP abf for shared variant: 2.21%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.006460  0.930000  0.000309  0.044500  0.018700 
+[1] "PP abf for shared variant: 1.87%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.006010  0.865000  0.000287  0.041400  0.086900 
+[1] "PP abf for shared variant: 8.69%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 8.69e-06  7.18e-04  1.20e-02  9.87e-01  7.65e-05 
+[1] "PP abf for shared variant: 0.00765%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 8.69e-06  7.18e-04  1.19e-02  9.87e-01  3.83e-04 
+[1] "PP abf for shared variant: 0.0383%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.01480   0.85600   0.00128   0.07370   0.05450 
+[1] "PP abf for shared variant: 5.45%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.01220   0.70200   0.00105   0.06050   0.22400 
+[1] "PP abf for shared variant: 22.4%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 5.16e-06  7.60e-01  1.59e-06  2.35e-01  5.68e-03 
+[1] "PP abf for shared variant: 0.568%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 5.04e-06  7.43e-01  1.56e-06  2.29e-01  2.78e-02 
+[1] "PP abf for shared variant: 2.78%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.000449  0.137000  0.002800  0.853000  0.006430 
+[1] "PP abf for shared variant: 0.643%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.000438  0.133000  0.002730  0.832000  0.031400 
+[1] "PP abf for shared variant: 3.14%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.30e-09  5.95e-01  1.54e-09  3.98e-01  6.74e-03 
+[1] "PP abf for shared variant: 0.674%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.24e-09  5.80e-01  1.50e-09  3.87e-01  3.28e-02 
+[1] "PP abf for shared variant: 3.28%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 6.68e-13  2.91e-07  2.29e-06  1.00e+00  7.70e-08 
+[1] "PP abf for shared variant: 7.7e-06%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 6.68e-13  2.91e-07  2.29e-06  1.00e+00  3.85e-07 
+[1] "PP abf for shared variant: 3.85e-05%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.98e-18  9.10e-01  3.75e-19  8.56e-02  4.13e-03 
+[1] "PP abf for shared variant: 0.413%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.92e-18  8.95e-01  3.69e-19  8.42e-02  2.03e-02 
+[1] "PP abf for shared variant: 2.03%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 5.99e-30  8.22e-01  1.14e-30  1.56e-01  2.21e-02 
+[1] "PP abf for shared variant: 2.21%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 5.50e-30  7.55e-01  1.04e-30  1.43e-01  1.01e-01 
+[1] "PP abf for shared variant: 10.1%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.30e-08  9.29e-01  6.47e-10  4.60e-02  2.54e-02 
+[1] "PP abf for shared variant: 2.54%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.18e-08  8.43e-01  5.87e-10  4.18e-02  1.15e-01 
+[1] "PP abf for shared variant: 11.5%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.30e-08  9.23e-01  7.21e-10  5.13e-02  2.52e-02 
+[1] "PP abf for shared variant: 2.52%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.18e-08  8.39e-01  6.55e-10  4.66e-02  1.15e-01 
+[1] "PP abf for shared variant: 11.5%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+   0.0109    0.7540    0.0019    0.1310    0.1020 
+[1] "PP abf for shared variant: 10.2%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.00776   0.53600   0.00135   0.09340   0.36100 
+[1] "PP abf for shared variant: 36.1%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.22e-04  8.43e-01  2.18e-05  1.51e-01  6.43e-03 
+[1] "PP abf for shared variant: 0.643%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.19e-04  8.22e-01  2.12e-05  1.47e-01  3.13e-02 
+[1] "PP abf for shared variant: 3.13%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.62e-09  9.06e-01  3.56e-10  8.91e-02  4.59e-03 
+[1] "PP abf for shared variant: 0.459%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.56e-09  8.90e-01  3.50e-10  8.75e-02  2.25e-02 
+[1] "PP abf for shared variant: 2.25%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 9.91e-01  5.10e-03  4.19e-03  2.14e-05  1.83e-04 
+[1] "PP abf for shared variant: 0.0183%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 9.90e-01  5.09e-03  4.18e-03  2.13e-05  9.16e-04 
+[1] "PP abf for shared variant: 0.0916%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.03490   0.75600   0.00852   0.18500   0.01550 
+[1] "PP abf for shared variant: 1.55%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.03290   0.71200   0.00803   0.17400   0.07310 
+[1] "PP abf for shared variant: 7.31%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.57e-07  8.35e-01  4.41e-08  1.43e-01  2.25e-02 
+[1] "PP abf for shared variant: 2.25%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.36e-07  7.66e-01  4.04e-08  1.31e-01  1.03e-01 
+[1] "PP abf for shared variant: 10.3%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.17e-15  1.34e-09  1.42e-06  4.58e-01  5.42e-01 
+[1] "PP abf for shared variant: 54.2%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.32e-15  4.24e-10  4.49e-07  1.44e-01  8.56e-01 
+[1] "PP abf for shared variant: 85.6%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.87e-06  9.21e-01  1.50e-07  7.39e-02  5.08e-03 
+[1] "PP abf for shared variant: 0.508%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.84e-06  9.03e-01  1.47e-07  7.25e-02  2.49e-02 
+[1] "PP abf for shared variant: 2.49%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.72e-06  8.47e-01  3.02e-07  1.48e-01  4.67e-03 
+[1] "PP abf for shared variant: 0.467%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.69e-06  8.31e-01  2.96e-07  1.46e-01  2.29e-02 
+[1] "PP abf for shared variant: 2.29%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.45e-08  5.67e-02  2.41e-07  9.43e-01  3.72e-04 
+[1] "PP abf for shared variant: 0.0372%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.45e-08  5.66e-02  2.41e-07  9.42e-01  1.86e-03 
+[1] "PP abf for shared variant: 0.186%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.65e-11  1.03e-06  2.85e-06  1.10e-01  8.90e-01 
+[1] "PP abf for shared variant: 89%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 5.82e-12  2.26e-07  6.26e-07  2.42e-02  9.76e-01 
+[1] "PP abf for shared variant: 97.6%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.00755   0.42000   0.01010   0.55900   0.00292 
+[1] "PP abf for shared variant: 0.292%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.00746   0.41500   0.00994   0.55300   0.01440 
+[1] "PP abf for shared variant: 1.44%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 7.75e-13  3.96e-03  2.20e-12  1.03e-02  9.86e-01 
+[1] "PP abf for shared variant: 98.6%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.57e-13  8.02e-04  4.45e-13  2.08e-03  9.97e-01 
+[1] "PP abf for shared variant: 99.7%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.46e-23  8.76e-01  3.36e-24  1.19e-01  4.74e-03 
+[1] "PP abf for shared variant: 0.474%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.42e-23  8.60e-01  3.30e-24  1.17e-01  2.33e-02 
+[1] "PP abf for shared variant: 2.33%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.000395  0.235000  0.001280  0.760000  0.003440 
+[1] "PP abf for shared variant: 0.344%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.00039   0.23200   0.00126   0.75000   0.01700 
+[1] "PP abf for shared variant: 1.7%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.02e-24  9.41e-01  5.19e-26  4.77e-02  1.16e-02 
+[1] "PP abf for shared variant: 1.16%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 9.77e-25  8.99e-01  4.96e-26  4.56e-02  5.55e-02 
+[1] "PP abf for shared variant: 5.55%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.42e-105  9.28e-01 7.44e-107  4.86e-02  2.35e-02 
+[1] "PP abf for shared variant: 2.35%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.30e-105  8.48e-01 6.80e-107  4.44e-02  1.08e-01 
+[1] "PP abf for shared variant: 10.8%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.42e-105  9.32e-01 6.86e-107  4.48e-02  2.36e-02 
+[1] "PP abf for shared variant: 2.36%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.30e-105  8.51e-01 6.27e-107  4.10e-02  1.08e-01 
+[1] "PP abf for shared variant: 10.8%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.43e-105  9.32e-01 6.83e-107  4.46e-02  2.36e-02 
+[1] "PP abf for shared variant: 2.36%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.30e-105  8.51e-01 6.24e-107  4.08e-02  1.08e-01 
+[1] "PP abf for shared variant: 10.8%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.43e-105  9.33e-01 6.63e-107  4.34e-02  2.37e-02 
+[1] "PP abf for shared variant: 2.37%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.30e-105  8.52e-01 6.06e-107  3.96e-02  1.08e-01 
+[1] "PP abf for shared variant: 10.8%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.43e-105  9.33e-01 6.70e-107  4.38e-02  2.37e-02 
+[1] "PP abf for shared variant: 2.37%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.30e-105  8.52e-01 6.12e-107  4.00e-02  1.08e-01 
+[1] "PP abf for shared variant: 10.8%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.43e-105  9.33e-01 6.63e-107  4.33e-02  2.37e-02 
+[1] "PP abf for shared variant: 2.37%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.30e-105  8.52e-01 6.06e-107  3.96e-02  1.08e-01 
+[1] "PP abf for shared variant: 10.8%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.43e-105  9.32e-01 6.77e-107  4.42e-02  2.36e-02 
+[1] "PP abf for shared variant: 2.36%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.30e-105  8.52e-01 6.18e-107  4.04e-02  1.08e-01 
+[1] "PP abf for shared variant: 10.8%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.42e-105  9.31e-01 6.91e-107  4.52e-02  2.36e-02 
+[1] "PP abf for shared variant: 2.36%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.30e-105  8.51e-01 6.31e-107  4.13e-02  1.08e-01 
+[1] "PP abf for shared variant: 10.8%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.42e-105  9.31e-01 6.96e-107  4.55e-02  2.36e-02 
+[1] "PP abf for shared variant: 2.36%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.30e-105  8.51e-01 6.36e-107  4.15e-02  1.08e-01 
+[1] "PP abf for shared variant: 10.8%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.49e-10  8.23e-01  1.13e-11  6.23e-02  1.15e-01 
+[1] "PP abf for shared variant: 11.5%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.02e-10  5.63e-01  7.73e-12  4.27e-02  3.94e-01 
+[1] "PP abf for shared variant: 39.4%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.90e-04  8.63e-01  5.68e-05  1.26e-01  1.13e-02 
+[1] "PP abf for shared variant: 1.13%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.73e-04  8.25e-01  5.43e-05  1.20e-01  5.42e-02 
+[1] "PP abf for shared variant: 5.42%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.001830  0.868000  0.000265  0.125000  0.004480 
+[1] "PP abf for shared variant: 0.448%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.00180   0.85300   0.00026   0.12300   0.02200 
+[1] "PP abf for shared variant: 2.2%"
+  AD loci tested: 62 
+  H4 (shared causal, PP > 0.8 ): 2 
+  H3 (independent signals, PP > 0.8 ): 12 
+  H4 loci:
+   lead_snp   chr         H3        H4
+     <char> <int>      <num>     <num>
+1: rs382362    17 0.11014350 0.8898526
+2:   rs4292    17 0.01027488 0.9857616
+There were 50 or more warnings (use warnings() to see the first 50)
+[4/5] Running coloc.abf at SCZ loci vs AD...
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.80e-06  1.08e-07  9.65e-01  2.75e-02  7.05e-03 
+[1] "PP abf for shared variant: 0.705%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.70e-06  1.05e-07  9.39e-01  2.67e-02  3.43e-02 
+[1] "PP abf for shared variant: 3.43%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.001200  0.000128  0.713000  0.075500  0.211000 
+[1] "PP abf for shared variant: 21.1%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 6.53e-04  6.93e-05  3.87e-01  4.10e-02  5.72e-01 
+[1] "PP abf for shared variant: 57.2%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.002150  0.000747  0.735000  0.255000  0.007020 
+[1] "PP abf for shared variant: 0.702%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.002090  0.000726  0.715000  0.248000  0.034200 
+[1] "PP abf for shared variant: 3.42%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.08e-06  1.97e-07  8.97e-01  5.74e-02  4.52e-02 
+[1] "PP abf for shared variant: 4.52%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.61e-06  1.67e-07  7.60e-01  4.86e-02  1.91e-01 
+[1] "PP abf for shared variant: 19.1%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.22e-06  9.00e-08  9.27e-01  6.82e-02  4.46e-03 
+[1] "PP abf for shared variant: 0.446%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.20e-06  8.84e-08  9.11e-01  6.70e-02  2.19e-02 
+[1] "PP abf for shared variant: 2.19%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.005010  0.000309  0.932000  0.057500  0.005530 
+[1] "PP abf for shared variant: 0.553%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.004900  0.000303  0.911000  0.056300  0.027100 
+[1] "PP abf for shared variant: 2.71%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.70e-13  1.22e-14  9.70e-01  2.52e-02  4.32e-03 
+[1] "PP abf for shared variant: 0.432%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.62e-13  1.20e-14  9.54e-01  2.48e-02  2.12e-02 
+[1] "PP abf for shared variant: 2.12%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.07e-06  7.52e-08  9.30e-01  6.52e-02  5.17e-03 
+[1] "PP abf for shared variant: 0.517%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.05e-06  7.37e-08  9.11e-01  6.39e-02  2.53e-02 
+[1] "PP abf for shared variant: 2.53%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.66e-15  1.04e-16  9.37e-01  5.85e-02  4.95e-03 
+[1] "PP abf for shared variant: 0.495%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.63e-15  1.02e-16  9.18e-01  5.73e-02  2.43e-02 
+[1] "PP abf for shared variant: 2.43%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.97e-04  6.91e-06  9.47e-01  3.32e-02  1.98e-02 
+[1] "PP abf for shared variant: 1.98%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.82e-04  6.40e-06  8.77e-01  3.08e-02  9.19e-02 
+[1] "PP abf for shared variant: 9.19%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 7.85e-07  2.18e-07  5.71e-01  1.58e-01  2.71e-01 
+[1] "PP abf for shared variant: 27.1%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.77e-07  1.05e-07  2.74e-01  7.59e-02  6.50e-01 
+[1] "PP abf for shared variant: 65%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.14e-04  1.61e-05  9.46e-01  4.83e-02  5.83e-03 
+[1] "PP abf for shared variant: 0.583%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.07e-04  1.57e-05  9.24e-01  4.72e-02  2.85e-02 
+[1] "PP abf for shared variant: 2.85%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.05e-06  5.33e-08  9.45e-01  4.80e-02  6.98e-03 
+[1] "PP abf for shared variant: 0.698%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.02e-06  5.18e-08  9.19e-01  4.67e-02  3.39e-02 
+[1] "PP abf for shared variant: 3.39%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.98e-06  1.89e-07  9.06e-01  8.65e-02  7.77e-03 
+[1] "PP abf for shared variant: 0.777%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.92e-06  1.83e-07  8.78e-01  8.39e-02  3.77e-02 
+[1] "PP abf for shared variant: 3.77%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.00275   0.00107   0.68400   0.26600   0.04700 
+[1] "PP abf for shared variant: 4.7%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.00232   0.00090   0.57500   0.22400   0.19800 
+[1] "PP abf for shared variant: 19.8%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.06e-05  4.31e-07  9.41e-01  3.83e-02  2.04e-02 
+[1] "PP abf for shared variant: 2.04%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 9.79e-06  3.98e-07  8.70e-01  3.54e-02  9.43e-02 
+[1] "PP abf for shared variant: 9.43%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.000149  0.000860  0.148000  0.849000  0.002580 
+[1] "PP abf for shared variant: 0.258%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.000148  0.000851  0.146000  0.840000  0.012800 
+[1] "PP abf for shared variant: 1.28%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.56e-10  1.88e-11  8.87e-01  1.07e-01  6.41e-03 
+[1] "PP abf for shared variant: 0.641%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.52e-10  1.83e-11  8.65e-01  1.04e-01  3.13e-02 
+[1] "PP abf for shared variant: 3.13%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.93e-04  5.38e-06  9.67e-01  2.69e-02  5.68e-03 
+[1] "PP abf for shared variant: 0.568%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.89e-04  5.26e-06  9.46e-01  2.63e-02  2.77e-02 
+[1] "PP abf for shared variant: 2.77%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.00542   0.00028   0.94100   0.04860   0.00486 
+[1] "PP abf for shared variant: 0.486%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.005320  0.000275  0.923000  0.047600  0.023800 
+[1] "PP abf for shared variant: 2.38%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.38e-03  4.54e-05  2.81e-01  3.06e-03  7.13e-01 
+[1] "PP abf for shared variant: 71.3%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 8.77e-04  1.18e-05  7.29e-02  7.96e-04  9.25e-01 
+[1] "PP abf for shared variant: 92.5%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 5.21e-06  1.53e-07  9.47e-01  2.77e-02  2.54e-02 
+[1] "PP abf for shared variant: 2.54%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.73e-06  1.39e-07  8.60e-01  2.52e-02  1.15e-01 
+[1] "PP abf for shared variant: 11.5%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.002180  0.000618  0.774000  0.220000  0.003680 
+[1] "PP abf for shared variant: 0.368%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.002140  0.000609  0.762000  0.217000  0.018200 
+[1] "PP abf for shared variant: 1.82%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.003000  0.000404  0.875000  0.118000  0.003660 
+[1] "PP abf for shared variant: 0.366%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.002950  0.000398  0.862000  0.116000  0.018100 
+[1] "PP abf for shared variant: 1.81%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.000675  0.000037  0.941000  0.051600  0.006490 
+[1] "PP abf for shared variant: 0.649%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 6.58e-04  3.61e-05  9.17e-01  5.03e-02  3.16e-02 
+[1] "PP abf for shared variant: 3.16%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.64e-04  8.73e-06  9.64e-01  3.18e-02  4.12e-03 
+[1] "PP abf for shared variant: 0.412%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.60e-04  8.59e-06  9.48e-01  3.13e-02  2.03e-02 
+[1] "PP abf for shared variant: 2.03%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.89e-08  3.97e-10  9.70e-01  2.04e-02  9.66e-03 
+[1] "PP abf for shared variant: 0.966%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.82e-08  3.82e-10  9.34e-01  1.96e-02  4.65e-02 
+[1] "PP abf for shared variant: 4.65%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.73e-10  8.09e-12  9.75e-01  2.11e-02  4.22e-03 
+[1] "PP abf for shared variant: 0.422%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.67e-10  7.96e-12  9.58e-01  2.08e-02  2.07e-02 
+[1] "PP abf for shared variant: 2.07%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.45e-09  1.19e-10  9.48e-01  4.60e-02  6.39e-03 
+[1] "PP abf for shared variant: 0.639%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.39e-09  1.16e-10  9.24e-01  4.48e-02  3.12e-02 
+[1] "PP abf for shared variant: 3.12%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.018100  0.000981  0.919000  0.049700  0.012200 
+[1] "PP abf for shared variant: 1.22%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.017300  0.000935  0.876000  0.047400  0.058300 
+[1] "PP abf for shared variant: 5.83%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.69e-22  9.27e-12  1.83e-11  1.00e+00  1.63e-12 
+[1] "PP abf for shared variant: 1.63e-10%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.69e-22  9.27e-12  1.83e-11  1.00e+00  8.14e-12 
+[1] "PP abf for shared variant: 8.14e-10%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 7.11e-06  6.20e-07  9.14e-01  7.98e-02  5.74e-03 
+[1] "PP abf for shared variant: 0.574%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 6.95e-06  6.06e-07  8.94e-01  7.80e-02  2.81e-02 
+[1] "PP abf for shared variant: 2.81%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.01e-05  3.10e-06  9.03e-01  9.32e-02  3.92e-03 
+[1] "PP abf for shared variant: 0.392%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.96e-05  3.06e-06  8.89e-01  9.17e-02  1.93e-02 
+[1] "PP abf for shared variant: 1.93%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.33e-05  1.53e-06  9.61e-01  3.40e-02  4.55e-03 
+[1] "PP abf for shared variant: 0.455%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.25e-05  1.50e-06  9.44e-01  3.34e-02  2.23e-02 
+[1] "PP abf for shared variant: 2.23%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.003170  0.000237  0.922000  0.068700  0.005780 
+[1] "PP abf for shared variant: 0.578%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.003100  0.000231  0.901000  0.067200  0.028200 
+[1] "PP abf for shared variant: 2.82%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.00e-07  2.99e-06  1.13e-01  8.39e-01  4.80e-02 
+[1] "PP abf for shared variant: 4.8%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.36e-07  2.51e-06  9.44e-02  7.04e-01  2.01e-01 
+[1] "PP abf for shared variant: 20.1%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.02e-13  2.88e-15  9.67e-01  2.74e-02  5.13e-03 
+[1] "PP abf for shared variant: 0.513%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 9.98e-14  2.83e-15  9.48e-01  2.68e-02  2.51e-02 
+[1] "PP abf for shared variant: 2.51%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.22e-05  4.67e-07  9.56e-01  3.66e-02  7.67e-03 
+[1] "PP abf for shared variant: 0.767%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.18e-05  4.53e-07  9.27e-01  3.55e-02  3.72e-02 
+[1] "PP abf for shared variant: 3.72%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.002090  0.000197  0.906000  0.085400  0.006240 
+[1] "PP abf for shared variant: 0.624%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.002040  0.000192  0.884000  0.083300  0.030400 
+[1] "PP abf for shared variant: 3.04%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.01740   0.00192   0.87600   0.09640   0.00784 
+[1] "PP abf for shared variant: 0.784%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.01690   0.00186   0.85000   0.09350   0.03800 
+[1] "PP abf for shared variant: 3.8%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 7.77e-04  3.21e-05  9.42e-01  3.89e-02  1.81e-02 
+[1] "PP abf for shared variant: 1.81%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 7.24e-04  2.99e-05  8.79e-01  3.63e-02  8.44e-02 
+[1] "PP abf for shared variant: 8.44%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 8.33e-07  6.88e-06  1.08e-01  8.92e-01  4.55e-04 
+[1] "PP abf for shared variant: 0.0455%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 8.31e-07  6.87e-06  1.08e-01  8.90e-01  2.27e-03 
+[1] "PP abf for shared variant: 0.227%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.58e-04  2.28e-05  9.47e-01  4.70e-02  5.32e-03 
+[1] "PP abf for shared variant: 0.532%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.49e-04  2.23e-05  9.27e-01  4.61e-02  2.61e-02 
+[1] "PP abf for shared variant: 2.61%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.65e-08  5.95e-09  8.82e-01  1.13e-01  4.65e-03 
+[1] "PP abf for shared variant: 0.465%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.56e-08  5.84e-09  8.66e-01  1.11e-01  2.28e-02 
+[1] "PP abf for shared variant: 2.28%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 8.03e-05  1.79e-02  4.39e-03  9.77e-01  6.90e-04 
+[1] "PP abf for shared variant: 0.069%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 8.01e-05  1.78e-02  4.38e-03  9.74e-01  3.44e-03 
+[1] "PP abf for shared variant: 0.344%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 9.21e-05  3.84e-06  9.56e-01  3.98e-02  4.20e-03 
+[1] "PP abf for shared variant: 0.42%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 9.05e-05  3.77e-06  9.40e-01  3.92e-02  2.07e-02 
+[1] "PP abf for shared variant: 2.07%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.003800  0.000561  0.861000  0.127000  0.008190 
+[1] "PP abf for shared variant: 0.819%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.003680  0.000543  0.833000  0.123000  0.039700 
+[1] "PP abf for shared variant: 3.97%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.57e-15  2.04e-16  6.73e-01  2.97e-02  2.98e-01 
+[1] "PP abf for shared variant: 29.8%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.08e-15  9.30e-17  3.07e-01  1.36e-02  6.79e-01 
+[1] "PP abf for shared variant: 67.9%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 6.07e-04  3.22e-05  9.45e-01  5.01e-02  4.24e-03 
+[1] "PP abf for shared variant: 0.424%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 5.97e-04  3.16e-05  9.29e-01  4.92e-02  2.08e-02 
+[1] "PP abf for shared variant: 2.08%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.16e-06  1.96e-07  9.16e-01  5.67e-02  2.72e-02 
+[1] "PP abf for shared variant: 2.72%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.85e-06  1.77e-07  8.26e-01  5.11e-02  1.23e-01 
+[1] "PP abf for shared variant: 12.3%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.32e-07  6.04e-09  9.72e-01  1.77e-02  1.02e-02 
+[1] "PP abf for shared variant: 1.02%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.19e-07  5.80e-09  9.34e-01  1.70e-02  4.90e-02 
+[1] "PP abf for shared variant: 4.9%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.31e-10  8.82e-12  9.20e-01  6.20e-02  1.77e-02 
+[1] "PP abf for shared variant: 1.77%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.22e-10  8.24e-12  8.59e-01  5.79e-02  8.27e-02 
+[1] "PP abf for shared variant: 8.27%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.91e-05  1.36e-06  9.62e-01  2.67e-02  1.17e-02 
+[1] "PP abf for shared variant: 1.17%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.69e-05  1.30e-06  9.19e-01  2.55e-02  5.59e-02 
+[1] "PP abf for shared variant: 5.59%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.91e-05  1.12e-06  9.58e-01  3.68e-02  5.62e-03 
+[1] "PP abf for shared variant: 0.562%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.85e-05  1.10e-06  9.36e-01  3.60e-02  2.75e-02 
+[1] "PP abf for shared variant: 2.75%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.01310   0.00268   0.81100   0.16500   0.00796 
+[1] "PP abf for shared variant: 0.796%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.01270   0.00259   0.78600   0.16000   0.03860 
+[1] "PP abf for shared variant: 3.86%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.99e-05  4.67e-06  9.07e-01  8.48e-02  8.02e-03 
+[1] "PP abf for shared variant: 0.802%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.84e-05  4.52e-06  8.79e-01  8.22e-02  3.89e-02 
+[1] "PP abf for shared variant: 3.89%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.001580  0.000506  0.748000  0.240000  0.010200 
+[1] "PP abf for shared variant: 1.02%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.001520  0.000486  0.719000  0.230000  0.049000 
+[1] "PP abf for shared variant: 4.9%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.77e-08  2.29e-09  9.49e-01  4.56e-02  5.58e-03 
+[1] "PP abf for shared variant: 0.558%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.66e-08  2.24e-09  9.28e-01  4.46e-02  2.73e-02 
+[1] "PP abf for shared variant: 2.73%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.001180  0.000139  0.888000  0.105000  0.005590 
+[1] "PP abf for shared variant: 0.559%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.001160  0.000136  0.869000  0.103000  0.027300 
+[1] "PP abf for shared variant: 2.73%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.00397   0.00102   0.74500   0.19200   0.05770 
+[1] "PP abf for shared variant: 5.77%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.003230  0.000831  0.606000  0.156000  0.234000 
+[1] "PP abf for shared variant: 23.4%"
+  Skipping MHC locus ( chr6 : 27009493 - 28009493 )
+  Skipping MHC locus ( chr6 : 33296794 - 34296794 )
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.015600  0.000993  0.917000  0.058200  0.008350 
+[1] "PP abf for shared variant: 0.835%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.015100  0.000961  0.887000  0.056400  0.040400 
+[1] "PP abf for shared variant: 4.04%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.08e-05  1.53e-06  9.15e-01  6.75e-02  1.71e-02 
+[1] "PP abf for shared variant: 1.71%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.95e-05  1.44e-06  8.57e-01  6.32e-02  8.01e-02 
+[1] "PP abf for shared variant: 8.01%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.000447  0.000124  0.771000  0.213000  0.014800 
+[1] "PP abf for shared variant: 1.48%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.000422  0.000117  0.728000  0.201000  0.070000 
+[1] "PP abf for shared variant: 7%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.83e-05  1.71e-06  9.33e-01  5.63e-02  1.06e-02 
+[1] "PP abf for shared variant: 1.06%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.71e-05  1.64e-06  8.95e-01  5.40e-02  5.10e-02 
+[1] "PP abf for shared variant: 5.1%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.64e-03  9.89e-05  9.34e-01  5.62e-02  7.82e-03 
+[1] "PP abf for shared variant: 0.782%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.59e-03  9.59e-05  9.06e-01  5.45e-02  3.79e-02 
+[1] "PP abf for shared variant: 3.79%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.28e-18  1.39e-18  4.77e-01  5.20e-01  2.76e-03 
+[1] "PP abf for shared variant: 0.276%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.26e-18  1.38e-18  4.72e-01  5.14e-01  1.36e-02 
+[1] "PP abf for shared variant: 1.36%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 5.05e-05  4.51e-06  8.04e-01  7.16e-02  1.24e-01 
+[1] "PP abf for shared variant: 12.4%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.37e-05  3.01e-06  5.37e-01  4.78e-02  4.15e-01 
+[1] "PP abf for shared variant: 41.5%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.99e-03  6.72e-05  9.56e-01  3.22e-02  9.83e-03 
+[1] "PP abf for shared variant: 0.983%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.92e-03  6.46e-05  9.20e-01  3.10e-02  4.73e-02 
+[1] "PP abf for shared variant: 4.73%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.20e-09  8.43e-11  9.29e-01  6.51e-02  6.07e-03 
+[1] "PP abf for shared variant: 0.607%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.17e-09  8.23e-11  9.07e-01  6.36e-02  2.96e-02 
+[1] "PP abf for shared variant: 2.96%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.005450  0.000558  0.833000  0.085300  0.075400 
+[1] "PP abf for shared variant: 7.54%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.004180  0.000429  0.640000  0.065600  0.290000 
+[1] "PP abf for shared variant: 29%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.62e-09  7.83e-11  9.49e-01  4.58e-02  4.87e-03 
+[1] "PP abf for shared variant: 0.487%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.59e-09  7.69e-11  9.31e-01  4.50e-02  2.39e-02 
+[1] "PP abf for shared variant: 2.39%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.60e-04  5.76e-06  9.61e-01  3.47e-02  4.03e-03 
+[1] "PP abf for shared variant: 0.403%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.57e-04  5.67e-06  9.46e-01  3.41e-02  1.98e-02 
+[1] "PP abf for shared variant: 1.98%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 8.38e-07  2.83e-08  9.59e-01  3.24e-02  8.23e-03 
+[1] "PP abf for shared variant: 0.823%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 8.12e-07  2.74e-08  9.29e-01  3.14e-02  3.98e-02 
+[1] "PP abf for shared variant: 3.98%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 5.64e-04  5.72e-05  9.02e-01  9.14e-02  6.23e-03 
+[1] "PP abf for shared variant: 0.623%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 5.51e-04  5.58e-05  8.80e-01  8.91e-02  3.04e-02 
+[1] "PP abf for shared variant: 3.04%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.35e-08  5.06e-10  9.58e-01  3.60e-02  5.68e-03 
+[1] "PP abf for shared variant: 0.568%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.32e-08  4.95e-10  9.37e-01  3.52e-02  2.78e-02 
+[1] "PP abf for shared variant: 2.78%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.000827  0.000173  0.822000  0.172000  0.005110 
+[1] "PP abf for shared variant: 0.511%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.000811  0.000170  0.805000  0.168000  0.025000 
+[1] "PP abf for shared variant: 2.5%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.00468   0.01120   0.24700   0.59400   0.14300 
+[1] "PP abf for shared variant: 14.3%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.00298   0.00715   0.15800   0.37800   0.45400 
+[1] "PP abf for shared variant: 45.4%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 5.12e-34  5.01e-07  1.02e-27  1.00e+00  1.67e-08 
+[1] "PP abf for shared variant: 1.67e-06%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 5.12e-34  5.01e-07  1.02e-27  1.00e+00  8.35e-08 
+[1] "PP abf for shared variant: 8.35e-06%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.01e-03  7.85e-05  9.48e-01  3.70e-02  1.27e-02 
+[1] "PP abf for shared variant: 1.27%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.92e-03  7.47e-05  9.02e-01  3.52e-02  6.04e-02 
+[1] "PP abf for shared variant: 6.04%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 7.11e-05  3.98e-06  9.43e-01  5.27e-02  3.92e-03 
+[1] "PP abf for shared variant: 0.392%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 7.00e-05  3.92e-06  9.29e-01  5.19e-02  1.93e-02 
+[1] "PP abf for shared variant: 1.93%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.006580  0.000284  0.947000  0.040900  0.005490 
+[1] "PP abf for shared variant: 0.549%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.006440  0.000278  0.926000  0.040000  0.026900 
+[1] "PP abf for shared variant: 2.69%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.59e-04  9.39e-06  9.60e-01  3.48e-02  5.25e-03 
+[1] "PP abf for shared variant: 0.525%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.53e-04  9.20e-06  9.40e-01  3.41e-02  2.57e-02 
+[1] "PP abf for shared variant: 2.57%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 7.10e-05  2.40e-06  9.62e-01  3.26e-02  5.55e-03 
+[1] "PP abf for shared variant: 0.555%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 6.94e-05  2.35e-06  9.41e-01  3.19e-02  2.72e-02 
+[1] "PP abf for shared variant: 2.72%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 8.98e-12  1.05e-12  8.92e-01  1.04e-01  3.83e-03 
+[1] "PP abf for shared variant: 0.383%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 8.84e-12  1.04e-12  8.78e-01  1.03e-01  1.89e-02 
+[1] "PP abf for shared variant: 1.89%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 8.69e-06  7.18e-04  1.19e-02  9.87e-01  7.65e-05 
+[1] "PP abf for shared variant: 0.00765%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 8.68e-06  7.18e-04  1.19e-02  9.87e-01  3.82e-04 
+[1] "PP abf for shared variant: 0.0382%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.002460  0.000156  0.923000  0.058300  0.016200 
+[1] "PP abf for shared variant: 1.62%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.002310  0.000146  0.867000  0.054800  0.075900 
+[1] "PP abf for shared variant: 7.59%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 8.77e-04  4.24e-05  9.48e-01  4.58e-02  5.66e-03 
+[1] "PP abf for shared variant: 0.566%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 8.58e-04  4.14e-05  9.27e-01  4.48e-02  2.77e-02 
+[1] "PP abf for shared variant: 2.77%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.005800  0.000349  0.933000  0.056000  0.004530 
+[1] "PP abf for shared variant: 0.453%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.005700  0.000342  0.917000  0.055000  0.022300 
+[1] "PP abf for shared variant: 2.23%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.003430  0.000156  0.945000  0.042900  0.008630 
+[1] "PP abf for shared variant: 0.863%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.003320  0.000151  0.913000  0.041500  0.041700 
+[1] "PP abf for shared variant: 4.17%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.002090  0.000143  0.929000  0.063800  0.005170 
+[1] "PP abf for shared variant: 0.517%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.00204   0.00014   0.91000   0.06250   0.02530 
+[1] "PP abf for shared variant: 2.53%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.03530   0.00276   0.88700   0.06940   0.00543 
+[1] "PP abf for shared variant: 0.543%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.03460   0.00271   0.86800   0.06790   0.02660 
+[1] "PP abf for shared variant: 2.66%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.003070  0.000247  0.919000  0.073800  0.004330 
+[1] "PP abf for shared variant: 0.433%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.003020  0.000242  0.903000  0.072500  0.021300 
+[1] "PP abf for shared variant: 2.13%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 8.10e-07  1.18e-07  8.57e-01  1.25e-01  1.75e-02 
+[1] "PP abf for shared variant: 1.75%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 7.57e-07  1.11e-07  8.01e-01  1.17e-01  8.19e-02 
+[1] "PP abf for shared variant: 8.19%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.006000  0.000439  0.922000  0.067400  0.004110 
+[1] "PP abf for shared variant: 0.411%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.005900  0.000431  0.907000  0.066300  0.020200 
+[1] "PP abf for shared variant: 2.02%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.004580  0.000216  0.945000  0.044500  0.005830 
+[1] "PP abf for shared variant: 0.583%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.004470  0.000211  0.923000  0.043500  0.028500 
+[1] "PP abf for shared variant: 2.85%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.02e-12  5.23e-14  9.44e-01  4.83e-02  7.95e-03 
+[1] "PP abf for shared variant: 0.795%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 9.91e-13  5.07e-14  9.15e-01  4.68e-02  3.85e-02 
+[1] "PP abf for shared variant: 3.85%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.94e-05  5.64e-05  4.66e-01  5.32e-01  1.96e-03 
+[1] "PP abf for shared variant: 0.196%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.90e-05  5.59e-05  4.62e-01  5.28e-01  9.72e-03 
+[1] "PP abf for shared variant: 0.972%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.005910  0.000174  0.957000  0.028200  0.008270 
+[1] "PP abf for shared variant: 0.827%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.005720  0.000168  0.927000  0.027300  0.040000 
+[1] "PP abf for shared variant: 4%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.99e-09  5.67e-10  8.32e-01  1.58e-01  1.08e-02 
+[1] "PP abf for shared variant: 1.08%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.87e-09  5.43e-10  7.97e-01  1.51e-01  5.17e-02 
+[1] "PP abf for shared variant: 5.17%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.59e-04  1.62e-05  9.52e-01  4.30e-02  4.90e-03 
+[1] "PP abf for shared variant: 0.49%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.52e-04  1.59e-05  9.33e-01  4.22e-02  2.40e-02 
+[1] "PP abf for shared variant: 2.4%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.005360  0.000301  0.937000  0.052700  0.004920 
+[1] "PP abf for shared variant: 0.492%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.005250  0.000296  0.919000  0.051700  0.024100 
+[1] "PP abf for shared variant: 2.41%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 5.17e-09  3.07e-10  9.36e-01  5.56e-02  8.35e-03 
+[1] "PP abf for shared variant: 0.835%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 5.00e-09  2.97e-10  9.06e-01  5.38e-02  4.04e-02 
+[1] "PP abf for shared variant: 4.04%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.005240  0.000487  0.444000  0.040800  0.509000 
+[1] "PP abf for shared variant: 50.9%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.00172   0.00016   0.14600   0.01340   0.83800 
+[1] "PP abf for shared variant: 83.8%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.88e-08  8.98e-10  8.85e-01  4.21e-02  7.34e-02 
+[1] "PP abf for shared variant: 7.34%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.46e-08  6.94e-10  6.84e-01  3.25e-02  2.84e-01 
+[1] "PP abf for shared variant: 28.4%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.22e-08  2.41e-09  8.71e-01  9.46e-02  3.40e-02 
+[1] "PP abf for shared variant: 3.4%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.95e-08  2.12e-09  7.67e-01  8.33e-02  1.50e-01 
+[1] "PP abf for shared variant: 15%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.11e-08  3.52e-09  8.29e-01  1.38e-01  3.24e-02 
+[1] "PP abf for shared variant: 3.24%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.87e-08  3.12e-09  7.34e-01  1.23e-01  1.43e-01 
+[1] "PP abf for shared variant: 14.3%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.31e-16  1.85e-17  9.33e-01  5.20e-02  1.54e-02 
+[1] "PP abf for shared variant: 1.54%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.12e-16  1.74e-17  8.78e-01  4.90e-02  7.26e-02 
+[1] "PP abf for shared variant: 7.26%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.005830  0.000523  0.905000  0.081200  0.007420 
+[1] "PP abf for shared variant: 0.742%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.005660  0.000508  0.879000  0.078900  0.036000 
+[1] "PP abf for shared variant: 3.6%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.14e-09  4.70e-11  7.57e-01  3.09e-02  2.12e-01 
+[1] "PP abf for shared variant: 21.2%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 6.18e-10  2.54e-11  4.10e-01  1.67e-02  5.74e-01 
+[1] "PP abf for shared variant: 57.4%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.67e-05  2.51e-06  9.36e-01  5.04e-02  1.39e-02 
+[1] "PP abf for shared variant: 1.39%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.42e-05  2.38e-06  8.86e-01  4.77e-02  6.57e-02 
+[1] "PP abf for shared variant: 6.57%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.16e-05  1.92e-06  9.13e-01  8.14e-02  5.05e-03 
+[1] "PP abf for shared variant: 0.505%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.11e-05  1.88e-06  8.95e-01  7.98e-02  2.48e-02 
+[1] "PP abf for shared variant: 2.48%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 8.40e-11  6.73e-12  9.22e-01  7.39e-02  4.08e-03 
+[1] "PP abf for shared variant: 0.408%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 8.26e-11  6.63e-12  9.07e-01  7.27e-02  2.01e-02 
+[1] "PP abf for shared variant: 2.01%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 6.12e-09  2.15e-09  7.32e-01  2.57e-01  1.11e-02 
+[1] "PP abf for shared variant: 1.11%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 5.86e-09  2.06e-09  7.01e-01  2.46e-01  5.31e-02 
+[1] "PP abf for shared variant: 5.31%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.000328  0.000664  0.330000  0.667000  0.002230 
+[1] "PP abf for shared variant: 0.223%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.000325  0.000658  0.327000  0.661000  0.011100 
+[1] "PP abf for shared variant: 1.11%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.002920  0.000161  0.938000  0.051800  0.007450 
+[1] "PP abf for shared variant: 0.745%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.002840  0.000157  0.911000  0.050300  0.036200 
+[1] "PP abf for shared variant: 3.62%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.002200  0.000107  0.947000  0.045800  0.005230 
+[1] "PP abf for shared variant: 0.523%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.002150  0.000104  0.927000  0.044900  0.025600 
+[1] "PP abf for shared variant: 2.56%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 7.26e-07  4.99e-08  8.29e-01  5.69e-02  1.14e-01 
+[1] "PP abf for shared variant: 11.4%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.98e-07  3.42e-08  5.69e-01  3.90e-02  3.92e-01 
+[1] "PP abf for shared variant: 39.2%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.97e-04  2.73e-05  8.69e-01  1.20e-01  1.12e-02 
+[1] "PP abf for shared variant: 1.12%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.89e-04  2.61e-05  8.31e-01  1.15e-01  5.37e-02 
+[1] "PP abf for shared variant: 5.37%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.90e-06  3.51e-07  8.89e-01  1.07e-01  3.70e-03 
+[1] "PP abf for shared variant: 0.37%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.86e-06  3.46e-07  8.76e-01  1.06e-01  1.82e-02 
+[1] "PP abf for shared variant: 1.82%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.00915   0.00589   0.59700   0.38400   0.00339 
+[1] "PP abf for shared variant: 0.339%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.00902   0.00581   0.58900   0.37900   0.01670 
+[1] "PP abf for shared variant: 1.67%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.58e-08  1.26e-09  9.47e-01  4.64e-02  6.43e-03 
+[1] "PP abf for shared variant: 0.643%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.52e-08  1.23e-09  9.23e-01  4.52e-02  3.13e-02 
+[1] "PP abf for shared variant: 3.13%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.002230  0.000431  0.825000  0.160000  0.012400 
+[1] "PP abf for shared variant: 1.24%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.00212   0.00041   0.78600   0.15200   0.05910 
+[1] "PP abf for shared variant: 5.91%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.11e-08  5.00e-09  8.33e-01  1.34e-01  3.31e-02 
+[1] "PP abf for shared variant: 3.31%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.75e-08  4.41e-09  7.36e-01  1.18e-01  1.46e-01 
+[1] "PP abf for shared variant: 14.6%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 6.10e-05  3.87e-06  9.34e-01  5.94e-02  6.21e-03 
+[1] "PP abf for shared variant: 0.621%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 5.95e-05  3.78e-06  9.12e-01  5.79e-02  3.03e-02 
+[1] "PP abf for shared variant: 3.03%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.68e-05  4.79e-07  9.83e-01  1.01e-02  6.68e-03 
+[1] "PP abf for shared variant: 0.668%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.56e-05  4.66e-07  9.58e-01  9.79e-03  3.25e-02 
+[1] "PP abf for shared variant: 3.25%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.03e-07  6.68e-09  9.35e-01  6.03e-02  5.14e-03 
+[1] "PP abf for shared variant: 0.514%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.01e-07  6.54e-09  9.16e-01  5.91e-02  2.52e-02 
+[1] "PP abf for shared variant: 2.52%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 9.09e-11  2.33e-10  2.80e-01  7.19e-01  1.38e-03 
+[1] "PP abf for shared variant: 0.138%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 9.04e-11  2.32e-10  2.78e-01  7.15e-01  6.84e-03 
+[1] "PP abf for shared variant: 0.684%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.74e-05  8.33e-07  9.50e-01  4.56e-02  4.21e-03 
+[1] "PP abf for shared variant: 0.421%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.71e-05  8.19e-07  9.34e-01  4.48e-02  2.07e-02 
+[1] "PP abf for shared variant: 2.07%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 7.05e-15  8.33e-16  8.75e-01  1.03e-01  2.14e-02 
+[1] "PP abf for shared variant: 2.14%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 6.50e-15  7.68e-16  8.06e-01  9.53e-02  9.84e-02 
+[1] "PP abf for shared variant: 9.84%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.13e-05  1.27e-06  8.84e-01  9.97e-02  1.64e-02 
+[1] "PP abf for shared variant: 1.64%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.06e-05  1.19e-06  8.29e-01  9.36e-02  7.71e-02 
+[1] "PP abf for shared variant: 7.71%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.17e-15  1.34e-09  1.42e-06  4.58e-01  5.42e-01 
+[1] "PP abf for shared variant: 54.2%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.32e-15  4.24e-10  4.49e-07  1.44e-01  8.56e-01 
+[1] "PP abf for shared variant: 85.6%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.79e-03  8.92e-05  9.22e-01  4.60e-02  2.99e-02 
+[1] "PP abf for shared variant: 2.99%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.60e-03  7.97e-05  8.24e-01  4.11e-02  1.34e-01 
+[1] "PP abf for shared variant: 13.4%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.60e-04  6.31e-05  8.74e-01  1.20e-01  5.41e-03 
+[1] "PP abf for shared variant: 0.541%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.50e-04  6.18e-05  8.56e-01  1.17e-01  2.65e-02 
+[1] "PP abf for shared variant: 2.65%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.96e-04  2.43e-05  9.47e-01  4.63e-02  5.93e-03 
+[1] "PP abf for shared variant: 0.593%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.84e-04  2.37e-05  9.25e-01  4.53e-02  2.90e-02 
+[1] "PP abf for shared variant: 2.9%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.46e-04  1.37e-05  9.38e-01  3.70e-02  2.49e-02 
+[1] "PP abf for shared variant: 2.49%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.15e-04  1.24e-05  8.53e-01  3.36e-02  1.13e-01 
+[1] "PP abf for shared variant: 11.3%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.13e-11  4.74e-07  1.67e-06  6.90e-02  9.31e-01 
+[1] "PP abf for shared variant: 93.1%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.40e-12  1.00e-07  3.54e-07  1.46e-02  9.85e-01 
+[1] "PP abf for shared variant: 98.5%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.005610  0.000253  0.944000  0.042600  0.007450 
+[1] "PP abf for shared variant: 0.745%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.005450  0.000246  0.917000  0.041300  0.036200 
+[1] "PP abf for shared variant: 3.62%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.013500  0.000891  0.916000  0.060400  0.008890 
+[1] "PP abf for shared variant: 0.889%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.013100  0.000861  0.885000  0.058300  0.042900 
+[1] "PP abf for shared variant: 4.29%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 9.33e-10  6.67e-11  9.28e-01  6.64e-02  5.15e-03 
+[1] "PP abf for shared variant: 0.515%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 9.14e-10  6.54e-11  9.10e-01  6.50e-02  2.52e-02 
+[1] "PP abf for shared variant: 2.52%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.79e-07  7.26e-08  8.34e-01  1.26e-01  3.94e-02 
+[1] "PP abf for shared variant: 3.94%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.14e-07  6.27e-08  7.21e-01  1.09e-01  1.70e-01 
+[1] "PP abf for shared variant: 17%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.06e-04  5.96e-05  8.30e-01  1.62e-01  7.52e-03 
+[1] "PP abf for shared variant: 0.752%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.97e-04  5.79e-05  8.06e-01  1.57e-01  3.65e-02 
+[1] "PP abf for shared variant: 3.65%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.97e-11  2.59e-12  9.08e-01  7.93e-02  1.29e-02 
+[1] "PP abf for shared variant: 1.29%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.82e-11  2.47e-12  8.63e-01  7.54e-02  6.14e-02 
+[1] "PP abf for shared variant: 6.14%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.03e-03  3.74e-05  9.59e-01  3.49e-02  5.06e-03 
+[1] "PP abf for shared variant: 0.506%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.01e-03  3.66e-05  9.40e-01  3.42e-02  2.48e-02 
+[1] "PP abf for shared variant: 2.48%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.99e-06  1.25e-06  6.11e-01  3.85e-01  4.28e-03 
+[1] "PP abf for shared variant: 0.428%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.95e-06  1.23e-06  6.01e-01  3.78e-01  2.10e-02 
+[1] "PP abf for shared variant: 2.1%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.14e-10  5.13e-11  7.82e-01  1.87e-01  3.13e-02 
+[1] "PP abf for shared variant: 3.13%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.91e-10  4.55e-11  6.95e-01  1.66e-01  1.39e-01 
+[1] "PP abf for shared variant: 13.9%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.010700  0.000926  0.790000  0.068300  0.130000 
+[1] "PP abf for shared variant: 13%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.007030  0.000609  0.519000  0.044900  0.428000 
+[1] "PP abf for shared variant: 42.8%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 7.36e-04  5.73e-05  9.22e-01  7.19e-02  4.88e-03 
+[1] "PP abf for shared variant: 0.488%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 7.22e-04  5.62e-05  9.05e-01  7.05e-02  2.39e-02 
+[1] "PP abf for shared variant: 2.39%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.00269   0.00149   0.63700   0.35200   0.00717 
+[1] "PP abf for shared variant: 0.717%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.00262   0.00145   0.61900   0.34200   0.03480 
+[1] "PP abf for shared variant: 3.48%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.00351   0.00114   0.73800   0.23900   0.01860 
+[1] "PP abf for shared variant: 1.86%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.00327   0.00106   0.68700   0.22200   0.08640 
+[1] "PP abf for shared variant: 8.64%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 8.75e-06  1.54e-06  8.47e-01  1.49e-01  4.82e-03 
+[1] "PP abf for shared variant: 0.482%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 8.58e-06  1.51e-06  8.31e-01  1.46e-01  2.36e-02 
+[1] "PP abf for shared variant: 2.36%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.65e-08  2.19e-09  9.19e-01  7.58e-02  4.75e-03 
+[1] "PP abf for shared variant: 0.475%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.60e-08  2.15e-09  9.02e-01  7.44e-02  2.33e-02 
+[1] "PP abf for shared variant: 2.33%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.001150  0.000108  0.907000  0.085000  0.006720 
+[1] "PP abf for shared variant: 0.672%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.001120  0.000105  0.883000  0.082800  0.032700 
+[1] "PP abf for shared variant: 3.27%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.45e-03  7.98e-05  9.58e-01  3.12e-02  7.95e-03 
+[1] "PP abf for shared variant: 0.795%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.37e-03  7.73e-05  9.29e-01  3.02e-02  3.85e-02 
+[1] "PP abf for shared variant: 3.85%"
+  SCZ loci tested: 153 
+  H4 (shared causal, PP > 0.8 ): 1 
+  H3 (independent signals, PP > 0.8 ): 7 
+  H4 loci:
+    lead_snp   chr         H3        H4
+      <char> <int>      <num>     <num>
+1: rs2532240    17 0.06904198 0.9309559
+There were 50 or more warnings (use warnings() to see the first 50)
+[5/5] Summary...
+Lead SNPs by outcome:
+        set                              status     N
+     <char>                              <char> <int>
+1:  AD_loci not tested: window overlaps the MHC     1
+2:  AD_loci                              tested    62
+3: SCZ_loci not tested: window overlaps the MHC     2
+4: SCZ_loci                              tested   153
+
+H4 candidates (PP.H4 > 0.5 ): 7 
+     lead_snp   chr   source          H3        H4
+       <char> <int>   <char>       <num>     <num>
+1:     rs4292    17  AD_loci 0.010274885 0.9857616
+2:  rs2532240    17 SCZ_loci 0.069041981 0.9309559
+3:   rs382362    17  AD_loci 0.110143499 0.8898526
+4:  rs7575796     2 SCZ_loci 0.003063816 0.7126539
+5:  rs3814883    16 SCZ_loci 0.457638296 0.5423603
+6:  rs1140239    16  AD_loci 0.457638299 0.5423603
+7: rs77502336    11 SCZ_loci 0.040816309 0.5093194
+[6/6] coloc.susie for H4 > 0.5 candidate loci (multi-causal variant check)...
+  AD allele alignment to the LD panel: 4402895 same, 3374058 swapped, 8925 strand-flipped, 1395803 ambiguous (dropped), 762 mismatched (dropped)
+  SCZ allele alignment to the LD panel: 1195204 same, 4765528 swapped, 0 strand-flipped, 1055463 ambiguous (dropped), 14 mismatched (dropped)
+running max iterations: 100
+	converged: TRUE
+running max iterations: 100
+	converged: TRUE
+running max iterations: 100
+HINT: For large R or large XtX, consider installing the Rfast package for better performance.
+	converged: TRUE
+running max iterations: 100
+HINT: For large R or large XtX, consider installing the Rfast package for better performance.
+	converged: TRUE
+running max iterations: 100
+HINT: For large R or large XtX, consider installing the Rfast package for better performance.
+	converged: TRUE
+running max iterations: 100
+HINT: For large R or large XtX, consider installing the Rfast package for better performance.
+	converged: TRUE
+running max iterations: 100
+	converged: TRUE
+running max iterations: 100
+	converged: TRUE
+running max iterations: 100
+HINT: For large R or large XtX, consider installing the Rfast package for better performance.
+	converged: TRUE
+running max iterations: 100
+HINT: For large R or large XtX, consider installing the Rfast package for better performance.
+	converged: TRUE
+running max iterations: 100
+	converged: TRUE
+running max iterations: 100
+	converged: TRUE
+running max iterations: 100
+HINT: For large R or large XtX, consider installing the Rfast package for better performance.
+	converged: TRUE
+running max iterations: 100
+HINT: For large R or large XtX, consider installing the Rfast package for better performance.
+	converged: TRUE
+
+coloc.susie results for H4 > 0.5 loci:
+    lead_snp   chr   susie_H3  susie_H4 susie_idx1 susie_idx2
+      <char> <int>      <num>     <num>      <int>      <int>
+1:    rs4292    17 0.01542312 0.9815088          1          1
+2: rs3814883    16 0.56187918 0.4381182          1          1
+3: rs1140239    16 0.56322711 0.4367705          1          1
+Warning messages:
+1: In check_dataset(d, suffix, req = c("beta", "varbeta", "LD", "snp",  :
+  minimum p value is: 1.5684e-06
+If this is what you expected, this is not a problem.
+If this is not as small as you expected, please check you supplied var(beta) and not sd(beta) for the varbeta argument. If that's not the explanation, please check the 02_data vignette.
+2: In check_dataset(d, suffix, req = c("beta", "varbeta", "LD", "snp",  :
+  minimum p value is: 0.00037821
+If this is what you expected, this is not a problem.
+If this is not as small as you expected, please check you supplied var(beta) and not sd(beta) for the varbeta argument. If that's not the explanation, please check the 02_data vignette.
+3: In check_dataset(d, suffix, req = c("beta", "varbeta", "LD", "snp",  :
+  minimum p value is: 0.00020247
+If this is what you expected, this is not a problem.
+If this is not as small as you expected, please check you supplied var(beta) and not sd(beta) for the varbeta argument. If that's not the explanation, please check the 02_data vignette.
+
+=== [06] SuSiE-coloc done: 2026-12-15 16:55:11 ===
+Results in: C:/AD_Schizo/results/susie_coloc 

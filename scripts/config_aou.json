@@ -1,0 +1,47 @@
+{
+  "_comment": "Shared constants for the AoU analyses (Python scripts). Same study parameters as config_aou.R.",
+  "_comment_N_AD": "Corrected 2026-07-16: N_AD is the Bellenguez et al. 2022 Stage I discovery meta-analysis (the actual genome-wide summary statistics used), not the paper's abstract-level combined Stage I+II total (788,989/111,326/677,663) — see config.R for full provenance note.",
+
+  "N_AD":       487511, "N_AD_CASE":   85934, "N_AD_CTRL":  401577,
+  "N_SCZ":      130644, "N_SCZ_CASE":  53386, "N_SCZ_CTRL":  77258,
+
+  "K_AD":  0.05,
+  "K_SCZ": 0.01,
+
+  "N_MAIN_MODELS": 4,
+  "P_BONF": 0.0125,
+
+  "EUR_RACE":              "White",
+  "EUR_ETHNICITY":         "Not Hispanic or Latino",
+  "EUR_ANCESTRY_PRED":     "eur",
+  "ANCESTRY_PREDS_RELPATH": "wgs/short_read/snpindel/aux/ancestry/echo_v4_r2.ancestry_preds.tsv",
+  "WGS_VDS_RELPATH":        "wgs/short_read/snpindel/vds/hail.vds",
+  "WGS_PLINK_BED_RELPATH":  "wgs/short_read/snpindel/acaf_threshold/plink_bed",
+  "MAP_HM3_GCS_RELPATH":   "ldref/map_hm3.rds",
+  "LDMAT_HM3_ZIP_RELPATH": "ldref/ldref_with_blocks.zip",
+
+  "MIN_DX_AD":        2,
+  "MIN_DX_SCZ":       2,
+  "MIN_AD_AGE":      60,
+
+  "STRING_VERSION":   "12.0",
+  "STRING_SCORE_MIN": 400,
+  "DGIDB_BATCH_SIZE":  50,
+  "MIN_CASES_DRUG":    10,
+
+  "MIN_LOGISTIC_CASE": 10,
+  "MIN_KM_TOTAL":      50,
+  "MIN_KM_CASE":        5,
+
+  "MIN_PHEWAS_CASE":  50,
+  "MAX_PHEWAS_CODE": 2000,
+  "ALPHA_PHEWAS":    0.05,
+
+  "GENOME_BUILD":        "GRCh38",
+  "MIN_LDREF_MATCH_SNP": 50000,
+  "N_PCS":               10,
+  "MIN_CROSS_PRED_CASE": 20,
+  "AGE_SENSITIVITY_CUT": 75,
+
+  "CANONICAL_PRS_METHOD": "ldpred2_bigsnpr"
+}

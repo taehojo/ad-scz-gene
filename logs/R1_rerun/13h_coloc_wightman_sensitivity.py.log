@@ -1,0 +1,68 @@
+16:27:42 Getting hg19 window for 17q21.31 (lifted from hg38 43,500,000-46,000,000)...
+16:27:45 17q21_MAPT_wightman_sensitivity: chr17:41,577,368-44,077,366 (hg19)
+16:27:59   Wightman AD: 10183 SNPs in window
+16:28:10   PGC3 SCZ: 6281 SNPs in window
+16:28:10     10183 AD, 6281 SCZ, 6266 shared variants (6262 shared positions)
+16:28:10   Shared SNPs after merge: 6266
+16:28:10 17q21_leadSNP_rs382362_wightman: chr17:43,191,377-44,191,377 (hg19)
+16:28:24   Wightman AD: 5013 SNPs in window
+16:28:34   PGC3 SCZ: 3210 SNPs in window
+16:28:34     5013 AD, 3210 SCZ, 3196 shared variants (3195 shared positions)
+16:28:34   Shared SNPs after merge: 3196
+16:28:34 17q21_leadSNP_rs2532240_wightman: chr17:43,765,839-44,765,839 (hg19)
+16:28:48   Wightman AD: 4570 SNPs in window
+16:28:59   PGC3 SCZ: 2663 SNPs in window
+16:28:59     4570 AD, 2663 SCZ, 2650 shared variants (2649 shared positions)
+16:28:59   Shared SNPs after merge: 2650
+
+======================================================================
+COLOCALIZATION (Wightman 2021 AD, excl. UKB+23andMe) at 17q21.31
+======================================================================
+  locus: 17q21_MAPT_wightman_sensitivity
+  chr: 17
+  start_hg19: 41577368
+  end_hg19: 44077366
+  n_snps: 6266
+  lead_AD: chr17_43810896_A_G_hg19
+  lead_SCZ: chr17_43856458_A_G_hg19
+  min_P_AD: 1.74e-07
+  min_P_SCZ: 2.35e-09
+  PP.H0: 2.3212620626727115e-09
+  PP.H1: 6.785926400453506e-06
+  PP.H2: 0.0002067500806317508
+  PP.H3: 0.6040128595357713
+  PP.H4: 0.3957736021359354
+
+  locus: 17q21_leadSNP_rs382362_wightman
+  chr: 17
+  start_hg19: 43191377
+  end_hg19: 44191377
+  n_snps: 3196
+  lead_AD: chr17_44101563_A_G_hg19
+  lead_SCZ: chr17_44189067_A_G_hg19
+  min_P_AD: 1.11e-07
+  min_P_SCZ: 9.003e-11
+  PP.H0: 1.5248396562958327e-09
+  PP.H1: 6.004416667290572e-06
+  PP.H2: 0.0001734226222917897
+  PP.H3: 0.6825753326625703
+  PP.H4: 0.3172452387736319
+
+  locus: 17q21_leadSNP_rs2532240_wightman
+  chr: 17
+  start_hg19: 43765839
+  end_hg19: 44765839
+  n_snps: 2650
+  lead_AD: chr17_44338735_A_G_hg19
+  lead_SCZ: chr17_44265839_A_G_hg19
+  min_P_AD: 7.258e-08
+  min_P_SCZ: 2.578e-11
+  PP.H0: 9.593244830466665e-10
+  PP.H1: 4.310283045581748e-06
+  PP.H2: 0.00016498114449202758
+  PP.H3: 0.7410080192526136
+  PP.H4: 0.25882268836052424
+
+Saved: C:\AD_Schizo\results\coloc\coloc_wightman_sensitivity_17q21.tsv
+
+Compare against the Bellenguez-based results: gene-centered window in results/coloc/coloc_results_CANONICAL.tsv; lead-SNP-centered windows in results/susie_coloc/coloc_H4_candidates.tsv (rs2532240, rs382362; PP.H4=0.89-0.93).

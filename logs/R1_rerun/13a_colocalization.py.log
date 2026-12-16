@@ -1,0 +1,51 @@
+15:37:22 Testing 7 loci
+15:37:22   Locus MHC chr6:29,000,000-34,000,000 ...
+15:38:05     3 duplicated variant rows removed
+15:38:23     SCZ chr6: 269 positions without a GRCh38 position on chr6
+15:38:24     62483 AD, 34403 SCZ, 29577 shared variants (29576 shared positions)
+15:38:24     PP.H4=0.000  PP.H3=1.000  PP.H0=0.000
+15:38:24   Locus 16p11.2 chr16:28,500,000-30,100,000 ...
+15:39:08     3 duplicated variant rows removed
+15:39:23     SCZ chr16: 1 positions without a GRCh38 position on chr16
+15:39:23     7737 AD, 2089 SCZ, 1909 shared variants (1909 shared positions)
+15:39:23     PP.H4=0.543  PP.H3=0.457  PP.H0=0.000
+15:39:23   Locus 17q21_MAPT chr17:43,500,000-46,000,000 ...
+15:40:00     6 duplicated variant rows removed
+15:40:13     SCZ chr17: 356 positions without a GRCh38 position on chr17
+15:40:13     16993 AD, 6281 SCZ, 5951 shared variants (5951 shared positions)
+15:40:13     PP.H4=0.058  PP.H3=0.942  PP.H0=0.000
+15:40:13   Locus BIN1 chr2:127,000,000-128,500,000 ...
+15:40:50     1 duplicated variant rows removed
+15:41:09     SCZ chr2: 170 positions without a GRCh38 position on chr2
+15:41:09     11716 AD, 4476 SCZ, 4403 shared variants (4403 shared positions)
+15:41:09     PP.H4=0.006  PP.H3=0.139  PP.H0=0.000
+15:41:09   Locus ACE chr17:63,400,000-63,700,000 ...
+15:42:05     SCZ chr17: 356 positions without a GRCh38 position on chr17
+15:42:05     1777 AD, 404 SCZ, 388 shared variants (388 shared positions)
+15:42:05     PP.H4=0.986  PP.H3=0.010  PP.H0=0.000
+15:42:05   Locus GRN_19q chr19:50,000,000-50,600,000 ...
+15:43:05     SCZ chr19: 449 positions without a GRCh38 position on chr19
+15:43:05     4996 AD, 1560 SCZ, 1475 shared variants (1475 shared positions)
+15:43:05     PP.H4=0.004  PP.H3=0.026  PP.H0=0.334
+15:43:05   Locus JAZF1_7p chr7:27,700,000-28,600,000 ...
+15:43:47     4 duplicated variant rows removed
+15:44:05     SCZ chr7: 920 positions without a GRCh38 position on chr7
+15:44:05     7329 AD, 2523 SCZ, 2478 shared variants (2478 shared positions)
+15:44:05     PP.H4=0.026  PP.H3=0.093  PP.H0=0.003
+15:44:05 
+Saved coloc_results_CANONICAL.tsv (7 loci)
+
+======================================================================
+COLOCALIZATION RESULTS (sorted by PP.H4)
+======================================================================
+        locus                                  genes  n_snps         PP.H4     PP.H3         PP.H1         PP.H2      min_P_AD     min_P_SCZ
+4         ACE                                    ACE     388  9.858071e-01  0.010229  3.963717e-03  2.192916e-12  3.474000e-16  1.575000e-06
+1     16p11.2  INO80E,PPP4C,TAOK2,ASPHD1,TBX6,HIRIP3    1909  5.432295e-01  0.456769  1.341492e-09  1.425318e-06  1.245000e-11  1.576000e-14
+2  17q21_MAPT              MAPT,KANSL1,CRHR1,LRRC37A    5951  5.820973e-02  0.941775  1.101725e-05  3.856741e-06  1.756000e-12  2.350000e-09
+6    JAZF1_7p                                  JAZF1    2478  2.612022e-02  0.093452  8.771241e-01  3.181743e-04  2.019000e-08  2.531000e-04
+3        BIN1                                   BIN1    4403  5.941325e-03  0.139205  8.548541e-01  1.564676e-83  6.480000e-90  5.939000e-04
+5     GRN_19q                           GRN,TMEM106B    1475  3.653370e-03  0.025748  1.378766e-02  6.231612e-01  1.317000e-03  7.077000e-07
+0         MHC   HLA-DQA1,HLA-DQB1,HLA-DRA,BTNL2,SPI1   29577  5.662548e-13  1.000000  4.137595e-30  1.613488e-11  1.049000e-17  1.269000e-36
+
+Strong coloc (PP.H4>=0.8):    1 loci: ['ACE']
+Moderate coloc (PP.H4>=0.5):  1 loci: ['16p11.2']

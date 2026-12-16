@@ -1,0 +1,232 @@
+Multivariate ld-score regression of 5 traits (C:/AD_Schizo/data/processed/AD_munged_noMHC.sumstats.gz C:/AD_Schizo/data/processed/SCZ_munged_noMHC.sumstats.gz C:/AD_Schizo/data/external_munged/MDD_noMHC.sumstats.gz C:/AD_Schizo/data/external_munged/Parkinson_noMHC.sumstats.gz C:/AD_Schizo/data/external_munged/ASD_noMHC.sumstats.gz) began at: 2026-07-27 07:29:29.611877
+Reading in LD scores
+Read in summary statistics [1/5] from: C:/AD_Schizo/data/processed/AD_munged_noMHC.sumstats.gz
+Out of 1198977 SNPs, 1169547 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 487.511; 1169547 remain
+Read in summary statistics [2/5] from: C:/AD_Schizo/data/processed/SCZ_munged_noMHC.sumstats.gz
+Out of 1169439 SNPs, 1163848 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 130.644; 1163848 remain
+Read in summary statistics [3/5] from: C:/AD_Schizo/data/external_munged/MDD_noMHC.sumstats.gz
+Out of 1183458 SNPs, 1176455 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 173.005; 1176455 remain
+Read in summary statistics [4/5] from: C:/AD_Schizo/data/external_munged/Parkinson_noMHC.sumstats.gz
+Out of 1135483 SNPs, 1129388 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 482.73; 1129388 remain
+Read in summary statistics [5/5] from: C:/AD_Schizo/data/external_munged/ASD_noMHC.sumstats.gz
+Out of 1161242 SNPs, 1155308 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 80; 1155308 remain
+          
+Estimating heritability [1/15] for: C:/AD_Schizo/data/processed/AD_munged_noMHC.sumstats.gz
+     
+Please note that the results initially printed to the screen and log file reflect the NON-liability h2 and cov_g. However, a liability conversion is being used for trait C:/AD_Schizo/data/processed/AD_munged_noMHC.sumstats.gz when creating the genetic covariance matrix used as input for Genomic SEM and liability scale results are printed at the end of the log file.
+     
+Heritability Results for trait: C:/AD_Schizo/data/processed/AD_munged_noMHC.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.2731
+Lambda GC: 1.2004
+Intercept: 1.0908 (0.0283)
+Ratio: 0.3324 (0.1037)
+Total Observed Scale h2: 0.0186 (0.0031)
+h2 Z: 5.92
+     
+Calculating genetic covariance [2/15] for traits: C:/AD_Schizo/data/processed/AD_munged_noMHC.sumstats.gz and C:/AD_Schizo/data/processed/SCZ_munged_noMHC.sumstats.gz
+1151304 SNPs remain after merging C:/AD_Schizo/data/processed/AD_munged_noMHC.sumstats.gz and C:/AD_Schizo/data/processed/SCZ_munged_noMHC.sumstats.gz summary statistics
+Results for genetic covariance between: C:/AD_Schizo/data/processed/AD_munged_noMHC.sumstats.gz and C:/AD_Schizo/data/processed/SCZ_munged_noMHC.sumstats.gz
+Mean Z*Z: 0.0639
+Cross trait Intercept: 0.0282 (0.0062)
+Total Observed Scale Genetic Covariance (g_cov): 0.0067 (0.0024)
+g_cov Z: 2.83
+g_cov P-value: 0.0045935
+     
+Calculating genetic covariance [3/15] for traits: C:/AD_Schizo/data/processed/AD_munged_noMHC.sumstats.gz and C:/AD_Schizo/data/external_munged/MDD_noMHC.sumstats.gz
+1162448 SNPs remain after merging C:/AD_Schizo/data/processed/AD_munged_noMHC.sumstats.gz and C:/AD_Schizo/data/external_munged/MDD_noMHC.sumstats.gz summary statistics
+Results for genetic covariance between: C:/AD_Schizo/data/processed/AD_munged_noMHC.sumstats.gz and C:/AD_Schizo/data/external_munged/MDD_noMHC.sumstats.gz
+Mean Z*Z: 0.0038
+Cross trait Intercept: 0.0114 (0.0052)
+Total Observed Scale Genetic Covariance (g_cov): -0.0017 (0.0016)
+g_cov Z: -1.08
+g_cov P-value: 0.2823
+     
+Calculating genetic covariance [4/15] for traits: C:/AD_Schizo/data/processed/AD_munged_noMHC.sumstats.gz and C:/AD_Schizo/data/external_munged/Parkinson_noMHC.sumstats.gz
+1118048 SNPs remain after merging C:/AD_Schizo/data/processed/AD_munged_noMHC.sumstats.gz and C:/AD_Schizo/data/external_munged/Parkinson_noMHC.sumstats.gz summary statistics
+Results for genetic covariance between: C:/AD_Schizo/data/processed/AD_munged_noMHC.sumstats.gz and C:/AD_Schizo/data/external_munged/Parkinson_noMHC.sumstats.gz
+Mean Z*Z: 0.0518
+Cross trait Intercept: 0.0173 (0.005)
+Total Observed Scale Genetic Covariance (g_cov): 0.0036 (0.001)
+g_cov Z: 3.61
+g_cov P-value: 0.0003078
+     
+Calculating genetic covariance [5/15] for traits: C:/AD_Schizo/data/processed/AD_munged_noMHC.sumstats.gz and C:/AD_Schizo/data/external_munged/ASD_noMHC.sumstats.gz
+1142468 SNPs remain after merging C:/AD_Schizo/data/processed/AD_munged_noMHC.sumstats.gz and C:/AD_Schizo/data/external_munged/ASD_noMHC.sumstats.gz summary statistics
+Results for genetic covariance between: C:/AD_Schizo/data/processed/AD_munged_noMHC.sumstats.gz and C:/AD_Schizo/data/external_munged/ASD_noMHC.sumstats.gz
+Mean Z*Z: -0.0014
+Cross trait Intercept: 5e-04 (0.0053)
+Total Observed Scale Genetic Covariance (g_cov): -0.0021 (0.0032)
+g_cov Z: -0.64
+g_cov P-value: 0.52218
+          
+Estimating heritability [6/15] for: C:/AD_Schizo/data/processed/SCZ_munged_noMHC.sumstats.gz
+     
+Please note that the results initially printed to the screen and log file reflect the NON-liability h2 and cov_g. However, a liability conversion is being used for trait C:/AD_Schizo/data/processed/SCZ_munged_noMHC.sumstats.gz when creating the genetic covariance matrix used as input for Genomic SEM and liability scale results are printed at the end of the log file.
+     
+Heritability Results for trait: C:/AD_Schizo/data/processed/SCZ_munged_noMHC.sumstats.gz
+Mean Chi^2 across remaining SNPs: 2.0253
+Lambda GC: 1.749
+Intercept: 1.0567 (0.0134)
+Ratio: 0.0553 (0.013)
+Total Observed Scale h2: 0.3719 (0.0133)
+h2 Z: 28
+     
+Calculating genetic covariance [7/15] for traits: C:/AD_Schizo/data/processed/SCZ_munged_noMHC.sumstats.gz and C:/AD_Schizo/data/external_munged/MDD_noMHC.sumstats.gz
+1162204 SNPs remain after merging C:/AD_Schizo/data/processed/SCZ_munged_noMHC.sumstats.gz and C:/AD_Schizo/data/external_munged/MDD_noMHC.sumstats.gz summary statistics
+Results for genetic covariance between: C:/AD_Schizo/data/processed/SCZ_munged_noMHC.sumstats.gz and C:/AD_Schizo/data/external_munged/MDD_noMHC.sumstats.gz
+Mean Z*Z: 0.2606
+Cross trait Intercept: 0.0641 (0.0063)
+Total Observed Scale Genetic Covariance (g_cov): 0.0664 (0.0052)
+g_cov Z: 12.7
+g_cov P-value: 8.2835e-37
+     
+Calculating genetic covariance [8/15] for traits: C:/AD_Schizo/data/processed/SCZ_munged_noMHC.sumstats.gz and C:/AD_Schizo/data/external_munged/Parkinson_noMHC.sumstats.gz
+1121231 SNPs remain after merging C:/AD_Schizo/data/processed/SCZ_munged_noMHC.sumstats.gz and C:/AD_Schizo/data/external_munged/Parkinson_noMHC.sumstats.gz summary statistics
+Results for genetic covariance between: C:/AD_Schizo/data/processed/SCZ_munged_noMHC.sumstats.gz and C:/AD_Schizo/data/external_munged/Parkinson_noMHC.sumstats.gz
+Mean Z*Z: 0.0042
+Cross trait Intercept: 0.0052 (0.0064)
+Total Observed Scale Genetic Covariance (g_cov): -1e-04 (0.0024)
+g_cov Z: -0.0401
+g_cov P-value: 0.96798
+     
+Calculating genetic covariance [9/15] for traits: C:/AD_Schizo/data/processed/SCZ_munged_noMHC.sumstats.gz and C:/AD_Schizo/data/external_munged/ASD_noMHC.sumstats.gz
+1148458 SNPs remain after merging C:/AD_Schizo/data/processed/SCZ_munged_noMHC.sumstats.gz and C:/AD_Schizo/data/external_munged/ASD_noMHC.sumstats.gz summary statistics
+Results for genetic covariance between: C:/AD_Schizo/data/processed/SCZ_munged_noMHC.sumstats.gz and C:/AD_Schizo/data/external_munged/ASD_noMHC.sumstats.gz
+Mean Z*Z: 0.1258
+Cross trait Intercept: 0.0191 (0.0075)
+Total Observed Scale Genetic Covariance (g_cov): 0.0696 (0.0097)
+g_cov Z: 7.18
+g_cov P-value: 7.1608e-13
+          
+Estimating heritability [10/15] for: C:/AD_Schizo/data/external_munged/MDD_noMHC.sumstats.gz
+     
+Please note that the results initially printed to the screen and log file reflect the NON-liability h2 and cov_g. However, a liability conversion is being used for trait C:/AD_Schizo/data/external_munged/MDD_noMHC.sumstats.gz when creating the genetic covariance matrix used as input for Genomic SEM and liability scale results are printed at the end of the log file.
+     
+Heritability Results for trait: C:/AD_Schizo/data/external_munged/MDD_noMHC.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.2533
+Lambda GC: 1.2233
+Intercept: 0.9959 (0.0081)
+Ratio: -0.0161 (0.0319)
+Total Observed Scale h2: 0.0771 (0.0046)
+h2 Z: 16.8
+     
+Calculating genetic covariance [11/15] for traits: C:/AD_Schizo/data/external_munged/MDD_noMHC.sumstats.gz and C:/AD_Schizo/data/external_munged/Parkinson_noMHC.sumstats.gz
+1127583 SNPs remain after merging C:/AD_Schizo/data/external_munged/MDD_noMHC.sumstats.gz and C:/AD_Schizo/data/external_munged/Parkinson_noMHC.sumstats.gz summary statistics
+Results for genetic covariance between: C:/AD_Schizo/data/external_munged/MDD_noMHC.sumstats.gz and C:/AD_Schizo/data/external_munged/Parkinson_noMHC.sumstats.gz
+Mean Z*Z: 0.0032
+Cross trait Intercept: -0.005 (0.0052)
+Total Observed Scale Genetic Covariance (g_cov): 0.0015 (0.0016)
+g_cov Z: 0.95
+g_cov P-value: 0.34191
+     
+Calculating genetic covariance [12/15] for traits: C:/AD_Schizo/data/external_munged/MDD_noMHC.sumstats.gz and C:/AD_Schizo/data/external_munged/ASD_noMHC.sumstats.gz
+1154386 SNPs remain after merging C:/AD_Schizo/data/external_munged/MDD_noMHC.sumstats.gz and C:/AD_Schizo/data/external_munged/ASD_noMHC.sumstats.gz summary statistics
+Results for genetic covariance between: C:/AD_Schizo/data/external_munged/MDD_noMHC.sumstats.gz and C:/AD_Schizo/data/external_munged/ASD_noMHC.sumstats.gz
+Mean Z*Z: 0.2395
+Cross trait Intercept: 0.1355 (0.0056)
+Total Observed Scale Genetic Covariance (g_cov): 0.0605 (0.0049)
+g_cov Z: 12.2
+g_cov P-value: 1.7501e-34
+          
+Estimating heritability [13/15] for: C:/AD_Schizo/data/external_munged/Parkinson_noMHC.sumstats.gz
+     
+Please note that the results initially printed to the screen and log file reflect the NON-liability h2 and cov_g. However, a liability conversion is being used for trait C:/AD_Schizo/data/external_munged/Parkinson_noMHC.sumstats.gz when creating the genetic covariance matrix used as input for Genomic SEM and liability scale results are printed at the end of the log file.
+     
+Heritability Results for trait: C:/AD_Schizo/data/external_munged/Parkinson_noMHC.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.1363
+Lambda GC: 1.0894
+Intercept: 0.9812 (0.0074)
+Ratio: -0.138 (0.0545)
+Total Observed Scale h2: 0.0165 (0.0017)
+h2 Z: 9.8
+     
+Calculating genetic covariance [14/15] for traits: C:/AD_Schizo/data/external_munged/Parkinson_noMHC.sumstats.gz and C:/AD_Schizo/data/external_munged/ASD_noMHC.sumstats.gz
+1112360 SNPs remain after merging C:/AD_Schizo/data/external_munged/Parkinson_noMHC.sumstats.gz and C:/AD_Schizo/data/external_munged/ASD_noMHC.sumstats.gz summary statistics
+Results for genetic covariance between: C:/AD_Schizo/data/external_munged/Parkinson_noMHC.sumstats.gz and C:/AD_Schizo/data/external_munged/ASD_noMHC.sumstats.gz
+Mean Z*Z: 0.0031
+Cross trait Intercept: -0.002 (0.0049)
+Total Observed Scale Genetic Covariance (g_cov): 0.0013 (0.0029)
+g_cov Z: 0.456
+g_cov P-value: 0.64852
+          
+Estimating heritability [15/15] for: C:/AD_Schizo/data/external_munged/ASD_noMHC.sumstats.gz
+     
+Please note that the results initially printed to the screen and log file reflect the NON-liability h2 and cov_g. However, a liability conversion is being used for trait C:/AD_Schizo/data/external_munged/ASD_noMHC.sumstats.gz when creating the genetic covariance matrix used as input for Genomic SEM and liability scale results are printed at the end of the log file.
+     
+Heritability Results for trait: C:/AD_Schizo/data/external_munged/ASD_noMHC.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.1858
+Lambda GC: 1.1618
+Intercept: 0.9988 (0.0078)
+Ratio: -0.0063 (0.0422)
+Total Observed Scale h2: 0.2034 (0.0156)
+h2 Z: 13.1
+     
+      
+Liability Scale Results
+     
+Liability scale results for: AD
+Total Liability Scale h2: 0.0272 (0.0046)
+Total Liability Scale Genetic Covariance between AD and SCZ: 0.0062 (0.0022)
+     
+Total Liability Scale Genetic Covariance between AD and MDD: -0.0024 (0.0022)
+     
+Total Liability Scale Genetic Covariance between AD and PD: 0.0055 (0.0015)
+     
+Total Liability Scale Genetic Covariance between AD and ASD: -0.0022 (0.0035)
+     
+     
+Liability scale results for: SCZ
+Total Liability Scale h2: 0.2124 (0.0076)
+Total Liability Scale Genetic Covariance between SCZ and MDD: 0.0577 (0.0046)
+     
+Total Liability Scale Genetic Covariance between SCZ and PD: -1e-04 (0.0023)
+     
+Total Liability Scale Genetic Covariance between SCZ and ASD: 0.0468 (0.0065)
+     
+     
+Liability scale results for: MDD
+Total Liability Scale h2: 0.1018 (0.0061)
+Total Liability Scale Genetic Covariance between MDD and PD: 0.0021 (0.0022)
+     
+Total Liability Scale Genetic Covariance between MDD and ASD: 0.062 (0.0051)
+     
+     
+Liability scale results for: PD
+Total Liability Scale h2: 0.026 (0.0027)
+Total Liability Scale Genetic Covariance between PD and ASD: 0.0015 (0.0032)
+     
+     
+Liability scale results for: ASD
+Total Liability Scale h2: 0.1615 (0.0124)
+     
+      
+Genetic Correlation Results
+Genetic Correlation between AD and SCZ: 0.081 (0.0286)
+     
+Genetic Correlation between AD and MDD: -0.0449 (0.0418)
+     
+Genetic Correlation between AD and PD: 0.2066 (0.0573)
+     
+Genetic Correlation between AD and ASD: -0.0336 (0.0525)
+     
+Genetic Correlation between SCZ and MDD: 0.3922 (0.0309)
+     
+Genetic Correlation between SCZ and PD: -0.0012 (0.0306)
+     
+Genetic Correlation between SCZ and ASD: 0.2529 (0.0352)
+     
+Genetic Correlation between MDD and PD: 0.0415 (0.0437)
+     
+Genetic Correlation between MDD and ASD: 0.4832 (0.0395)
+     
+Genetic Correlation between PD and ASD: 0.0225 (0.0494)
+     
+     
+LDSC finished running at 2026-07-27 07:30:13.380898
+Running LDSC for all files took 0 minutes and 43 seconds
+     

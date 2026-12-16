@@ -1,0 +1,6 @@
+trait	rg	se	z	p	label	source	n_eff
+MDD	0.0153	0.0234	0.653	0.5138	Major Depressive Disorder (Wray 2018)	computed_Bellenguez2022	
+BPD	0.0	0.03	0.0		Bipolar Disorder (Anttila 2018; Lambert 2013 AD)	published_LambertAD	
+ADHD	-0.03	0.03	-1.0		ADHD (Anttila 2018; Lambert 2013 AD)	published_LambertAD	
+Parkinson	0.2763	0.0347	7.969	0.0	Parkinson's Disease (Nalls 2019)	computed_Bellenguez2022	
+ASD	-0.0243	0.0284	-0.856	0.3922	Autism Spectrum Disorder (Grove 2019)	computed_Bellenguez2022	

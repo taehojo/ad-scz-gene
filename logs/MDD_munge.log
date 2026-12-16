@@ -1,0 +1,52 @@
+*********************************************************************
+* LD Score Regression (LDSC)
+* Version 3.0.1
+* (C) 2014-2019 Brendan Bulik-Sullivan and Hilary Finucane
+* Broad Institute of MIT and Harvard / MIT Department of Mathematics
+* GNU General Public License v3
+*********************************************************************
+Call: 
+./munge_sumstats.py \
+--sumstats C:\AD_Schizo\data\external_gwas\MDD_munge_input.tsv.gz \
+--out C:\AD_Schizo\data\external_munged\MDD \
+--merge-alleles C:\AD_Schizo\reference\eur_w_ld_chr\w_hm3.snplist \
+--snp SNP \
+--N-col N \
+--a1 A1 \
+--a2 A2 \
+--p P \
+--signed-sumstats OR,1 
+
+Interpreting column names as follows:
+SNP:	Variant ID (e.g., rs number)
+A1:	Allele 1, interpreted as ref allele for signed sumstat.
+A2:	Allele 2, interpreted as non-ref allele for signed sumstat.
+OR:	Directional summary statistic as specified by --signed-sumstats.
+P:	p-Value
+N:	Sample size
+
+Reading list of SNPs for allele merge from C:\AD_Schizo\reference\eur_w_ld_chr\w_hm3.snplist
+Read 1217311 SNPs for allele merge.
+Reading sumstats from C:\AD_Schizo\data\external_gwas\MDD_munge_input.tsv.gz into memory 5000000 SNPs at a time.
+Read 12538969 SNPs from --sumstats file.
+Removed 11327737 SNPs not in --merge-alleles.
+Removed 0 SNPs with missing values.
+Removed 0 SNPs with INFO <= 0.9.
+Removed 0 SNPs with MAF <= 0.01.
+Removed 0 SNPs with out-of-bounds p-values.
+Removed 0 variants that were not SNPs or were strand-ambiguous.
+1211232 SNPs remain.
+Removed 0 SNPs with duplicated rs numbers (1211232 SNPs remain).
+Removed 27440 SNPs with N < 115336.66666666667 (1183792 SNPs remain).
+Median value of SIGNED_SUMSTATS was 1.0, which seems sensible.
+Removed 0 SNPs whose alleles did not match --merge-alleles (1183792 SNPs remain).
+Writing summary statistics for 1217311 SNPs (1183792 with nonmissing beta) to C:\AD_Schizo\data\external_munged\MDD.sumstats.gz.
+
+Metadata:
+Mean chi^2 = 1.26
+Lambda GC = 1.226
+Max chi^2 = 43.127
+113 Genome-wide significant SNPs (some may have been removed by filtering).
+
+Conversion finished at Tue Jun 16 14:32:39 2026
+Total time elapsed: 29.82s

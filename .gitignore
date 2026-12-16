@@ -1,0 +1,19 @@
+# input data and reference files are downloaded separately (see README.md)
+data/
+reference/
+tools/*
+!tools/set_project_root.py
+__pycache__/
+*.pyc
+.Rhistory
+# KEGG pathway gene sets are rebuilt by scripts/09f through the KEGG REST API;
+# KEGG data may not be redistributed, so the file is kept out of the repository
+results/magma/geneset_competitive/kegg_genesets_magma.txt
+# All of Us individual-level files must never be committed
+phenotype_*.tsv
+prs_scores_aou.tsv
+# variant-level statistics of the chr17q21.31 region (written by scripts/13k); they are derived from
+# the source GWAS, whose terms of use do not allow re-posting, so they are rebuilt locally
+results/mapt_r1/E_regional_AD.tsv
+results/mapt_r1/E_regional_SCZ.tsv
+results/mapt_r1/E_conditional_hm3.tsv

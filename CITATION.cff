@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article."
+title: "Shared genetic architecture between Alzheimer's disease and schizophrenia: analysis code"
+authors:
+  - family-names: Lee
+    given-names: Donghyun
+    affiliation: "Department of Radiology and Imaging Sciences, Indiana University School of Medicine"
+  - family-names: Lim
+    given-names: Carol
+    affiliation: "Massachusetts General Hospital, Harvard Medical School"
+  - family-names: Jo
+    given-names: Taeho
+    affiliation: "Department of Radiology and Imaging Sciences, Indiana University School of Medicine"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Shared genetic architecture between Alzheimer's disease and schizophrenia"
+  authors:
+    - family-names: Lee
+      given-names: Donghyun
+    - family-names: Lim
+      given-names: Carol
+    - family-names: Jo
+      given-names: Taeho
+  journal: "Alzheimer's & Dementia"
+  notes: "Manuscript ADJ-D-26-02921 (under revision); update with the DOI on publication."
+repository-code: "https://github.com/taehojo/ad-scz-gene"

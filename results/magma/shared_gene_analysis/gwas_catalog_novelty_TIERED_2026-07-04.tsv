@@ -1,0 +1,30 @@
+gene	ad_tier	scz_tier	ad_source	scz_source
+ALDOA	none	locus_only		Ripke2014(PMID25056061)+2 others via REPORTED GENE(S), no direct MAPPED_GENE
+ARL17B	confirmed	confirmed	PMID25778476 (Mol Psychiatry 2015)	PMID39753749 (Nat Hum Behav 2025) + PMID37467357 (Schizophr Bull 2023)
+ASPHD1	none	locus_only		Ripke2014+3 others via REPORTED GENE(S), no direct MAPPED_GENE
+BTNL2	confirmed	locus_only	PMID39998322 (Alzheimers Dement 2025)	MHC-region REPORTED GENE(S) only (lists of 6-126 genes, PMID28540026); no clean direct MAPPED_GENE=BTNL2 hit for SCZ
+CLU	confirmed	locus_only	33 direct MAPPED_GENE hits since Lambert/Harold 2009	Ripke2014 (PMID25056061) REPORTED GENE(S) only, p=2E-8; no direct MAPPED_GENE=CLU hit for SCZ
+CRHR1	confirmed	confirmed	PMID35589863 (Sci Rep 2022 PRS)	PMID31374203 (AJHG 2019) + PMID33169155 (Schizophr Bull 2020)
+DOC2A	confirmed	locus_only	8 direct MAPPED_GENE hits incl PMID42237039 (Nat Genet 2026)	16p11.2 REPORTED GENE(S) only (Ripke2014+3 others); no direct MAPPED_GENE=DOC2A hit for SCZ
+FIMP1	none	none		
+GDPD3	none	locus_only		16p11.2 REPORTED GENE(S) only (Ripke2014+2 others)
+HIRIP3	none	locus_only		16p11.2 REPORTED GENE(S) only (Ripke2014+2 others)
+HLA-DQB1	confirmed	confirmed	PMID42237039 (Nat Genet 2026) + others	9 direct MAPPED_GENE hits
+HLA-DRA	confirmed	confirmed	8 direct MAPPED_GENE hits	3 direct MAPPED_GENE hits
+INO80E	none	locus_only		16p11.2 REPORTED GENE(S) only (Ripke2014+3 others)
+KANSL1	confirmed	confirmed	PMID35589863 (2022) + PMID34743297 (2021)	PMID35396580 = Trubetskoy et al 2022 itself (this study's own primary SCZ GWAS)
+KCTD13	none	confirmed		5 direct MAPPED_GENE hits incl PMID25056061, PMID35396580=Trubetskoy2022
+LRRC37A	none	none		
+MAPT	confirmed	confirmed	6 direct MAPPED_GENE hits	PMID37467357 (Schizophr Bull 2023, 'Schizophrenia or breast cancer' pleiotropy GWAS), p=7E-17 -- note: pleiotropy-framed study, not dedicated case-control SCZ GWAS
+NSF	none	none		
+PPP4C	none	locus_only		16p11.2 REPORTED GENE(S) only (Ripke2014+2 others)
+SPPL2C	confirmed_lit	none	Dobricic et al 2021 Transl Psychiatry, rs12373123, exome-wide age-of-onset, APOE e4-non-carriers (PMID33637690) -- NOT in GWAS Catalog, found via separate literature search	
+STH	none	none		
+TAOK2	none	confirmed		7 direct MAPPED_GENE hits incl PMID35396580=Trubetskoy2022 itself
+TBX6	confirmed	locus_only	PMID42237039 (Nat Genet 2026) direct	16p11.2 REPORTED GENE(S) only (Ripke2014+2 others)
+TLCD3B	none	locus_only		16p11.2 REPORTED GENE(S) only, via old gene symbol FAM57B (Ripke2014+3 others)
+TMEM219	none	confirmed		5 direct MAPPED_GENE hits
+TSBP1	confirmed	confirmed	PMID39998322 (2025) + PMID35851147 (2022) direct	PMID28540026, jointly MAPPED_GENE='TSBP1-AS1, TSBP1'
+TSBP1-AS1	confirmed	confirmed	PMID39998322 (2025) + PMID35851147 (2022) direct	PMID28540026, jointly MAPPED_GENE='TSBP1-AS1, TSBP1'
+WNT3	confirmed	confirmed	6 direct MAPPED_GENE hits	3 direct MAPPED_GENE hits incl PMID37467357, PMID33686288
+YPEL3	none	locus_only	this study's own SMR/HEIDI found AD-side eQTL pleiotropy (not prior GWAS)	16p11.2 REPORTED GENE(S) only (Ripke2014+3 others)

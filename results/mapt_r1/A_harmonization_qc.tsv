@@ -1,0 +1,4 @@
+trait	n_region_raw	n_hm3_in_region	n_matched_rsid	n_pos_mismatch	n_concordant	n_swapped	n_strand_flip	n_ambiguous	n_mismatch	af_cor_vs_UKB	n_af_diff_gt_0.10	max_af_diff
+AD (Bellenguez, GRCh38)	26716	1259	1224	0	669	555	0	0	0	0.9994	0	0.033
+SCZ (PGC3, GRCh37)	9860	1259	1254	0	0	1254	0	0	0	0.9988	1	0.193
+1000G EUR bim (LD ref used originally)	13240	1259	1258	0	1258			0	0			

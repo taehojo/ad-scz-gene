@@ -1,0 +1,67 @@
+*********************************************************************
+* LD Score Regression (LDSC)
+* Version 3.0.1
+* (C) 2014-2019 Brendan Bulik-Sullivan and Hilary Finucane
+* Broad Institute of MIT and Harvard / MIT Department of Mathematics
+* GNU General Public License v3
+*********************************************************************
+Call: 
+./ldsc.py \
+--out C:\AD_Schizo\results\ldsc\AD_SCZ_rg_free_intercept_noMHC \
+--rg C:\AD_Schizo\data\processed\AD_munged_noMHC.sumstats.gz,C:\AD_Schizo\data\processed\SCZ_munged_noMHC.sumstats.gz \
+--ref-ld-chr C:\AD_Schizo\reference\eur_w_ld_chr\ \
+--w-ld-chr C:\AD_Schizo\reference\eur_w_ld_chr\ \
+--samp-prev 0.1763,0.4088 \
+--pop-prev 0.05,0.01 
+
+Beginning analysis at Thu Aug  6 19:48:04 2026
+Reading summary statistics from C:\AD_Schizo\data\processed\AD_munged_noMHC.sumstats.gz ...
+Read summary statistics for 1198977 SNPs.
+Reading reference panel LD Score from C:\AD_Schizo\reference\eur_w_ld_chr\[1-22] ... (ldscore_fromlist)
+Read reference panel LD Scores for 1290028 SNPs.
+Removing partitioned LD Scores with zero variance.
+Reading regression weight LD Score from C:\AD_Schizo\reference\eur_w_ld_chr\[1-22] ... (ldscore_fromlist)
+Read regression weight LD Scores for 1290028 SNPs.
+After merging with reference panel LD, 1169547 SNPs remain.
+After merging with regression SNP LD, 1169547 SNPs remain.
+Computing rg for phenotype 2/2
+Reading summary statistics from C:\AD_Schizo\data\processed\SCZ_munged_noMHC.sumstats.gz ...
+Read summary statistics for 1216972 SNPs.
+After merging with summary statistics, 1169547 SNPs remain.
+1151304 SNPs with valid alleles.
+
+Heritability of phenotype 1
+---------------------------
+Total Liability scale h2: 0.0278 (0.0046)
+Lambda GC: 1.2038
+Mean Chi^2: 1.2753
+Intercept: 1.0885 (0.0284)
+Ratio: 0.3214 (0.1032)
+
+Heritability of phenotype 2/2
+-----------------------------
+Total Liability scale h2: 0.2126 (0.0072)
+Lambda GC: 1.7491
+Mean Chi^2: 2.0256
+Intercept: 1.0564 (0.0132)
+Ratio: 0.055 (0.0128)
+
+Genetic Covariance
+------------------
+Total Liability scale gencov: 0.0061 (0.0022)
+Mean z1*z2: 0.0641
+Intercept: 0.0287 (0.0062)
+
+Genetic Correlation
+-------------------
+Genetic Correlation: 0.0787 (0.0282)
+Z-score: 2.7944
+P: 0.0052
+
+
+Summary of Genetic Correlation Results
+                                                     p1                                                       p2     rg     se      z      p  h2_liab  h2_liab_se  h2_int  h2_int_se  gcov_int  gcov_int_se
+C:\AD_Schizo\data\processed\AD_munged_noMHC.sumstats.gz C:\AD_Schizo\data\processed\SCZ_munged_noMHC.sumstats.gz 0.0787 0.0282 2.7944 0.0052   0.2126      0.0072  1.0564     0.0132    0.0287       0.0062
+
+Analysis finished at Thu Aug  6 19:48:16 2026
+Total time elapsed: 11.71s

@@ -1,0 +1,317 @@
+Running LAVA version 0.1.5
+=== [05] LAVA local rg start: 2026-12-15 16:55:26 ===
+[1/4] Setting up reference panel and loci...
+  Merged reference panel OK
+[2/4] Preparing summary statistics for LAVA...
+  Loaded AD LAVA sumstats from cache
+  Loaded SCZ LAVA sumstats from cache
+[3/4] Building LAVA input info and loci files...
+  Loci: 1703 LD blocks from C:/AD_Schizo/reference/ld_blocks/berisa_pickrell_EUR_hg19.bed 
+[4/4] Running LAVA local rg (univ filter -> bivar)...
+  Cross-trait LDSC intercept (gcov_int): 0.0288 
+  Sample overlap matrix written: C:/AD_Schizo/data/processed/lava_sample_overlap.txt 
+[1] "...Processing input info"
+[1] "...** All phenotypes treated as BINARY ('AD', 'SCZ')"
+[1] "...Reading in sumstats"
+[1] "...Reading in SNP info from reference data"
+[1] "...Extracting common SNPs"
+[1] "... 6868230 SNPs shared across data sets"
+[1] "...Aligning effect alleles to reference data set"
+[1] "...Removing 1034691 SNPs which could not be aligned, 5833539 remaining"
+  Bonferroni threshold: 2.94e-05 
+  Processed 25 / 1703 blocks; 17 bivariate tests; 17:02:24 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC28; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC45; Dropping these as they cannot be analysed"
+  Processed 50 / 1703 blocks; 28 bivariate tests; 17:06:19 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC51; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC54; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'SCZ' in locus LOC64; Dropping these as they cannot be analysed"
+Warning: correlation estimates too far out of bounds (+-1.25) for phenotype(s) AD ~ SCZ (-1.363) in locus LOC70. Values will be set to NA. To change this threshold, modify the 'param.lim' argument
+  Processed 75 / 1703 blocks; 39 bivariate tests; 17:10:41 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC76; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC87; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'SCZ' in locus LOC90; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC94; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC96; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC97; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC100; Dropping these as they cannot be analysed"
+  Processed 100 / 1703 blocks; 52 bivariate tests; 17:15:03 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC115; Dropping these as they cannot be analysed"
+  Processed 125 / 1703 blocks; 72 bivariate tests; 17:19:03 
+  Processed 150 / 1703 blocks; 93 bivariate tests; 17:23:04 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC155; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC161; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC165; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC167; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC168; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC174; Dropping these as they cannot be analysed"
+  Processed 175 / 1703 blocks; 105 bivariate tests; 17:26:56 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC184; Dropping these as they cannot be analysed"
+[1] "Error: Fewer than 2 PCs in locus LOC189"
+  Processed 200 / 1703 blocks; 120 bivariate tests; 17:30:36 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC222; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC223; Dropping these as they cannot be analysed"
+  Processed 225 / 1703 blocks; 130 bivariate tests; 17:34:12 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC231; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC248; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC250; Dropping these as they cannot be analysed"
+  Processed 250 / 1703 blocks; 139 bivariate tests; 17:37:57 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC260; Dropping these as they cannot be analysed"
+  Processed 275 / 1703 blocks; 155 bivariate tests; 17:42:05 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC291; Dropping these as they cannot be analysed"
+  Processed 300 / 1703 blocks; 167 bivariate tests; 17:45:57 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC320; Dropping these as they cannot be analysed"
+  Processed 325 / 1703 blocks; 182 bivariate tests; 17:49:45 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC332; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC333; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC334; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC335; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC337; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC340; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC341; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC344; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC345; Dropping these as they cannot be analysed"
+  Processed 350 / 1703 blocks; 188 bivariate tests; 17:53:34 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC353; Dropping these as they cannot be analysed"
+  Processed 375 / 1703 blocks; 201 bivariate tests; 17:57:19 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC378; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC387; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC399; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC400; Dropping these as they cannot be analysed"
+  Processed 400 / 1703 blocks; 215 bivariate tests; 18:01:04 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC403; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC414; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC417; Dropping these as they cannot be analysed"
+  Processed 425 / 1703 blocks; 233 bivariate tests; 18:04:34 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC426; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC428; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC436; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC438; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC441; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC444; Dropping these as they cannot be analysed"
+  Processed 450 / 1703 blocks; 245 bivariate tests; 18:08:41 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC473; Dropping these as they cannot be analysed"
+  Processed 475 / 1703 blocks; 260 bivariate tests; 18:12:52 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC477; Dropping these as they cannot be analysed"
+
+=== restarted 2026-12-16 09:20:04: the first process ended when the computer session closed (last checkpoint: block 475); this process continues from the checkpoint ===
+Running LAVA version 0.1.5
+=== [05] LAVA local rg start: 2026-12-16 09:20:05 ===
+[1/4] Setting up reference panel and loci...
+  Merged reference panel OK
+[2/4] Preparing summary statistics for LAVA...
+  Loaded AD LAVA sumstats from cache
+  Loaded SCZ LAVA sumstats from cache
+[3/4] Building LAVA input info and loci files...
+  Loci: 1703 LD blocks from C:/AD_Schizo/reference/ld_blocks/berisa_pickrell_EUR_hg19.bed 
+[4/4] Running LAVA local rg (univ filter -> bivar)...
+  Cross-trait LDSC intercept (gcov_int): 0.0288 
+  Sample overlap matrix written: C:/AD_Schizo/data/processed/lava_sample_overlap.txt 
+[1] "...Processing input info"
+[1] "...** All phenotypes treated as BINARY ('AD', 'SCZ')"
+[1] "...Reading in sumstats"
+[1] "...Reading in SNP info from reference data"
+[1] "...Extracting common SNPs"
+[1] "... 6868230 SNPs shared across data sets"
+[1] "...Aligning effect alleles to reference data set"
+[1] "...Removing 1034691 SNPs which could not be aligned, 5833539 remaining"
+  Bonferroni threshold: 2.94e-05 
+  Continuing after block 475 of 1703 (checkpoint saved 2026-12-15 18:12:52 )
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC477; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC487; Dropping these as they cannot be analysed"
+  Processed 500 / 1703 blocks; 271 bivariate tests; 09:25:40 
+  Processed 525 / 1703 blocks; 282 bivariate tests; 09:29:15 
+[1] "Error: Negative variance estimate for all phenotypes in locus LOC539. This locus cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC541; Dropping these as they cannot be analysed"
+  Processed 550 / 1703 blocks; 298 bivariate tests; 09:32:51 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC560; Dropping these as they cannot be analysed"
+  Processed 575 / 1703 blocks; 313 bivariate tests; 09:36:09 
+[1] "Warning: Negative variance estimate for phenotype(s) 'SCZ' in locus LOC583; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC585; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC586; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC588; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC590; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC594; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC595; Dropping these as they cannot be analysed"
+  Processed 600 / 1703 blocks; 327 bivariate tests; 09:39:23 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC606; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC608; Dropping these as they cannot be analysed"
+  Processed 625 / 1703 blocks; 346 bivariate tests; 09:42:34 
+[1] "Error: Negative variance estimate for all phenotypes in locus LOC631. This locus cannot be analysed"
+  Processed 650 / 1703 blocks; 362 bivariate tests; 09:45:26 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC668; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC669; Dropping these as they cannot be analysed"
+  Processed 675 / 1703 blocks; 368 bivariate tests; 09:47:27 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC681; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC687; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC690; Dropping these as they cannot be analysed"
+[1] "Error: Negative variance estimate for all phenotypes in locus LOC695. This locus cannot be analysed"
+  Processed 700 / 1703 blocks; 381 bivariate tests; 09:50:43 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC712; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'SCZ' in locus LOC721; Dropping these as they cannot be analysed"
+  Processed 725 / 1703 blocks; 399 bivariate tests; 09:53:42 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC726; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC744; Dropping these as they cannot be analysed"
+  Processed 750 / 1703 blocks; 412 bivariate tests; 09:56:35 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC754; Dropping these as they cannot be analysed"
+  Processed 775 / 1703 blocks; 428 bivariate tests; 10:00:07 
+[1] "Warning: Negative variance estimate for phenotype(s) 'SCZ' in locus LOC784; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'SCZ' in locus LOC786; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC788; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC796; Dropping these as they cannot be analysed"
+  Processed 800 / 1703 blocks; 444 bivariate tests; 10:04:46 
+  Processed 825 / 1703 blocks; 458 bivariate tests; 10:08:18 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC829; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC844; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC850; Dropping these as they cannot be analysed"
+  Processed 850 / 1703 blocks; 474 bivariate tests; 10:11:57 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC858; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC859; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC874; Dropping these as they cannot be analysed"
+  Processed 875 / 1703 blocks; 490 bivariate tests; 10:16:31 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC900; Dropping these as they cannot be analysed"
+  Processed 900 / 1703 blocks; 505 bivariate tests; 10:21:02 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC902; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC916; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC917; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC921; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC923; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC924; Dropping these as they cannot be analysed"
+  Processed 925 / 1703 blocks; 515 bivariate tests; 10:25:44 
+  Processed 950 / 1703 blocks; 531 bivariate tests; 10:30:32 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC965; Dropping these as they cannot be analysed"
+  Processed 975 / 1703 blocks; 541 bivariate tests; 10:34:35 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC979; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC980; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC986; Dropping these as they cannot be analysed"
+Warning: correlation estimates too far out of bounds (+-1.25) for phenotype(s) AD ~ SCZ (-1.607) in locus LOC987. Values will be set to NA. To change this threshold, modify the 'param.lim' argument
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC999; Dropping these as they cannot be analysed"
+  Processed 1000 / 1703 blocks; 557 bivariate tests; 10:39:43 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1011; Dropping these as they cannot be analysed"
+Warning: correlation estimates too far out of bounds (+-1.25) for phenotype(s) AD ~ SCZ (-1.346) in locus LOC1018. Values will be set to NA. To change this threshold, modify the 'param.lim' argument
+  Processed 1025 / 1703 blocks; 575 bivariate tests; 10:44:00 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1027; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1031; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1046; Dropping these as they cannot be analysed"
+  Processed 1050 / 1703 blocks; 586 bivariate tests; 10:48:31 
+[1] "Error: Negative variance estimate for all phenotypes in locus LOC1055. This locus cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1058; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1067; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1070; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1073; Dropping these as they cannot be analysed"
+  Processed 1075 / 1703 blocks; 600 bivariate tests; 10:53:21 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1089; Dropping these as they cannot be analysed"
+[1] "Error: Negative variance estimate for all phenotypes in locus LOC1094. This locus cannot be analysed"
+[1] "Error: Negative variance estimate for all phenotypes in locus LOC1095. This locus cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1098; Dropping these as they cannot be analysed"
+  Processed 1100 / 1703 blocks; 614 bivariate tests; 10:57:40 
+[1] "Warning: Negative variance estimate for phenotype(s) 'SCZ' in locus LOC1113; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1120; Dropping these as they cannot be analysed"
+  Processed 1125 / 1703 blocks; 626 bivariate tests; 11:00:57 
+[1] "Warning: Negative variance estimate for phenotype(s) 'SCZ' in locus LOC1128; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1139; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1150; Dropping these as they cannot be analysed"
+  Processed 1150 / 1703 blocks; 641 bivariate tests; 11:04:03 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1168; Dropping these as they cannot be analysed"
+  Processed 1175 / 1703 blocks; 660 bivariate tests; 11:06:55 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1184; Dropping these as they cannot be analysed"
+[1] "Error: none of specified SNP IDs are present in reference data"
+  Processed 1200 / 1703 blocks; 672 bivariate tests; 11:10:03 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1202; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1203; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1206; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1216; Dropping these as they cannot be analysed"
+  Processed 1225 / 1703 blocks; 687 bivariate tests; 11:13:23 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1246; Dropping these as they cannot be analysed"
+  Processed 1250 / 1703 blocks; 701 bivariate tests; 11:16:47 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1258; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1273; Dropping these as they cannot be analysed"
+  Processed 1275 / 1703 blocks; 715 bivariate tests; 11:20:09 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1285; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1286; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1288; Dropping these as they cannot be analysed"
+  Processed 1300 / 1703 blocks; 731 bivariate tests; 11:23:47 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1303; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1307; Dropping these as they cannot be analysed"
+  Processed 1325 / 1703 blocks; 745 bivariate tests; 11:27:12 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1332; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1335; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1336; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1341; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1348; Dropping these as they cannot be analysed"
+  Processed 1350 / 1703 blocks; 757 bivariate tests; 11:30:16 
+[1] "Warning: Negative variance estimate for phenotype(s) 'SCZ' in locus LOC1365; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1366; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1367; Dropping these as they cannot be analysed"
+  Processed 1375 / 1703 blocks; 774 bivariate tests; 11:33:44 
+[1] "Warning: Negative variance estimate for phenotype(s) 'SCZ' in locus LOC1378; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'SCZ' in locus LOC1379; Dropping these as they cannot be analysed"
+[1] "Error: Negative variance estimate for all phenotypes in locus LOC1380. This locus cannot be analysed"
+[1] "Error: Negative variance estimate for all phenotypes in locus LOC1382. This locus cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1385; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1395; Dropping these as they cannot be analysed"
+  Processed 1400 / 1703 blocks; 790 bivariate tests; 11:36:18 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1403; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1413; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1415; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1418; Dropping these as they cannot be analysed"
+  Processed 1425 / 1703 blocks; 808 bivariate tests; 11:39:39 
+[1] "Warning: Negative variance estimate for phenotype(s) 'SCZ' in locus LOC1440; Dropping these as they cannot be analysed"
+  Processed 1450 / 1703 blocks; 824 bivariate tests; 11:42:17 
+[1] "Warning: Negative variance estimate for phenotype(s) 'SCZ' in locus LOC1454; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'SCZ' in locus LOC1455; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1462; Dropping these as they cannot be analysed"
+  Processed 1475 / 1703 blocks; 846 bivariate tests; 11:45:58 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1494; Dropping these as they cannot be analysed"
+  Processed 1500 / 1703 blocks; 866 bivariate tests; 11:48:56 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1513; Dropping these as they cannot be analysed"
+  Processed 1525 / 1703 blocks; 882 bivariate tests; 11:52:00 
+[1] "Warning: Negative variance estimate for phenotype(s) 'SCZ' in locus LOC1538; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'SCZ' in locus LOC1540; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1546; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1548; Dropping these as they cannot be analysed"
+  Processed 1550 / 1703 blocks; 894 bivariate tests; 11:55:02 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1556; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1558; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1559; Dropping these as they cannot be analysed"
+  Processed 1575 / 1703 blocks; 909 bivariate tests; 11:58:17 
+[1] "Warning: Negative variance estimate for phenotype(s) 'SCZ' in locus LOC1577; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'SCZ' in locus LOC1579; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'SCZ' in locus LOC1596; Dropping these as they cannot be analysed"
+  Processed 1600 / 1703 blocks; 921 bivariate tests; 12:00:55 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1605; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1620; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'SCZ' in locus LOC1623; Dropping these as they cannot be analysed"
+  Processed 1625 / 1703 blocks; 938 bivariate tests; 12:04:01 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1635; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'SCZ' in locus LOC1642; Dropping these as they cannot be analysed"
+  Processed 1650 / 1703 blocks; 957 bivariate tests; 12:07:16 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1659; Dropping these as they cannot be analysed"
+  Processed 1675 / 1703 blocks; 976 bivariate tests; 12:10:18 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1679; Dropping these as they cannot be analysed"
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1690; Dropping these as they cannot be analysed"
+  Processed 1700 / 1703 blocks; 992 bivariate tests; 12:13:13 
+[1] "Warning: Negative variance estimate for phenotype(s) 'AD' in locus LOC1701; Dropping these as they cannot be analysed"
+
+Blocks by outcome:
+                                                status     N
+                                                <char> <int>
+1:                                      bivariate test   991
+2:         univariate test only (prefilter not passed)   521
+3:      univariate test only (one trait not estimable)   166
+4:                               not processed by LAVA    10
+5:                                       excluded: MHC    10
+6: bivariate test (estimate out of bounds, no P value)     3
+7:                       fewer SNPs than LAVA_MIN_SNPS     2
+
+Univariate results: 3196 loci
+
+Bivariate local rg results: 994 loci tested
+Bonferroni threshold (0.05 / 994 ): 5.03e-05 
+  (conservative: 0.05 / n_total_loci = 2.94e-05 )
+Significant (Bonferroni bivar): 1 
+      LOC   CHR     START      STOP       rho           p
+   <char> <int>     <int>     <int>     <num>       <num>
+1: LOC706     6 112345014 114220833 -0.942604 4.51941e-05
+
+=== [05] LAVA local rg done: 2026-12-16 12:13:40 ===

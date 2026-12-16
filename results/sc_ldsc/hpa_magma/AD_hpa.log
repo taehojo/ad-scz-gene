@@ -1,0 +1,40 @@
+Welcome to MAGMA v1.10 (win/s)
+Using flags:
+	--gene-results C:/AD_Schizo/results/magma/AD_genes.genes.raw
+	--gene-covar C:/AD_Schizo/results/sc_ldsc/hpa_magma/hpa_brain_log2ncpm.txt
+	--model condition-hide=Average direction=greater
+	--out C:/AD_Schizo/results/sc_ldsc/hpa_magma/AD_hpa
+
+Start time is 10:29:20, Thursday 10 Dec 2026
+
+Reading file C:/AD_Schizo/results/magma/AD_genes.genes.raw... 
+	18298 genes read from file
+Loading gene-level covariates...
+Reading file C:/AD_Schizo/results/sc_ldsc/hpa_magma/hpa_brain_log2ncpm.txt... 
+	detected 11 variables in file (using all)
+	found 11 valid gene covariates, for 17677 genes defined in genotype data
+Processing missing values...
+	found 621 genes not present in all input files: removing these from analysis
+	17677 genes remaining in analysis
+Preparing variables for analysis...
+	truncating Z-scores 3 points below zero or 6 standard deviations above the mean
+	truncating covariate values more than 5 standard deviations from the mean
+	total variables available for analysis: 11 gene covariates
+
+Parsing model specifications...
+Inverting gene-gene correlation matrix...
+Performing regression analysis...
+	testing direction: one-sided, positive (sets), one-sided, positive (covar)
+	conditioning on internal variables:
+		gene size, log(gene size)
+		gene density, log(gene density)
+		sample size, log(sample size)
+		inverse mac, log(inverse mac)
+	conditioning on input variables (no output):
+		Average (covar)
+	analysing individual variables
+
+	analysing single-variable models (number of models: 10)
+	writing results to file C:/AD_Schizo/results/sc_ldsc/hpa_magma/AD_hpa.gsa.out.txt
+
+End time is 10:29:42, Thursday 10 Dec 2026 (elapsed: 00:00:22)

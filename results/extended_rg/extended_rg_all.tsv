@@ -1,0 +1,21 @@
+trait1	trait1_name	trait2	trait2_name	rg	se	z	p	source	focal_pair
+AD	Alzheimer's disease (Bellenguez 2022)	Parkinson	Parkinson's disease	0.2763	0.0347	7.962536023054755	1.6854851922442006e-15	This_study_Bellenguez2022	False
+AD	Alzheimer's disease (Bellenguez 2022)	T2D	Type 2 diabetes	0.194	0.067	2.8955223880597014	0.0037852802771523	Anttila2018	False
+AD	Alzheimer's disease (Bellenguez 2022)	Stroke	Stroke	0.19	0.063	3.015873015873016	0.0025624054661174474	Malik2018	False
+AD	Alzheimer's disease (Bellenguez 2022)	SCZ	Schizophrenia (PGC3 2022)	0.1305	0.0153	8.529411764705882	1.4709373998579212e-17	This study (LDSC)	True
+AD	Alzheimer's disease (Bellenguez 2022)	CAD	Coronary artery disease	0.108	0.068	1.588235294117647	0.11223314296829574	Anttila2018	False
+AD	Alzheimer's disease (Bellenguez 2022)	BPD	Bipolar disorder	0.043	0.076	0.5657894736842105	0.5715369030130923	Anttila2018	False
+AD	Alzheimer's disease (Bellenguez 2022)	ADHD	ADHD	0.042	0.058	0.7241379310344828	0.46898105972315063	Demontis2019/Anttila2018	False
+AD	Alzheimer's disease (Bellenguez 2022)	MDD	Major depressive disorder	0.0153	0.0234	0.6538461538461539	0.5132109278759751	This_study_Bellenguez2022	False
+AD	Alzheimer's disease (Bellenguez 2022)	ASD	Autism spectrum disorder	-0.0243	0.0284	-0.8556338028169013	0.3922003664205682	This_study_Bellenguez2022	False
+SCZ	Schizophrenia (PGC3 2022)	BPD	Bipolar disorder	0.702	0.008	87.74999999999999	0.0	Lee2019	False
+SCZ	Schizophrenia (PGC3 2022)	PTSD	PTSD	0.396	0.034	11.647058823529411	2.3751549696134074e-31	Nievergelt2019	False
+SCZ	Schizophrenia (PGC3 2022)	MDD	Major depressive disorder	0.342	0.018	19.000000000000004	1.705444790526049e-80	Wray2018	False
+SCZ	Schizophrenia (PGC3 2022)	OCD	Obsessive-compulsive disorder	0.282	0.042	6.7142857142857135	1.8898968170348815e-11	Arnold2018	False
+SCZ	Schizophrenia (PGC3 2022)	Tourette	Tourette syndrome	0.262	0.05	5.24	1.6057659722991734e-07	Yu2019	False
+SCZ	Schizophrenia (PGC3 2022)	Anorexia	Anorexia nervosa	0.239	0.04	5.975	2.3009018319632725e-09	Watson2019	False
+SCZ	Schizophrenia (PGC3 2022)	ASD	Autism spectrum disorder	0.236	0.029	8.137931034482758	4.02089759589674e-16	Grove2019	False
+SCZ	Schizophrenia (PGC3 2022)	ADHD	ADHD	0.212	0.019	11.157894736842104	6.552486486712424e-29	Demontis2019	False
+SCZ	Schizophrenia (PGC3 2022)	Parkinson	Parkinson's disease	0.06	0.029	2.068965517241379	0.03854932265205731	Anttila2018	False
+SCZ	Schizophrenia (PGC3 2022)	Education	Educational attainment	-0.062	0.017	-3.6470588235294117	0.00026525921507335664	Lee2018	False
+SCZ	Schizophrenia (PGC3 2022)	Intelligence	Intelligence (cognitive ability)	-0.222	0.012	-18.5	2.0647397379125992e-76	Savage2018	False

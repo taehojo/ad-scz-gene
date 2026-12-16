@@ -1,0 +1,2 @@
+test	R2_exposure	R2_outcome	z	p	correct_direction	full_ivw_beta	full_ivw_p	full_ivw_Q	n_snps	n_loo_flip_nonsig
+MR-Steiger	0.0446471657696546	0.000630230710328561	60.8011180560755	0	TRUE	0.0374335072768906	0.0451078870993728	297.935345380524	130	38

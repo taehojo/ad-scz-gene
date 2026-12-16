@@ -1,0 +1,52 @@
+*********************************************************************
+* LD Score Regression (LDSC)
+* Version 3.0.1
+* (C) 2014-2019 Brendan Bulik-Sullivan and Hilary Finucane
+* Broad Institute of MIT and Harvard / MIT Department of Mathematics
+* GNU General Public License v3
+*********************************************************************
+Call: 
+./munge_sumstats.py \
+--sumstats C:\AD_Schizo\data\external_gwas\Parkinson_munge_input.tsv.gz \
+--out C:\AD_Schizo\data\external_munged\Parkinson \
+--merge-alleles C:\AD_Schizo\reference\eur_w_ld_chr\w_hm3.snplist \
+--snp SNP \
+--N-col N \
+--a1 A1 \
+--a2 A2 \
+--p P \
+--signed-sumstats BETA,0 
+
+Interpreting column names as follows:
+SNP:	Variant ID (e.g., rs number)
+A1:	Allele 1, interpreted as ref allele for signed sumstat.
+A2:	Allele 2, interpreted as non-ref allele for signed sumstat.
+BETA:	Directional summary statistic as specified by --signed-sumstats.
+P:	p-Value
+N:	Sample size
+
+Reading list of SNPs for allele merge from C:\AD_Schizo\reference\eur_w_ld_chr\w_hm3.snplist
+Read 1217311 SNPs for allele merge.
+Reading sumstats from C:\AD_Schizo\data\external_gwas\Parkinson_munge_input.tsv.gz into memory 5000000 SNPs at a time.
+Read 17443053 SNPs from --sumstats file.
+Removed 16230258 SNPs not in --merge-alleles.
+Removed 0 SNPs with missing values.
+Removed 0 SNPs with INFO <= 0.9.
+Removed 0 SNPs with MAF <= 0.01.
+Removed 0 SNPs with out-of-bounds p-values.
+Removed 776 variants that were not SNPs or were strand-ambiguous.
+1212019 SNPs remain.
+Removed 0 SNPs with duplicated rs numbers (1212019 SNPs remain).
+Removed 76039 SNPs with N < 321820.0 (1135980 SNPs remain).
+Median value of SIGNED_SUMSTATS was 0.0, which seems sensible.
+Removed 171 SNPs whose alleles did not match --merge-alleles (1135809 SNPs remain).
+Writing summary statistics for 1217311 SNPs (1135809 with nonmissing beta) to C:\AD_Schizo\data\external_munged\Parkinson.sumstats.gz.
+
+Metadata:
+Mean chi^2 = 1.137
+Lambda GC = 1.091
+Max chi^2 = 180.422
+276 Genome-wide significant SNPs (some may have been removed by filtering).
+
+Conversion finished at Tue Jun 16 14:37:11 2026
+Total time elapsed: 34.36s

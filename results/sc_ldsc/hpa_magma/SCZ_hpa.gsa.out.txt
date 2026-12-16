@@ -1,0 +1,15 @@
+# TOTAL_GENES = 17582
+# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)
+# CONDITIONED_INTERNAL = gene size, gene density, sample size, inverse mac, log(gene size), log(gene density), log(sample size), log(inverse mac)
+# CONDITIONED_HIDDEN = Average (covar)
+VARIABLE                             TYPE  NGENES         BETA     BETA_STD           SE            P FULL_NAME
+astrocytes                          COVAR   17582     -0.01923    -0.048104     0.010306      0.96896 astrocytes
+bergmann_glia                       COVAR   17582   -0.0017828   -0.0045722     0.009227       0.5766 bergmann_glia
+brain_excitatory_neurons            COVAR   17582     0.067206      0.16995     0.010043   1.1429e-11 brain_excitatory_neurons
+brain_inhibitory_neurons            COVAR   17582     0.066882       0.1697     0.010107   1.8916e-11 brain_inhibitory_neurons
+choroid_plexus_epithelial_ce...     COVAR   17582    -0.042996     -0.11805    0.0066163            1 choroid_plexus_epithelial_cells
+ependymal_cells                     COVAR   17582    -0.026617    -0.067477    0.0081801      0.99943 ependymal_cells
+microglia                           COVAR   17582    -0.016683    -0.042553    0.0063779      0.99554 microglia
+oligodendrocyte_progenitor_c...     COVAR   17582    0.0070846     0.018295     0.010716      0.25428 oligodendrocyte_progenitor_cells
+oligodendrocytes                    COVAR   17582    0.0065326     0.017094    0.0090164      0.23438 oligodendrocytes
+other_brain_neurons                 COVAR   17582     0.053765      0.13219     0.010065   4.6775e-08 other_brain_neurons

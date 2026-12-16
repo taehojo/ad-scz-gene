@@ -1,0 +1,27 @@
+15:44:07 Loading full superset window chr17:44,114,010-47,114,010 once...
+15:44:43     5 duplicated variant rows removed
+15:44:58     SCZ chr17: 356 positions without a GRCh38 position on chr17
+15:44:58 AD 17073 rows, SCZ 6833 rows loaded
+15:44:58     3295 AD, 1499 SCZ, 1387 shared variants (1387 shared positions)
+15:44:58 +/-250kb (1387 SNPs): PP.H4=0.561 PP.H3=0.439 lead_dist=165kb
+15:44:58     7136 AD, 3210 SCZ, 2997 shared variants (2997 shared positions)
+15:44:58 +/-500kb (2997 SNPs): PP.H4=0.887 PP.H3=0.113 lead_dist=4kb
+15:44:58     9721 AD, 4375 SCZ, 3959 shared variants (3959 shared positions)
+15:44:58 +/-750kb (3959 SNPs): PP.H4=0.911 PP.H3=0.089 lead_dist=81kb
+15:44:58     11299 AD, 4903 SCZ, 4453 shared variants (4453 shared positions)
+15:44:58 +/-1000kb (4453 SNPs): PP.H4=0.911 PP.H3=0.089 lead_dist=81kb
+15:44:58     13823 AD, 5683 SCZ, 5191 shared variants (5191 shared positions)
+15:44:58 +/-1250kb (5191 SNPs): PP.H4=0.906 PP.H3=0.094 lead_dist=81kb
+15:44:58     17073 AD, 6833 SCZ, 6299 shared variants (6299 shared positions)
+15:44:58 +/-1500kb (6299 SNPs): PP.H4=0.642 PP.H3=0.358 lead_dist=1836kb
+
+==========================================================================================
+17q21 COLOC WINDOW-SIZE SENSITIVITY (center=rs382362, chr17:45,614,010 hg38)
+==========================================================================================
+ half_width_kb  n_snps  lead_dist_kb    PP.H4    PP.H3        PP.H1    PP.H2
+           250    1387       165.081 0.561375 0.438571 7.451672e-06 0.000047
+           500    2997         4.239 0.886506 0.113490 1.048327e-06 0.000003
+           750    3959        81.011 0.911219 0.088779 5.327746e-07 0.000002
+          1000    4453        81.011 0.911218 0.088779 5.327791e-07 0.000002
+          1250    5191        81.011 0.906204 0.093794 5.617693e-07 0.000002
+          1500    6299      1835.597 0.642403 0.357594 2.125089e-06 0.000001

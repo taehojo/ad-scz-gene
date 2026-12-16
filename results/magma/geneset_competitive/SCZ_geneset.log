@@ -1,0 +1,34 @@
+Welcome to MAGMA v1.10 (win/s)
+Using flags:
+	--gene-results C:/AD_Schizo/results/magma/SCZ_genes.genes.raw
+	--set-annot C:/AD_Schizo/results/magma/geneset_competitive/kegg_genesets_magma.txt
+	--out C:/AD_Schizo/results/magma/geneset_competitive/SCZ_geneset
+
+Start time is 08:03:09, Monday 22 Jun 2026
+
+Reading file C:/AD_Schizo/results/magma/SCZ_genes.genes.raw... 
+	18167 genes read from file
+Loading gene-set annotation...
+Reading file C:/AD_Schizo/results/magma/geneset_competitive/kegg_genesets_magma.txt... 
+	353 gene-set definitions read from file
+	found 353 gene sets containing genes defined in genotype data (containing a total of 7967 unique genes)
+Preparing variables for analysis...
+	truncating Z-scores 3 points below zero or 6 standard deviations above the mean
+	truncating covariate values more than 5 standard deviations from the mean
+	total variables available for analysis: 353 gene sets
+
+Parsing model specifications...
+Inverting gene-gene correlation matrix...
+Performing regression analysis...
+	testing direction: one-sided, positive (sets), two-sided (covar)
+	conditioning on internal variables:
+		gene size, log(gene size)
+		gene density, log(gene density)
+		sample size, log(sample size)
+		inverse mac, log(inverse mac)
+	analysing individual variables
+
+	analysing single-variable models (number of models: 353)
+	writing results to file C:/AD_Schizo/results/magma/geneset_competitive/SCZ_geneset.gsa.out.txt
+
+End time is 08:03:30, Monday 22 Jun 2026 (elapsed: 00:00:21)

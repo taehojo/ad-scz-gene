@@ -1,0 +1,4 @@
+label	block_file	n_blocks_in_file	universe_n	n_units	n_genes_in_blocks	n_blocks_with_genes	n_single_no_position	n_single_outside_blocks	largest_block	K	n	observed_overlap	null_mean	null_p95	null_max	empirical_p	n_perm
+MAGMA 29-gene overlap (AD P<2.5e-6, SCZ P<2.5e-6)	berisa_pickrell_EUR_hg19.bed	1703	18160	1566	18160	1566	0	0	98	170	632	29	5.925	30.0	155	0.05366494633505366	1000000
+TWAS 105-gene overlap (S-PrediXcan, brain-only, FDR<5%)	berisa_pickrell_EUR_hg19.bed	1703	16648	1568	16634	1554	14	0	86	385	2306	105	53.308	110.0	294	0.06612993387006613	1000000
+TWAS 87-gene overlap (S-MultiXcan, FDR<5%)	berisa_pickrell_EUR_hg19.bed	1703	16648	1568	16634	1554	14	0	86	361	2026	87	43.941	97.0	244	0.08335391664608335	1000000

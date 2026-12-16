@@ -1,0 +1,66 @@
+Welcome to MAGMA v1.10 (win/s)
+Using flags:
+	--annotate window=10,10
+	--snp-loc C:/AD_Schizo/results/magma/wightman_sensitivity/wightman_snps.txt
+	--gene-loc C:/AD_Schizo/reference/magma/NCBI37/NCBI37.gene.loc
+	--out C:/AD_Schizo/results/magma/wightman_sensitivity/wightman_annot
+
+Start time is 21:19:10, Friday 14 Aug 2026
+
+Starting annotation...
+Reading gene locations from file C:/AD_Schizo/reference/magma/NCBI37/NCBI37.gene.loc... 
+	adding window: 10000bp
+	19427 gene locations read from file
+	chromosome  1: 2016 genes
+	chromosome  2: 1226 genes
+	chromosome  3: 1050 genes
+	chromosome  4: 745 genes
+	chromosome  5: 856 genes
+	chromosome  6: 1016 genes
+	chromosome  7: 906 genes
+	chromosome  8: 669 genes
+	chromosome  9: 775 genes
+	chromosome 10: 723 genes
+	chromosome 11: 1275 genes
+	chromosome 12: 1009 genes
+	chromosome 13: 320 genes
+	chromosome 14: 595 genes
+	chromosome 15: 586 genes
+	chromosome 16: 817 genes
+	chromosome 17: 1147 genes
+	chromosome 18: 271 genes
+	chromosome 19: 1389 genes
+	chromosome 20: 527 genes
+	chromosome 21: 215 genes
+	chromosome 22: 442 genes
+	chromosome  X: 805 genes
+	chromosome  Y: 47 genes
+Reading SNP locations from file C:/AD_Schizo/results/magma/wightman_sensitivity/wightman_snps.txt... 
+	WARNING: on line 1, chromosome code 'CHR' not recognised; skipping SNP (ID = SNP)
+	9479520 SNP locations read from file
+	of those, 4534606 (47.84%) mapped to at least one gene
+Writing annotation to file C:/AD_Schizo/results/magma/wightman_sensitivity/wightman_annot.genes.annot.txt
+	for chromosome  1, 19 genes are empty (out of 2016)
+	for chromosome  2, 4 genes are empty (out of 1226)
+	for chromosome  3, 1 gene is empty (out of 1050)
+	for chromosome  4, 11 genes are empty (out of 745)
+	for chromosome  5, 3 genes are empty (out of 856)
+	for chromosome  7, 4 genes are empty (out of 906)
+	for chromosome  8, 8 genes are empty (out of 669)
+	for chromosome  9, 16 genes are empty (out of 775)
+	for chromosome 10, 3 genes are empty (out of 723)
+	for chromosome 11, 1 gene is empty (out of 1275)
+	for chromosome 12, 50 genes are empty (out of 1009)
+	for chromosome 14, 2 genes are empty (out of 595)
+	for chromosome 15, 6 genes are empty (out of 586)
+	for chromosome 16, 6 genes are empty (out of 817)
+	for chromosome 17, 4 genes are empty (out of 1147)
+	for chromosome 19, 1 gene is empty (out of 1389)
+	for chromosome 21, 2 genes are empty (out of 215)
+	for chromosome 22, 6 genes are empty (out of 442)
+	for chromosome  X, 805 genes are empty (out of 805)
+	for chromosome  Y, 47 genes are empty (out of 47)
+	at least one SNP mapped to each of a total of 18428 genes (out of 19427)
+
+
+End time is 21:19:20, Friday 14 Aug 2026 (elapsed: 00:00:10)

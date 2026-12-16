@@ -1,0 +1,65 @@
+*********************************************************************
+* LD Score Regression (LDSC)
+* Version 3.0.1
+* (C) 2014-2019 Brendan Bulik-Sullivan and Hilary Finucane
+* Broad Institute of MIT and Harvard / MIT Department of Mathematics
+* GNU General Public License v3
+*********************************************************************
+Call: 
+./ldsc.py \
+--out C:\AD_Schizo\results\ldsc\AD_wightman2021_SCZ_rg_free_intercept \
+--rg C:\AD_Schizo\data\processed\AD_wightman2021_munged.sumstats.gz,C:\AD_Schizo\data\processed\SCZ_munged.sumstats.gz \
+--ref-ld-chr C:\AD_Schizo\reference\eur_w_ld_chr\ \
+--w-ld-chr C:\AD_Schizo\reference\eur_w_ld_chr\ 
+
+Beginning analysis at Fri Aug 14 21:15:37 2026
+Reading summary statistics from C:\AD_Schizo\data\processed\AD_wightman2021_munged.sumstats.gz ...
+Read summary statistics for 1125765 SNPs.
+Reading reference panel LD Score from C:\AD_Schizo\reference\eur_w_ld_chr\[1-22] ... (ldscore_fromlist)
+Read reference panel LD Scores for 1290028 SNPs.
+Removing partitioned LD Scores with zero variance.
+Reading regression weight LD Score from C:\AD_Schizo\reference\eur_w_ld_chr\[1-22] ... (ldscore_fromlist)
+Read regression weight LD Scores for 1290028 SNPs.
+After merging with reference panel LD, 1119916 SNPs remain.
+After merging with regression SNP LD, 1119916 SNPs remain.
+Computing rg for phenotype 2/2
+Reading summary statistics from C:\AD_Schizo\data\processed\SCZ_munged.sumstats.gz ...
+Read summary statistics for 1217311 SNPs.
+After merging with summary statistics, 1119916 SNPs remain.
+1115455 SNPs with valid alleles.
+
+Heritability of phenotype 1
+---------------------------
+Total Observed scale h2: 0.0094 (0.0073)
+Lambda GC: 1.0988
+Mean Chi^2: 1.1636
+Intercept: 1.0874 (0.0775)
+Ratio: 0.5339 (0.4734)
+
+Heritability of phenotype 2/2
+-----------------------------
+Total Observed scale h2: 0.3721 (0.0132)
+Lambda GC: 1.7609
+Mean Chi^2: 2.0391
+Intercept: 1.0583 (0.014)
+Ratio: 0.0561 (0.0134)
+
+Genetic Covariance
+------------------
+Total Observed scale gencov: 0.0081 (0.0026)
+Mean z1*z2: 0.0576
+Intercept: 0.0194 (0.0063)
+
+Genetic Correlation
+-------------------
+Genetic Correlation: 0.1363 (0.0602)
+Z-score: 2.264
+P: 0.0236
+
+
+Summary of Genetic Correlation Results
+                                                            p1                                                 p2     rg     se      z      p  h2_obs  h2_obs_se  h2_int  h2_int_se  gcov_int  gcov_int_se
+C:\AD_Schizo\data\processed\AD_wightman2021_munged.sumstats.gz C:\AD_Schizo\data\processed\SCZ_munged.sumstats.gz 0.1363 0.0602 2.2640 0.0236  0.3721     0.0132  1.0583     0.0140    0.0194       0.0063
+
+Analysis finished at Fri Aug 14 21:15:46 2026
+Total time elapsed: 9.19s
