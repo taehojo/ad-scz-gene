@@ -4,6 +4,7 @@
 ![R 4.5.3](https://img.shields.io/badge/R-4.5.3-276DC3)
 ![Python 3](https://img.shields.io/badge/Python-3-3776AB)
 ![Status](https://img.shields.io/badge/manuscript-in%20revision-orange)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25307236.svg)](https://doi.org/10.5281/zenodo.25307236)
 
 Analysis code and summary-level results for:
 
@@ -102,6 +103,8 @@ Then download the GWAS summary statistics listed in [docs/SETUP.md](docs/SETUP.m
 ## Citation
 
 If you use this code or these results, please cite the article. Citation details are in [`CITATION.cff`](CITATION.cff) ("Cite this repository" on GitHub).
+
+The version that accompanies the first revision of the manuscript is archived on Zenodo as release v1.0.0: [doi:10.5281/zenodo.25307236](https://doi.org/10.5281/zenodo.25307236).
 
 ## License and contact
 
