@@ -70,7 +70,7 @@ ad-scz-gene/
 | QTL pleiotropy | SMR/HEIDI | `run_smr_*`, `summarize_smr_heidi` | `smr_heidi` |
 | Polygenic overlap | MiXeR | `mixer_20replicate_official_ref` | `mixer` |
 | Multi-trait structure | GenomicSEM | `14*_gsem*`, `14_multifactor_gsem` | `genomic_sem` |
-| Pathways and drug targets | MAGMA gene sets, DGIdb | `09f`, `13b` | `magma`, `drug_targets` |
+| Pathways and drug targets | MAGMA gene sets, Open Targets | `09f`, `13b` | `magma`, `drug_targets` |
 
 Each script starts with a header that gives its stage, the manuscript item it supports, where it ran and what it writes.
 
