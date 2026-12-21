@@ -17,23 +17,23 @@ Scripts are listed in the order to run them within each stage. *Run on* is one o
 | | `13e_extended_rg_compute.py` | Munges MDD/PD; rg of AD with MDD, PD, ASD | §2.9, §3.1, Table S4 | Python |
 | 03 Partitioned h² | `03_s_ldsc.sh` | S-LDSC, 97 BaselineLD v2.2 annotations | §2.2, §3.2, Table S5 | Git Bash |
 | | `03b_s_ldsc_nomhc_sensitivity.sh` | S-LDSC with the MHC excluded | §2.13 | Git Bash |
-| 05 Local rg | `05_lava_local_rg.R` | LAVA local rg over GRCh37 LD blocks (`LD_BLOCK_FILE` in `config.R`; MHC blocks excluded). Seeded for each block; writes the outcome of every block | §2.2, §3.3, Table 1 | R |
+| 05 Local rg | `05_lava_local_rg.R` | LAVA local rg over GRCh37 LD blocks (`LD_BLOCK_FILE` in `config.R`; MHC blocks excluded). Seeded for each block; writes the outcome of every block | §2.2, §3.3, Table 3 | R |
 | | `14_lava_manhattan_figure.py` | Figure 1 (PNG and the 300-dpi TIFF used for submission) | Figure 1 | Python |
 | 09 MAGMA | `09_magma_fuma.R` | SNP-to-gene annotation (±10 kb); MAGMA gene analysis | §2.3 | R |
 | | `09d_fix_magma_underflow.py` | Fixes a legacy proxy column (not used for the reported genes) | – | Python |
-| | `09e_magma_postprocess_real.R` | MAGMA gene P values; the 29 shared genes | §3.4, Table 2, Figure 2 | R |
+| | `09e_magma_postprocess_real.R` | MAGMA gene P values; the 29 shared genes | §3.4, Table 4, Figure 2 | R |
 | | `09b_magma_shared_gene_analysis.R` | Annotation and clustering of the 29 genes; over-representation analysis (GO/KEGG/Reactome) | §2.10, §3.4, §3.11, Table S13 | R |
 | | `09b2_magma_pathway_nomhc.R` | Over-representation analysis without MHC genes | §2.13, §3.11 | R |
 | | `09f_magma_geneset_competitive.R` | MAGMA competitive gene-set test | §2.10, §3.11, Table S13 | R |
-| | `09g_gwas_catalog_novelty.py` | GWAS Catalog extraction for prior-evidence tiers; the reported tiers are in `gwas_catalog_novelty_TIERED_2026-07-04.tsv` (manually reviewed) | §2.3, Table 2, Table S6 | Python |
+| | `09g_gwas_catalog_novelty.py` | GWAS Catalog extraction for prior-evidence tiers; the reported tiers are in `gwas_catalog_novelty_TIERED_2026-07-04.tsv` (manually reviewed) | §2.3, Table 4, Table S6 | Python |
 | | `09h_magma_29gene_enrichment.py` | Hypergeometric test of the 29-gene overlap | §3.4 | Python |
 | | `09i_block_permutation_enrichment_1M.py` | LD-block permutation test (10⁶ permutations) of the MAGMA and TWAS overlaps; genes are placed in blocks by Entrez ID (MAGMA) or Ensembl ID (TWAS) | §3.4, §3.7 | Python |
 | | `09j_magma_wightman_sensitivity.R` | MAGMA overlap with Wightman 2021 | §2.13 | R |
-| 06 Colocalization | `06_susie_coloc.R` | coloc.abf at each trait's lead-SNP loci (the outcome of every lead SNP is written to `coloc_scan_locus_status.tsv`); coloc.susie at the lead SNPs with PP.H4 > 0.5 | §2.4, §3.5, Table 3 | R |
-| | `06e_susie_credible_sets.R`, `06f_susie_ld_diagnostic.R` (+ `06_ld_helpers.R`) | SuSiE credible sets, coloc.susie for every pair of sets, and the purity of every 95% set; LD-consistency diagnostic. The helper aligns effect alleles to the reference panel, orders the LD matrix, resolves rsIDs listed on more than one row, and runs SuSiE with the purity filter computed from all variants of a set | §2.4, §3.5, Table 3, Table S15 | R |
-| | `13a_colocalization.py` (+ `coloc_common.py`) | coloc at MAGMA/TWAS loci (incl. chr17q23/ACE). The helper holds the GWAS loaders, the variant key and the ABF calculation used by 13a, 13g and 13h | §3.5, Table 3 | Python |
+| 06 Colocalization | `06_susie_coloc.R` | coloc.abf at each trait's lead-SNP loci (the outcome of every lead SNP is written to `coloc_scan_locus_status.tsv`); coloc.susie at the lead SNPs with PP.H4 > 0.5 | §2.4, §3.5, Table 2 | R |
+| | `06e_susie_credible_sets.R`, `06f_susie_ld_diagnostic.R` (+ `06_ld_helpers.R`) | SuSiE credible sets, coloc.susie for every pair of sets, and the purity of every 95% set; LD-consistency diagnostic. The helper aligns effect alleles to the reference panel, orders the LD matrix, resolves rsIDs listed on more than one row, and runs SuSiE with the purity filter computed from all variants of a set | §2.4, §3.5, Table 2, Table S15 | R |
+| | `13a_colocalization.py` (+ `coloc_common.py`) | coloc at MAGMA/TWAS loci (incl. chr17q23/ACE). The helper holds the GWAS loaders, the variant key and the ABF calculation used by 13a, 13g and 13h | §3.5, Table 2 | Python |
 | | `13g_coloc_window_sensitivity.py` | chr17q21.31 window-size sensitivity | §2.13, §3.5 | Python |
-| | `13h_coloc_wightman_sensitivity.py` | chr17q21.31 coloc with Wightman 2021, in the gene-centered window and in the two lead-SNP windows of Table 3 | §2.13, §3.5, Table S15 | Python |
+| | `13h_coloc_wightman_sensitivity.py` | chr17q21.31 coloc with Wightman 2021, in the gene-centered window and in the two lead-SNP windows of Table 2 | §2.13, §3.5, Table S15 | Python |
 | | `13k_mapt_region_diagnostics.R` | **R1** chr17q21.31 diagnostics: harmonization, 1000G vs UKB LD, coloc with UKB LD, conditioning on the H1/H2 tag | §2.4, §3.5, Table S15, Figure 3B | R |
 | | `13k_plot_mapt_region.py` | **R1** regional plots | Figure S2 | Python |
 | 07 Causal inference | `07_lcm_cause.R`, `07b_cause_extract_q_eta.R` | CAUSE; q/η posteriors | §2.5, §3.6, Table S7 | R |
@@ -43,7 +43,7 @@ Scripts are listed in the order to run them within each stage. *Run on* is one o
 | 12 TWAS / SMR | `12a_twas_spredixcan.py` | S-PrediXcan and S-MultiXcan (GTEx v8 MASHR) | §2.6, §3.7 | Python |
 | | `12c_twas_overlap_hypergeometric.py` | TWAS overlap test (S-MultiXcan row reported) | §3.7 | Python |
 | | `12d_twas_brain_only_sensitivity.py` | S-PrediXcan restricted to the 13 brain tissues: the **reported** 105 shared genes; writes the canonical files (run after 12c) | §2.6, §3.7, Table S2 | Python |
-| | `smr_make_gwas_summary.sh` → `run_smr_heidi.sh` → `run_smr_extended.sh` → `summarize_smr_heidi.py` | SMR/HEIDI, Brain Cortex eQTL and sQTL at four of the five colocalization loci (chr17q21.31, chr16p11.2, chr2:97 Mb, chr11:123 Mb; not ACE) | §2.6, §3.7, Table 4, Table S8, Figure 3C | WSL2 |
+| | `smr_make_gwas_summary.sh` → `run_smr_heidi.sh` → `run_smr_extended.sh` → `summarize_smr_heidi.py` | SMR/HEIDI, Brain Cortex eQTL and sQTL at four of the five colocalization loci (chr17q21.31, chr16p11.2, chr2:97 Mb, chr11:123 Mb; not ACE) | §2.6, §3.7, Table 5, Table S8, Figure 3C | WSL2 |
 | 13 MiXeR | `mixer_20replicate_official_ref.sh` | MiXeR univariate and bivariate fits, 20 replicates, official reference | §2.7, §3.8, Table S9, Figure S1 | WSL2 (Docker) |
 | 10 Cell types | `10b_bryois_full_pipeline.py` (+ `10b_bryois_make_annot.py`, `10c_filter_ldscores_hm3.py`, `run_bryois_pipeline.bat`) | Cell-type S-LDSC, 265 Bryois/Zeisel level-5 cell types. The cell-type test is the one-sided coefficient P (conditional on BaselineLD), with FDR within trait. `--parse-only` rebuilds the summary table from the released `.results` files | §2.8, §3.9, Table S10, Figure 4 | Python |
 | | `10b2_bryois_jackknife_delete_values.sh` | **R1** jackknife delete values for 15 cell types | Table S11 | Git Bash |

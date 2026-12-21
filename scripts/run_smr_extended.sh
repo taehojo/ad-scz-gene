@@ -1,7 +1,7 @@
 #!/bin/bash
 # ==== AD-SCZ shared genetic architecture -- analysis code (ADJ-D-26-02921, R1) ====
 # Stage 12 (SMR/HEIDI): SMR/HEIDI with Brain Cortex sQTL (and additional tissues)
-# Manuscript: Sec 3.7; Table 4; Table S8; Figure 3C
+# Manuscript: Sec 3.7; Table 5; Table S8; Figure 3C
 # Run on: WSL2 / Linux
 # Main outputs: results/smr_heidi/*_sQTL.smr
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.

@@ -1,6 +1,6 @@
 # ==== AD-SCZ shared genetic architecture -- analysis code (ADJ-D-26-02921, R1) ====
 # Stage 06 (Colocalization): functions shared by the Python colocalization scripts (13a, 13g, 13h)
-# Manuscript: Sec 2.4, 2.13, 3.5; Table 3
+# Manuscript: Sec 2.4, 2.13, 3.5; Table 2
 # Run on: imported by 13a_colocalization.py, 13g_coloc_window_sensitivity.py, 13h_coloc_wightman_sensitivity.py
 # Main outputs: none (helper module)
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.

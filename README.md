@@ -4,7 +4,7 @@
 ![R 4.5.3](https://img.shields.io/badge/R-4.5.3-276DC3)
 ![Python 3](https://img.shields.io/badge/Python-3-3776AB)
 ![Status](https://img.shields.io/badge/manuscript-in%20revision-orange)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25307236.svg)](https://doi.org/10.5281/zenodo.25307236)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25307235.svg)](https://doi.org/10.5281/zenodo.25307235)
 
 Analysis code and summary-level results for:
 
@@ -104,7 +104,7 @@ Then download the GWAS summary statistics listed in [docs/SETUP.md](docs/SETUP.m
 
 If you use this code or these results, please cite the article. Citation details are in [`CITATION.cff`](CITATION.cff) ("Cite this repository" on GitHub).
 
-The version that accompanies the first revision of the manuscript is archived on Zenodo as release v1.0.0: [doi:10.5281/zenodo.25307236](https://doi.org/10.5281/zenodo.25307236).
+All releases are archived on Zenodo. The concept DOI [10.5281/zenodo.25307235](https://doi.org/10.5281/zenodo.25307235) always resolves to the latest release. The version that accompanies the first revision of the manuscript is release v1.0.1. It differs from v1.0.0 ([doi:10.5281/zenodo.25307236](https://doi.org/10.5281/zenodo.25307236)) only in the main-table numbers in MANIFEST.tsv, the documentation and the script comments. They now follow the revised manuscript, in which the main tables were renumbered.
 
 ## License and contact
 

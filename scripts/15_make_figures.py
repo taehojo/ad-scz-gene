@@ -169,7 +169,7 @@ with open(f"{REPO}/results/lava/LAVA_local_rg_all.tsv") as f:
 n_tested = len(rows)
 bonf = 0.05 / n_tested
 sig_locs = {"LOC454", "LOC1338", "LOC82", "LOC53"}
-# Gene labels for the 4 Bonferroni-significant loci (Table 1's "Notable gene(s)" column) and
+# Gene labels for the 4 Bonferroni-significant loci (the "Notable gene(s)" column of Table 1 in the first submission) and
 # per-point offsets tuned by hand so leader lines don't cross: LOC1338 sits at the far right
 # edge of the plot (chr21) so its label is pulled left/up to avoid running off-canvas; LOC82
 # and LOC53 both fall on chr1 close enough in local rg (-log10 P = 4.50 vs 4.32) that stacking
@@ -424,7 +424,7 @@ ax = axes[2]
 heidi_labels = ["AD", "SCZ"]
 heidi_vals = [0.650, 0.207]
 smr_p = [1.05e-4, 7.99e-5]
-heidi_n_snps = [5, 4]  # N SNPs used in the HEIDI test (Table 4) -- low N limits test power; labeled directly (M6)
+heidi_n_snps = [5, 4]  # N SNPs used in the HEIDI test (Table 5) -- low N limits test power; labeled directly (M6)
 bars = ax.bar(range(len(heidi_labels)), heidi_vals, width=0.5, color=[BLUE, AQUA], zorder=3)
 ax.axhline(0.05, color=INK_MUTED, linewidth=1.0, linestyle=(0, (4, 3)), zorder=1)
 ax.text(1.4, 0.07, "P_HEIDI = 0.05\n(pleiotropy threshold)", fontsize=7, color=INK_MUTED, va="bottom")

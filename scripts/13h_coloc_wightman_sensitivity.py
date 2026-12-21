@@ -20,7 +20,7 @@ hg19 SCZ) -- match directly on hg19 chr:pos:alleles.
 
 Windows (R1, 2026-12-15). The first row of the output is the gene-centered window of
 13a, as before. Two rows were added: the lead-SNP-centered windows of the genome-wide
-scan (script 06; +-500 kb around the two chr17q21.31 lead SNPs of Table 3), read from
+scan (script 06; +-500 kb around the two chr17q21.31 lead SNPs of Table 2), read from
 results/susie_coloc/coloc_H4_candidates.tsv in GRCh37 positions. The primary result
 (PP.H4=0.89-0.93) was obtained in these two windows, so they are the windows on which
 this check can be compared with it. The gene-centered window also contains GRN.

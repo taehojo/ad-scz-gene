@@ -1,6 +1,6 @@
 # ==== AD-SCZ shared genetic architecture -- analysis code (ADJ-D-26-02921, R1) ====
 # Stage 06 (Colocalization): Genome-wide coloc.abf at each trait's lead-SNP loci (coloc.susie attempted)
-# Manuscript: Sec 2.4, 3.5; Table 3
+# Manuscript: Sec 2.4, 3.5; Table 2
 # Run on: Local (Windows; R 4.5.3)
 # Main outputs: results/susie_coloc/
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.

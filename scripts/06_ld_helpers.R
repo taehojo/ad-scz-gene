@@ -35,7 +35,7 @@
 #                         variants whose alleles do not match the panel or are
 #                         strand-ambiguous (A/T, C/G).
 #
-# coloc.abf does not use LD or effect direction, so the Table 3 results of the loci that were
+# coloc.abf does not use LD or effect direction, so the Table 2 results of the loci that were
 # tested are not affected by these two points. A third correction, resolve_duplicate_rsids()
 # below, concerns the loci that the scan had left untested.
 

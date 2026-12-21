@@ -1,6 +1,6 @@
 # ==== AD-SCZ shared genetic architecture -- analysis code (ADJ-D-26-02921, R1) ====
 # Stage 09 (Gene-based association (MAGMA)): Collects the MAGMA gene results and defines the 29 genes significant for both traits
-# Manuscript: Sec 3.4; Table 2; Figure 2
+# Manuscript: Sec 3.4; Table 4; Figure 2
 # Run on: Local (Windows; R 4.5.3)
 # Main outputs: results/magma/{AD,SCZ}_gene_pval.tsv, shared_genes.tsv
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.

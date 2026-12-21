@@ -1,6 +1,6 @@
 # ==== AD-SCZ shared genetic architecture -- analysis code (ADJ-D-26-02921, R1) ====
 # Stage 09 (Gene-based association (MAGMA)): Extracts GWAS Catalog records for the 29 genes; the reported classification is the manually reviewed gwas_catalog_novelty_TIERED_2026-07-04.tsv
-# Manuscript: Sec 2.3; Table 2; Table S6
+# Manuscript: Sec 2.3; Table 4; Table S6
 # Run on: Local (Windows; Python)
 # Main outputs: results/magma/shared_gene_analysis/gwas_catalog_novelty*.tsv
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.

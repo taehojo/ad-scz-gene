@@ -1,6 +1,6 @@
 # ==== AD-SCZ shared genetic architecture -- analysis code (ADJ-D-26-02921, R1) ====
 # Stage 06 (Colocalization): coloc (Wakefield ABF) at MAGMA/TWAS loci, including chr17q23 (ACE)
-# Manuscript: Sec 3.5; Table 3
+# Manuscript: Sec 3.5; Table 2
 # Run on: Local (Windows; Python)
 # Main outputs: results/coloc/coloc_results_CANONICAL.tsv
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
