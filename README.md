@@ -104,7 +104,7 @@ Then download the GWAS summary statistics listed in [docs/SETUP.md](docs/SETUP.m
 
 If you use this code or these results, please cite the article. Citation details are in [`CITATION.cff`](CITATION.cff) ("Cite this repository" on GitHub).
 
-All releases are archived on Zenodo. The concept DOI [10.5281/zenodo.25307235](https://doi.org/10.5281/zenodo.25307235) always resolves to the latest release. The version that accompanies the first revision of the manuscript is release v1.0.1. It differs from v1.0.0 ([doi:10.5281/zenodo.25307236](https://doi.org/10.5281/zenodo.25307236)) only in the main-table numbers in MANIFEST.tsv, the documentation and the script comments. They now follow the revised manuscript, in which the main tables were renumbered.
+All releases are archived on Zenodo. The concept DOI [10.5281/zenodo.25307235](https://doi.org/10.5281/zenodo.25307235) always resolves to the latest release. The version that accompanies the first revision of the manuscript is release v1.0.1: [doi:10.5281/zenodo.25503936](https://doi.org/10.5281/zenodo.25503936). It differs from v1.0.0 ([doi:10.5281/zenodo.25307236](https://doi.org/10.5281/zenodo.25307236)) only in the main-table numbers in MANIFEST.tsv, the documentation and the script comments. They now follow the revised manuscript, in which the main tables were renumbered.
 
 ## License and contact
 
