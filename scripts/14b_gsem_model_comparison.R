@@ -26,6 +26,7 @@ ldsc_out <- ldsc(traits=TRAITS,
   trait.names=c("AD","SCZ","MDD","PD","ASD"),
   ldsc.log=file.path(RESULTS,"5trait_ldsc"),stand=TRUE)
 
+# Model names: M4 here is M3 in Table S12; M3 here (AD loading on both factors) is no longer in the paper.
 specs <- list(
   M1="F1 =~ AD + SCZ + MDD + PD + ASD",
   M2="F_psych =~ SCZ + MDD + ASD\nF_neuro =~ AD + PD\nF_psych ~~ F_neuro",

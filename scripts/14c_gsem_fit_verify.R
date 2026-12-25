@@ -31,6 +31,7 @@ ldsc_out <- ldsc(traits=TRAITS,
 cat("class(ldsc_out):", paste(class(ldsc_out), collapse=","), "\n")
 cat("names(ldsc_out):", paste(names(ldsc_out), collapse=", "), "\n")
 
+# Model names: M4 here is M3 in Table S12; M3 here (AD loading on both factors) is no longer in the paper.
 specs <- list(
   M1="F1 =~ AD + SCZ + MDD + PD + ASD",
   M2="F_psych =~ SCZ + MDD + ASD\nF_neuro =~ AD + PD\nF_psych ~~ F_neuro",

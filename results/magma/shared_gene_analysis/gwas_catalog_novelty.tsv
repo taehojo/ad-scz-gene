@@ -1,0 +1,30 @@
+gene	ad_prior_hits	scz_prior_hits	category	example_ad_pmid	example_scz_pmid	ad_tier	scz_tier	ad_lists_counted	scz_lists_counted	ad_cross_trait_only	scz_cross_trait_only
+ALDOA	0	0	scz_only			none	locus_only	0	3		no
+ARL17B	1	2	both_gene_level	25778476	39753749	confirmed	confirmed	0	0	no	no
+ASPHD1	0	0	scz_only			none	locus_only	0	4		no
+BTNL2	1	0	ad_gene_level_scz_locus_level	39998322		confirmed	locus_only	0	8	no	yes
+CLU	33	0	ad_gene_level_scz_locus_level	28714976		confirmed	locus_only	15	4	no	no
+CRHR1	1	2	both_gene_level	35589863	31374203	confirmed	confirmed	0	1	yes	no
+DOC2A	8	0	ad_gene_level_scz_locus_level	42237039		confirmed	locus_only	0	4	no	no
+FIMP1	0	0	scz_only			none	locus_only	0	3		no
+GDPD3	0	0	scz_only			none	locus_only	0	3		no
+HIRIP3	0	0	scz_only			none	locus_only	0	3		no
+HLA-DQB1	4	9	both_gene_level	42237039	28540026	confirmed	confirmed	0	12	no	no
+HLA-DRA	8	3	both_gene_level	30617256	28540026	confirmed	confirmed	1	10	no	yes
+INO80E	0	0	scz_only			none	locus_only	0	4		no
+KANSL1	2	1	both_gene_level	35589863	35396580	confirmed	confirmed	1	0	yes	no
+KCTD13	0	0	scz_only			none	locus_only	0	6		no
+LRRC37A	0	0	ad_only			locus_only	none	1	0	no	
+MAPT	6	1	both_gene_level	42237039	37467357	confirmed	confirmed	1	0	no	yes
+NSF	0	0	none			none	none	0	0		
+PPP4C	0	0	scz_only			none	locus_only	0	3		no
+SPPL2C	0	0	none			none	none	0	0		
+STH	0	0	none			none	none	0	0		
+TAOK2	0	7	scz_only		28991256	none	confirmed	0	6		no
+TBX6	2	0	ad_gene_level_scz_locus_level	42237039		confirmed	locus_only	0	3	no	no
+TLCD3B	0	0	scz_only			none	locus_only	0	4		no
+TMEM219	0	5	scz_only		28540026	none	confirmed	0	5		no
+TSBP1	0	2	scz_only		28540026	none	confirmed	0	8		yes
+TSBP1-AS1	6	12	both_gene_level	39998322	28540026	confirmed	confirmed	0	0	no	yes
+WNT3	6	3	both_gene_level	42237039	37467357	confirmed	confirmed	0	0	no	yes
+YPEL3	0	0	scz_only			none	locus_only	0	4		no

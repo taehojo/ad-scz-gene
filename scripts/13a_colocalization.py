@@ -1,6 +1,6 @@
 # ==== AD-SCZ shared genetic architecture -- analysis code (ADJ-D-26-02921, R1) ====
-# Stage 06 (Colocalization): coloc (Wakefield ABF) at MAGMA/TWAS loci, including chr17q23 (ACE)
-# Manuscript: Sec 3.5; Table 2
+# Stage 06 (Colocalization): coloc (Wakefield ABF) at nominated loci: ACE, chr17q21.31, TMEM106B, ERC2 and other candidate regions
+# Manuscript: Sec 2.4, 3.5; Table S15
 # Run on: Local (Windows; Python)
 # Main outputs: results/coloc/coloc_results_CANONICAL.tsv
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
@@ -81,13 +81,22 @@ def define_loci():
                         pass
 
     # Known loci from our analysis (hg38 coordinates)
+    # R1 correction (2026-12-22): the chr17q21.31 window. It was 43.5-46.0 Mb, which are the
+    # GRCh37 positions of the locus used as GRCh38 positions. In GRCh38 that window ends before
+    # the end of MAPT and leaves out KANSL1, and it includes the separate AD signal at GRN
+    # (chr17:44.35 Mb). It is now 2.5 Mb centered on MAPT-KANSL1 (GRCh38 45.89-46.23 Mb).
     KNOWN_LOCI = [
-        ("MHC",       6,  29_000_000,  34_000_000, ["HLA-DQA1","HLA-DQB1","HLA-DRA","BTNL2","SPI1"]),
+        ("MHC",       6,  29_000_000,  34_000_000, ["HLA-DQA1","HLA-DQB1","HLA-DRA","BTNL2"]),
         ("16p11.2",  16,  28_500_000,  30_100_000, ["INO80E","PPP4C","TAOK2","ASPHD1","TBX6","HIRIP3"]),
-        ("17q21_MAPT",17,  43_500_000,  46_000_000, ["MAPT","KANSL1","CRHR1","LRRC37A"]),
+        ("17q21_MAPT",17,  44_810_000,  47_310_000, ["MAPT","KANSL1","CRHR1","LRRC37A"]),
         ("BIN1",      2, 127_000_000, 128_500_000, ["BIN1"]),
         ("ACE",      17,  63_400_000,  63_700_000, ["ACE"]),
-        ("GRN_19q",  19,  50_000_000,  50_600_000, ["GRN","TMEM106B"]),
+        # R1 (2026-12-22): TMEM106B and ERC2 (GRCh37 chr7:11.69-12.75 Mb and chr3:55.5-56.5 Mb) replace
+        # an entry labelled GRN/TMEM106B at chr19:50.0-50.6 Mb, a region that holds neither gene; that
+        # entry was never reported. Kumar et al. reported these two loci for AD with depression or
+        # anxiety, not for AD with SCZ, so the paper does not use the two results.
+        ("TMEM106B",  7,  11_650_373,  12_710_375, ["TMEM106B"]),
+        ("ERC2",      3,  55_465_972,  56_465_972, ["ERC2"]),
         ("JAZF1_7p", 7,   27_700_000,  28_600_000, ["JAZF1"]),
         ("PPP4C_16",  16,  28_500_000,  30_100_000, None),  # same as 16p11.2 — skip duplicate
     ]

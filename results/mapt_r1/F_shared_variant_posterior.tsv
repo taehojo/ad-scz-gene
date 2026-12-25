@@ -1,0 +1,6 @@
+group	n_variants	shared	ad_alone	scz_alone
+KANSL1_variants (r2>0.8 with rs7225002)	4	0.977473	0.197463	0.315865
+not_in_LD_panel	19	9.91716e-05	0.00379881	0.0030978
+other	972	1.48834e-05	0.0077449	0.00490666
+tags_H1H2 (r2>0.8 with rs8070723)	1846	0.0224127	0.790993	0.67613
+total	2841	1	1	1

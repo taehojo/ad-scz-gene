@@ -1,6 +1,6 @@
 # ==== AD-SCZ shared genetic architecture -- analysis code (ADJ-D-26-02921, R1) ====
 # Stage 09 (Gene-based association (MAGMA)): MAGMA overlap with the Wightman 2021 AD GWAS
-# Manuscript: Sec 2.13
+# Manuscript: Sec 2.12, 3.4
 # Run on: Local (Windows; R 4.5.3)
 # Main outputs: results/magma/wightman_sensitivity/
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.

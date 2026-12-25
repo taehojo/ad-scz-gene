@@ -2,9 +2,9 @@
 # the reported analyses (see SOFTWARE_VERSIONS.md). LDSC runs in its own Python 3.10
 # environment, and S-PrediXcan in the MetaXcan environment; scripts/00_setup_environment.sh
 # and scripts/12a_twas_spredixcan.py describe those.
-# Exception: the released results of the scripts rerun on 2026-12-15 (09i, 13a, 13g, 13h and
-# Figure 1) were produced with Python 3.13.3, numpy 2.2.5, pandas 2.2.3, matplotlib 3.10.3 and
-# Pillow 11.2.1.
+# Exception: the released results of the scripts rerun in December 2026 (listed in
+# SOFTWARE_VERSIONS.md) were produced with Python 3.13.3, numpy 2.2.5, pandas 2.2.3, scipy 1.15.3,
+# matplotlib 3.10.3 and Pillow 11.2.1.
 numpy==2.4.4
 pandas==3.0.3
 scipy==1.17.1

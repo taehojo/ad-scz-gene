@@ -116,10 +116,12 @@ LAVA_SEED       <- 20261215L # seed for LAVA's simulation-based P values and con
 CAUSE_SEED      <- 2024L     # reproducibility seed for CAUSE
 CAUSE_SAMPLE_SIZE        <- 1000000L  # SNPs sampled for CAUSE nuisance parameter estimation
 CAUSE_PVAL_THRESH        <- 1e-3      # CAUSE: variant selection threshold (p1 < thresh)
-CAUSE_PVAL_THRESH_FALLBACK <- 0.01   # CAUSE: fallback if too few variants at primary threshold
+CAUSE_CLUMP_R2           <- 0.01      # CAUSE: LD pruning of the selected variants (r2 threshold)
+CAUSE_CLUMP_KB           <- 10000L    # CAUSE: LD pruning window (kb)
 F_STAT_THRESH   <- 10L       # MR: minimum F-statistic for instrument strength
 MIN_N_FILTER    <- 100L      # munge_sumstats: minimum per-SNP N to retain
-MRPRESSO_NBOOT  <- 1000L     # MR-PRESSO: permutations for global/distortion tests
+MRPRESSO_NBOOT  <- 50000L    # MR-PRESSO (08c, 08d): simulated distributions. The outlier test needs at least
+                             # instruments / 0.05 of them (2,600 for 130 instruments); 1,000 until 2026-12-24
 
 # ── Parameters for the MAGMA shared-gene follow-up analyses (09b) ──────────────
 COLOC_GENE_WINDOW_BP <- 1.5e6   # window for matching coloc H4 loci to gene positions (allows for hg19/hg38 offsets)
@@ -129,7 +131,6 @@ ENRICH_PVAL          <- 0.05    # GO/KEGG/Reactome enrichment p-value cutoff
 ENRICH_QVAL          <- 0.20    # enrichment q-value (BH FDR) cutoff
 ENRICH_MIN_GS        <- 10L     # minimum gene-set size for enrichment
 ENRICH_MAX_GS        <- 500L    # maximum gene-set size for enrichment
-DGIDB_BATCH_SIZE     <- 50L     # DGIdb API batch size (avoids URL-length limits)
 
 # ── LDSC result files ───────────────────────────────────────────────────────────
 LDSC_FREE_LOG <- file.path(RES_DIR, "ldsc/AD_SCZ_rg_free_intercept.log")

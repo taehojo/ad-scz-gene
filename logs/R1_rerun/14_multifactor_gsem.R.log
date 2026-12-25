@@ -1,0 +1,285 @@
+There were 23 warnings (use warnings() to see them)
+Reading LDSC results from C:/AD_Schizo/results/genomic_sem/5trait_rg.log 
+Multivariate ld-score regression of 5 traits (C:/AD_Schizo/data/processed/AD_munged.sumstats.gz C:/AD_Schizo/data/processed/SCZ_munged.sumstats.gz C:/AD_Schizo/data/external_munged/MDD.sumstats.gz C:/AD_Schizo/data/external_munged/Parkinson.sumstats.gz C:/AD_Schizo/data/external_munged/ASD.sumstats.gz) began at: 2026-12-24 20:37:38.710176
+Reading in LD scores
+Read in summary statistics [1/5] from: C:/AD_Schizo/data/processed/AD_munged.sumstats.gz
+Out of 1199311 SNPs, 1169881 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 487.511; 1169881 remain
+Read in summary statistics [2/5] from: C:/AD_Schizo/data/processed/SCZ_munged.sumstats.gz
+Out of 1169767 SNPs, 1164176 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 130.644; 1164176 remain
+Read in summary statistics [3/5] from: C:/AD_Schizo/data/external_munged/MDD.sumstats.gz
+Out of 1183792 SNPs, 1176789 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 173.005; 1176789 remain
+Read in summary statistics [4/5] from: C:/AD_Schizo/data/external_munged/Parkinson.sumstats.gz
+Out of 1135809 SNPs, 1129714 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 482.73; 1129714 remain
+Read in summary statistics [5/5] from: C:/AD_Schizo/data/external_munged/ASD.sumstats.gz
+Out of 1161575 SNPs, 1155641 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 80; 1155641 remain
+Estimating heritability [1/15] for: C:/AD_Schizo/data/processed/AD_munged.sumstats.gz
+Please note that the results initially printed to the screen and log file reflect the NON-liability h2 and cov_g. However, a liability conversion is being used for trait C:/AD_Schizo/data/processed/AD_munged.sumstats.gz when creating the genetic covariance matrix used as input for Genomic SEM and liability scale results are printed at the end of the log file.
+Heritability Results for trait: C:/AD_Schizo/data/processed/AD_munged.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.2734
+Lambda GC: 1.2004
+Intercept: 1.0906 (0.0283)
+Ratio: 0.3313 (0.1034)
+Total Observed Scale h2: 0.0187 (0.0032)
+h2 Z: 5.93
+Calculating genetic covariance [2/15] for traits: C:/AD_Schizo/data/processed/AD_munged.sumstats.gz and C:/AD_Schizo/data/processed/SCZ_munged.sumstats.gz
+1151628 SNPs remain after merging C:/AD_Schizo/data/processed/AD_munged.sumstats.gz and C:/AD_Schizo/data/processed/SCZ_munged.sumstats.gz summary statistics
+Results for genetic covariance between: C:/AD_Schizo/data/processed/AD_munged.sumstats.gz and C:/AD_Schizo/data/processed/SCZ_munged.sumstats.gz
+Mean Z*Z: 0.0636
+Cross trait Intercept: 0.0283 (0.0061)
+Total Observed Scale Genetic Covariance (g_cov): 0.0067 (0.0024)
+g_cov Z: 2.8
+g_cov P-value: 0.0050947
+Calculating genetic covariance [3/15] for traits: C:/AD_Schizo/data/processed/AD_munged.sumstats.gz and C:/AD_Schizo/data/external_munged/MDD.sumstats.gz
+1162777 SNPs remain after merging C:/AD_Schizo/data/processed/AD_munged.sumstats.gz and C:/AD_Schizo/data/external_munged/MDD.sumstats.gz summary statistics
+Results for genetic covariance between: C:/AD_Schizo/data/processed/AD_munged.sumstats.gz and C:/AD_Schizo/data/external_munged/MDD.sumstats.gz
+Mean Z*Z: 0.0039
+Cross trait Intercept: 0.0113 (0.0053)
+Total Observed Scale Genetic Covariance (g_cov): -0.0017 (0.0016)
+g_cov Z: -1.06
+g_cov P-value: 0.28838
+Calculating genetic covariance [4/15] for traits: C:/AD_Schizo/data/processed/AD_munged.sumstats.gz and C:/AD_Schizo/data/external_munged/Parkinson.sumstats.gz
+1118369 SNPs remain after merging C:/AD_Schizo/data/processed/AD_munged.sumstats.gz and C:/AD_Schizo/data/external_munged/Parkinson.sumstats.gz summary statistics
+Results for genetic covariance between: C:/AD_Schizo/data/processed/AD_munged.sumstats.gz and C:/AD_Schizo/data/external_munged/Parkinson.sumstats.gz
+Mean Z*Z: 0.0519
+Cross trait Intercept: 0.0173 (0.005)
+Total Observed Scale Genetic Covariance (g_cov): 0.0036 (0.001)
+g_cov Z: 3.7
+g_cov P-value: 0.00021794
+Calculating genetic covariance [5/15] for traits: C:/AD_Schizo/data/processed/AD_munged.sumstats.gz and C:/AD_Schizo/data/external_munged/ASD.sumstats.gz
+1142796 SNPs remain after merging C:/AD_Schizo/data/processed/AD_munged.sumstats.gz and C:/AD_Schizo/data/external_munged/ASD.sumstats.gz summary statistics
+Results for genetic covariance between: C:/AD_Schizo/data/processed/AD_munged.sumstats.gz and C:/AD_Schizo/data/external_munged/ASD.sumstats.gz
+Mean Z*Z: -0.0013
+Cross trait Intercept: 4e-04 (0.0052)
+Total Observed Scale Genetic Covariance (g_cov): -0.002 (0.0032)
+g_cov Z: -0.645
+g_cov P-value: 0.51892
+Estimating heritability [6/15] for: C:/AD_Schizo/data/processed/SCZ_munged.sumstats.gz
+Please note that the results initially printed to the screen and log file reflect the NON-liability h2 and cov_g. However, a liability conversion is being used for trait C:/AD_Schizo/data/processed/SCZ_munged.sumstats.gz when creating the genetic covariance matrix used as input for Genomic SEM and liability scale results are printed at the end of the log file.
+Heritability Results for trait: C:/AD_Schizo/data/processed/SCZ_munged.sumstats.gz
+Mean Chi^2 across remaining SNPs: 2.0253
+Lambda GC: 1.749
+Intercept: 1.0568 (0.0133)
+Ratio: 0.0554 (0.0129)
+Total Observed Scale h2: 0.3719 (0.0134)
+h2 Z: 27.8
+Calculating genetic covariance [7/15] for traits: C:/AD_Schizo/data/processed/SCZ_munged.sumstats.gz and C:/AD_Schizo/data/external_munged/MDD.sumstats.gz
+1162532 SNPs remain after merging C:/AD_Schizo/data/processed/SCZ_munged.sumstats.gz and C:/AD_Schizo/data/external_munged/MDD.sumstats.gz summary statistics
+Results for genetic covariance between: C:/AD_Schizo/data/processed/SCZ_munged.sumstats.gz and C:/AD_Schizo/data/external_munged/MDD.sumstats.gz
+Mean Z*Z: 0.2604
+Cross trait Intercept: 0.064 (0.0063)
+Total Observed Scale Genetic Covariance (g_cov): 0.0664 (0.0052)
+g_cov Z: 12.8
+g_cov P-value: 3.1016e-37
+Calculating genetic covariance [8/15] for traits: C:/AD_Schizo/data/processed/SCZ_munged.sumstats.gz and C:/AD_Schizo/data/external_munged/Parkinson.sumstats.gz
+1121553 SNPs remain after merging C:/AD_Schizo/data/processed/SCZ_munged.sumstats.gz and C:/AD_Schizo/data/external_munged/Parkinson.sumstats.gz summary statistics
+Results for genetic covariance between: C:/AD_Schizo/data/processed/SCZ_munged.sumstats.gz and C:/AD_Schizo/data/external_munged/Parkinson.sumstats.gz
+Mean Z*Z: 0.0042
+Cross trait Intercept: 0.0052 (0.0064)
+Total Observed Scale Genetic Covariance (g_cov): -1e-04 (0.0024)
+g_cov Z: -0.0398
+g_cov P-value: 0.96829
+Calculating genetic covariance [9/15] for traits: C:/AD_Schizo/data/processed/SCZ_munged.sumstats.gz and C:/AD_Schizo/data/external_munged/ASD.sumstats.gz
+1148786 SNPs remain after merging C:/AD_Schizo/data/processed/SCZ_munged.sumstats.gz and C:/AD_Schizo/data/external_munged/ASD.sumstats.gz summary statistics
+Results for genetic covariance between: C:/AD_Schizo/data/processed/SCZ_munged.sumstats.gz and C:/AD_Schizo/data/external_munged/ASD.sumstats.gz
+Mean Z*Z: 0.1257
+Cross trait Intercept: 0.0191 (0.0074)
+Total Observed Scale Genetic Covariance (g_cov): 0.0695 (0.0097)
+g_cov Z: 7.14
+g_cov P-value: 9.4487e-13
+Estimating heritability [10/15] for: C:/AD_Schizo/data/external_munged/MDD.sumstats.gz
+Please note that the results initially printed to the screen and log file reflect the NON-liability h2 and cov_g. However, a liability conversion is being used for trait C:/AD_Schizo/data/external_munged/MDD.sumstats.gz when creating the genetic covariance matrix used as input for Genomic SEM and liability scale results are printed at the end of the log file.
+Heritability Results for trait: C:/AD_Schizo/data/external_munged/MDD.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.2533
+Lambda GC: 1.2233
+Intercept: 0.9961 (0.008)
+Ratio: -0.0156 (0.0315)
+Total Observed Scale h2: 0.077 (0.0046)
+h2 Z: 16.9
+Calculating genetic covariance [11/15] for traits: C:/AD_Schizo/data/external_munged/MDD.sumstats.gz and C:/AD_Schizo/data/external_munged/Parkinson.sumstats.gz
+1127909 SNPs remain after merging C:/AD_Schizo/data/external_munged/MDD.sumstats.gz and C:/AD_Schizo/data/external_munged/Parkinson.sumstats.gz summary statistics
+Results for genetic covariance between: C:/AD_Schizo/data/external_munged/MDD.sumstats.gz and C:/AD_Schizo/data/external_munged/Parkinson.sumstats.gz
+Mean Z*Z: 0.003
+Cross trait Intercept: -0.0051 (0.0052)
+Total Observed Scale Genetic Covariance (g_cov): 0.0015 (0.0016)
+g_cov Z: 0.943
+g_cov P-value: 0.34571
+Calculating genetic covariance [12/15] for traits: C:/AD_Schizo/data/external_munged/MDD.sumstats.gz and C:/AD_Schizo/data/external_munged/ASD.sumstats.gz
+1154719 SNPs remain after merging C:/AD_Schizo/data/external_munged/MDD.sumstats.gz and C:/AD_Schizo/data/external_munged/ASD.sumstats.gz summary statistics
+Results for genetic covariance between: C:/AD_Schizo/data/external_munged/MDD.sumstats.gz and C:/AD_Schizo/data/external_munged/ASD.sumstats.gz
+Mean Z*Z: 0.2396
+Cross trait Intercept: 0.1356 (0.0056)
+Total Observed Scale Genetic Covariance (g_cov): 0.0605 (0.005)
+g_cov Z: 12.1
+g_cov P-value: 1.2345e-33
+Estimating heritability [13/15] for: C:/AD_Schizo/data/external_munged/Parkinson.sumstats.gz
+Please note that the results initially printed to the screen and log file reflect the NON-liability h2 and cov_g. However, a liability conversion is being used for trait C:/AD_Schizo/data/external_munged/Parkinson.sumstats.gz when creating the genetic covariance matrix used as input for Genomic SEM and liability scale results are printed at the end of the log file.
+Heritability Results for trait: C:/AD_Schizo/data/external_munged/Parkinson.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.1362
+Lambda GC: 1.0894
+Intercept: 0.9813 (0.0074)
+Ratio: -0.1373 (0.0546)
+Total Observed Scale h2: 0.0165 (0.0017)
+h2 Z: 9.81
+Calculating genetic covariance [14/15] for traits: C:/AD_Schizo/data/external_munged/Parkinson.sumstats.gz and C:/AD_Schizo/data/external_munged/ASD.sumstats.gz
+1112686 SNPs remain after merging C:/AD_Schizo/data/external_munged/Parkinson.sumstats.gz and C:/AD_Schizo/data/external_munged/ASD.sumstats.gz summary statistics
+Results for genetic covariance between: C:/AD_Schizo/data/external_munged/Parkinson.sumstats.gz and C:/AD_Schizo/data/external_munged/ASD.sumstats.gz
+Mean Z*Z: 0.003
+Cross trait Intercept: -0.0021 (0.0049)
+Total Observed Scale Genetic Covariance (g_cov): 0.0013 (0.0029)
+g_cov Z: 0.451
+g_cov P-value: 0.65195
+Estimating heritability [15/15] for: C:/AD_Schizo/data/external_munged/ASD.sumstats.gz
+Please note that the results initially printed to the screen and log file reflect the NON-liability h2 and cov_g. However, a liability conversion is being used for trait C:/AD_Schizo/data/external_munged/ASD.sumstats.gz when creating the genetic covariance matrix used as input for Genomic SEM and liability scale results are printed at the end of the log file.
+Heritability Results for trait: C:/AD_Schizo/data/external_munged/ASD.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.1858
+Lambda GC: 1.1618
+Intercept: 0.9989 (0.0079)
+Ratio: -0.006 (0.0426)
+Total Observed Scale h2: 0.2033 (0.0156)
+h2 Z: 13.1
+Liability Scale Results
+Liability scale results for: AD
+Total Liability Scale h2: 0.0273 (0.0046)
+Total Liability Scale Genetic Covariance between AD and SCZ: 0.0061 (0.0022)
+Total Liability Scale Genetic Covariance between AD and MDD: -0.0023 (0.0022)
+Total Liability Scale Genetic Covariance between AD and PD: 0.0058 (0.0016)
+Total Liability Scale Genetic Covariance between AD and ASD: -0.002 (0.0031)
+Liability scale results for: SCZ
+Total Liability Scale h2: 0.2123 (0.0076)
+Total Liability Scale Genetic Covariance between SCZ and MDD: 0.0577 (0.0045)
+Total Liability Scale Genetic Covariance between SCZ and PD: -1e-04 (0.0024)
+Total Liability Scale Genetic Covariance between SCZ and ASD: 0.0419 (0.0059)
+Liability scale results for: MDD
+Total Liability Scale h2: 0.1018 (0.006)
+Total Liability Scale Genetic Covariance between MDD and PD: 0.0022 (0.0024)
+Total Liability Scale Genetic Covariance between MDD and ASD: 0.0554 (0.0046)
+Liability scale results for: PD
+Total Liability Scale h2: 0.0288 (0.0029)
+Total Liability Scale Genetic Covariance between PD and ASD: 0.0014 (0.003)
+Liability scale results for: ASD
+Total Liability Scale h2: 0.1293 (0.0099)
+Genetic Correlation Results
+Genetic Correlation between AD and SCZ: 0.08 (0.0286)
+Genetic Correlation between AD and MDD: -0.0445 (0.0419)
+Genetic Correlation between AD and PD: 0.2065 (0.0558)
+Genetic Correlation between AD and ASD: -0.0333 (0.0516)
+Genetic Correlation between SCZ and MDD: 0.3922 (0.0308)
+Genetic Correlation between SCZ and PD: -0.0012 (0.0308)
+Genetic Correlation between SCZ and ASD: 0.2527 (0.0354)
+Genetic Correlation between MDD and PD: 0.041 (0.0435)
+Genetic Correlation between MDD and ASD: 0.4833 (0.04)
+Genetic Correlation between PD and ASD: 0.0224 (0.0497)
+LDSC finished running at 2026-12-24 20:42:19.229391
+Running LDSC for all files took 4 minutes and 40 seconds
+
+=== Genetic Covariance Matrix S (standardized) ===
+          AD     SCZ     MDD      PD     ASD
+[1,]  0.0273  0.0061 -0.0023  0.0058 -0.0020
+[2,]  0.0061  0.2123  0.0577 -0.0001  0.0419
+[3,] -0.0023  0.0577  0.1018  0.0022  0.0554
+[4,]  0.0058 -0.0001  0.0022  0.0288  0.0014
+[5,] -0.0020  0.0419  0.0554  0.0014  0.1293
+
+
+=== MODEL 1: Single common factor ===
+[1] "Running primary model"
+[1] "Calculating Standardized Results"
+[1] "Calculating SRMR"
+elapsed 
+   3.47 
+CFI: 0.9566908   SRMR: 0.05991273 
+   lhs op rhs Unstand_Est          Unstand_SE STD_Genotype      p_value
+4   F1 =~  AD 0.003777858 0.00622620603809415   0.02287107 5.440054e-01
+8   F1 =~ SCZ 0.210231675  0.0179462083445811   0.45622278 1.073654e-31
+6   F1 =~ MDD 0.274523287  0.0214427176263369   0.86051786 1.584809e-37
+7   F1 =~  PD 0.005667424 0.00750608118337246   0.03340693 4.502224e-01
+5   F1 =~ ASD 0.201014583  0.0175417550022461   0.55897876 2.114444e-30
+1   AD ~~  AD 0.027269926 0.00460484290411574   0.99947812 3.180300e-09
+11 SCZ ~~ SCZ 0.168147700 0.00849523460893719   0.79186073 3.408484e-87
+9  MDD ~~ MDD 0.026411258  0.0116416663437492   0.25950876 2.328757e-02
+10  PD ~~  PD 0.028748173 0.00292742232001813   0.99888380 9.206690e-23
+2  ASD ~~ ASD 0.088912879  0.0112230054538153   0.68754243 2.330127e-15
+3   F1 ~~  F1 1.000000000                       1.00000000           NA
+
+
+=== MODEL 2: Two correlated factors (psychiatric vs neurodegenerative) ===
+[1] "Running primary model"
+[1] "Calculating Standardized Results"
+[1] "Calculating SRMR"
+elapsed 
+   3.57 
+CFI: 0.9856739   SRMR: 0.02742943 
+       lhs op     rhs Unstand_Est          Unstand_SE STD_Genotype      p_value
+10 F_psych =~     SCZ  0.20999790  0.0179508448548221   0.45571558 1.297317e-31
+9  F_psych =~     MDD  0.27484456  0.0215127362897203   0.86152530 2.235474e-37
+8  F_psych =~     ASD  0.20094355  0.0175599681189048   0.55878105 2.541085e-30
+4  F_neuro =~      AD  0.05991396  0.0643063432389717   0.36272046 3.514936e-01
+5  F_neuro =~      PD  0.09656179   0.102448997181877   0.56919123 3.459187e-01
+6  F_psych ~~ F_neuro  0.05512197  0.0698323836067669   0.05512196 4.299094e-01
+1       AD ~~      AD  0.02369451 0.00868770725921289   0.86843391 6.384323e-03
+13     SCZ ~~     SCZ  0.16824595 0.00849573609457032   0.79232330 2.772975e-87
+11     MDD ~~     MDD  0.02623478  0.0116943703374365   0.25777414 2.487309e-02
+12      PD ~~      PD  0.01945610   0.020414815530474   0.67602145 3.405707e-01
+2      ASD ~~     ASD  0.08894142  0.0112317692518165   0.68776372 2.399364e-15
+7  F_psych ~~ F_psych  1.00000000                       1.00000000           NA
+3  F_neuro ~~ F_neuro  1.00000000                       1.00000000           NA
+Factor correlation (F_psych ~~ F_neuro): 0.0551 
+
+
+=== MODEL 3: AD cross-loads on both factors ===
+[1] "Running primary model"
+[1] "Calculating Standardized Results"
+[1] "Calculating SRMR"
+elapsed 
+   3.33 
+CFI: 0.9856739   SRMR: 0.02742942 
+       lhs op     rhs Unstand_Est          Unstand_SE STD_Genotype      p_value
+11 F_psych =~     SCZ  0.20999787  0.0179508441380132    0.4557155 1.297329e-31
+10 F_psych =~     MDD  0.27484458  0.0215127386576998    0.8615254 2.235494e-37
+9  F_psych =~     ASD  0.20094355  0.0175599691227613    0.5587810 2.541103e-30
+8  F_psych =~      AD -0.02186584  0.0346757299284191   -0.1323763 5.283148e-01
+4  F_neuro =~      AD  0.16705308  0.0146986044887573    1.0113444 6.229714e-30
+5  F_neuro =~      PD  0.03532880 0.00969870300801306    0.2082481 2.698654e-04
+6  F_psych ~~ F_neuro  0.15066118   0.206540526276834    0.1506609 4.657259e-01
+14     SCZ ~~     SCZ  0.16824597 0.00849573544410082    0.7923234 2.772776e-87
+12     MDD ~~     MDD  0.02623476  0.0116943721687216    0.2577741 2.487318e-02
+13      PD ~~      PD  0.02753215 0.00296432797248229    0.9566329 1.574766e-20
+2      ASD ~~     ASD  0.08894142  0.0112317695299154    0.6877636 2.399367e-15
+1       AD ~~      AD  0.00000000                        0.0000000           NA
+7  F_psych ~~ F_psych  1.00000000                        1.0000000           NA
+3  F_neuro ~~ F_neuro  1.00000000                        1.0000000           NA
+
+
+=== MODEL 4: 2-factor + AD-SCZ residual covariance ===
+[1] "Running primary model"
+[1] "Calculating Standardized Results"
+       lhs op     rhs Unstandardized_Estimate           SE
+1  F_psych =~     SCZ             0.208732945 1.815323e-02
+2  F_psych =~     MDD             0.276184286 2.222249e-02
+3  F_psych =~     ASD             0.200736907 1.779147e-02
+4  F_neuro =~      AD             7.249352783 1.232703e+05
+5  F_neuro =~      PD             0.000798048 1.357029e+01
+6  F_psych ~~ F_neuro            -0.001211770 2.060504e+01
+7      SCZ ~~      AD             0.007925474 2.705759e-03
+8       AD ~~      AD           -52.525831115 1.787260e+06
+9      SCZ ~~     SCZ             0.168775638 8.568386e-03
+10     MDD ~~     MDD             0.025496568 1.216883e-02
+11      PD ~~      PD             0.028779653 2.164148e-02
+12     ASD ~~     ASD             0.089024386 1.142154e-02
+Warning message:
+In usermodel(covstruc = ldsc_out, model = m4_spec, CFIcalc = TRUE,  :
+  The standardized model failed to converge. This likely indicates more general problems with the model solution. Unstandardized results are printed below but this should be interpreted with caution.
+
+=== FIT INDICES SUMMARY ===
+                       model       CFI       SRMR
+1                 M1_1factor 0.9566908 0.05991273
+2                 M2_2factor 0.9856739 0.02742943
+3            M3_AD_crossload 0.9856739 0.02742942
+4 M4_2factor_AD-SCZ_residual        NA         NA
+
+Saved to: C:/AD_Schizo/results/genomic_sem/multifactor_gsem_results.rds 

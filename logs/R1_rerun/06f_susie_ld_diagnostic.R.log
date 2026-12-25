@@ -1,12 +1,12 @@
-=== [06f] SuSiE LD diagnostic start: 2026-12-15 16:24:54 ===
-   AD SNPs after CHR/BP merge: 9185706 
-  AD: 3260 rsIDs on more than one row (6521 rows); for 3258 the row with the panel's alleles was kept, 2 rsIDs were removed (no row or several rows matched); 3263 rows removed
-  AD allele alignment to the LD panel: 4402895 same, 3374058 swapped, 8925 strand-flipped, 1395803 ambiguous (dropped), 762 mismatched (dropped)
-   SCZ SNPs after CHR/BP merge: 7016209 
+=== [06f] SuSiE LD diagnostic start: 2026-12-24 21:21:18 ===
+   AD SNPs in the candidate windows: 18685 
+  AD: 6 rsIDs on more than one row (12 rows); for 6 the row with the panel's alleles was kept, 0 rsIDs were removed (no row or several rows matched); 6 rows removed
+  AD allele alignment to the LD panel: 9361 same, 6551 swapped, 32 strand-flipped, 2733 ambiguous (dropped), 2 mismatched (dropped)
+   SCZ SNPs in the candidate windows: 14066 
   SCZ: no rsID occurs more than once
-  SCZ allele alignment to the LD panel: 1195204 same, 4765528 swapped, 0 strand-flipped, 1055463 ambiguous (dropped), 14 mismatched (dropped)
-Loci to diagnose: 7 
-[ 1 / 7 ] rs1140239 chr 16 
+  SCZ allele alignment to the LD panel: 1973 same, 10044 swapped, 0 strand-flipped, 2049 ambiguous (dropped), 0 mismatched (dropped)
+Loci to diagnose: 10 
+[ 1 / 10 ] rs1140239 chr 16 
 WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero.
 WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero
   rs1140239 AD: of 664 SNPs, |z_std_diff|>2: 60 (9.0%), >3: 19 (2.9%)
@@ -15,7 +15,7 @@ WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set
 WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero
   rs1140239 SCZ: of 664 SNPs, |z_std_diff|>2: 58 (8.7%), >3: 20 (3.0%)
     worst SNP: rs2230434(z_std_diff=4.85), rs72798148(z_std_diff=4.76), rs11546678(z_std_diff=-4.34)
-[ 2 / 7 ] rs382362 chr 17 
+[ 2 / 10 ] rs382362 chr 17 
 WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero.
 WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero
   rs382362 AD: of 2480 SNPs, |z_std_diff|>2: 202 (8.1%), >3: 84 (3.4%)
@@ -24,7 +24,7 @@ WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set
 WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero
   rs382362 SCZ: of 2480 SNPs, |z_std_diff|>2: 195 (7.9%), >3: 87 (3.5%)
     worst SNP: rs117199550(z_std_diff=8.34), rs2074289(z_std_diff=7.27), rs142470643(z_std_diff=7.27)
-[ 3 / 7 ] rs4292 chr 17 
+[ 3 / 10 ] rs4292 chr 17 
 WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero.
 WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero
   rs4292 AD: of 1157 SNPs, |z_std_diff|>2: 97 (8.4%), >3: 25 (2.2%)
@@ -33,7 +33,25 @@ WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set
 WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero
   rs4292 SCZ: of 1157 SNPs, |z_std_diff|>2: 86 (7.4%), >3: 23 (2.0%)
     worst SNP: rs11656867(z_std_diff=5.29), rs1443431(z_std_diff=4.22), rs149418624(z_std_diff=-4.13)
-[ 4 / 7 ] rs7575796 chr 2 
+[ 4 / 10 ] rs602602 chr 15 
+WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero.
+WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero
+  rs602602 AD: of 1946 SNPs, |z_std_diff|>2: 147 (7.6%), >3: 56 (2.9%)
+    worst SNP: rs17190650(z_std_diff=-6.41), rs8039477(z_std_diff=-5.91), rs117352320(z_std_diff=-5.62)
+WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero.
+WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero
+  rs602602 SCZ: of 1946 SNPs, |z_std_diff|>2: 115 (5.9%), >3: 32 (1.6%)
+    worst SNP: rs59282449(z_std_diff=-14.29), rs183806113(z_std_diff=-6.45), rs35631005(z_std_diff=6.34)
+[ 5 / 10 ] rs199456 chr 17 
+WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero.
+WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero
+  rs199456 AD: of 942 SNPs, |z_std_diff|>2: 84 (8.9%), >3: 26 (2.8%)
+    worst SNP: rs7226263(z_std_diff=6.74), rs67746309(z_std_diff=4.45), rs141869467(z_std_diff=4.32)
+WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero.
+WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero
+  rs199456 SCZ: of 942 SNPs, |z_std_diff|>2: 66 (7.0%), >3: 22 (2.3%)
+    worst SNP: rs76053244(z_std_diff=-5.89), rs117334776(z_std_diff=5.85), rs147960751(z_std_diff=5.14)
+[ 6 / 10 ] rs7575796 chr 2 
 WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero.
 WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero
   rs7575796 AD: of 625 SNPs, |z_std_diff|>2: 49 (7.8%), >3: 14 (2.2%)
@@ -42,7 +60,7 @@ WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set
 WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero
   rs7575796 SCZ: of 625 SNPs, |z_std_diff|>2: 49 (7.8%), >3: 10 (1.6%)
     worst SNP: rs111368952(z_std_diff=4.67), rs72809839(z_std_diff=4.65), rs149547324(z_std_diff=4.47)
-[ 5 / 7 ] rs77502336 chr 11 
+[ 7 / 10 ] rs77502336 chr 11 
 WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero.
 WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero
   rs77502336 AD: of 2770 SNPs, |z_std_diff|>2: 216 (7.8%), >3: 77 (2.8%)
@@ -51,7 +69,7 @@ WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set
 WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero
   rs77502336 SCZ: of 2770 SNPs, |z_std_diff|>2: 194 (7.0%), >3: 74 (2.7%)
     worst SNP: rs118093639(z_std_diff=9.53), rs11219187(z_std_diff=-8.94), rs118181288(z_std_diff=8.01)
-[ 6 / 7 ] rs3814883 chr 16 
+[ 8 / 10 ] rs3814883 chr 16 
 WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero.
 WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero
   rs3814883 AD: of 615 SNPs, |z_std_diff|>2: 51 (8.3%), >3: 18 (2.9%)
@@ -60,7 +78,7 @@ WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set
 WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero
   rs3814883 SCZ: of 615 SNPs, |z_std_diff|>2: 54 (8.8%), >3: 13 (2.1%)
     worst SNP: rs118154869(z_std_diff=4.44), rs72798148(z_std_diff=4.33), rs71389461(z_std_diff=4.01)
-[ 7 / 7 ] rs2532240 chr 17 
+[ 9 / 10 ] rs2532240 chr 17 
 WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero.
 WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero
   rs2532240 AD: of 1852 SNPs, |z_std_diff|>2: 100 (5.4%), >3: 31 (1.7%)
@@ -69,6 +87,15 @@ WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set
 WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero
   rs2532240 SCZ: of 1852 SNPs, |z_std_diff|>2: 116 (6.3%), >3: 35 (1.9%)
     worst SNP: rs80028338(z_std_diff=5.80), rs2435208(z_std_diff=-4.94), rs117199550(z_std_diff=4.70)
+[ 10 / 10 ] rs11692435 chr 2 
+WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero.
+WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero
+  rs11692435 AD: of 768 SNPs, |z_std_diff|>2: 67 (8.7%), >3: 21 (2.7%)
+    worst SNP: rs12619170(z_std_diff=-5.17), rs10193951(z_std_diff=-4.71), rs148853282(z_std_diff=4.66)
+WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero.
+WARNING: The matrix R is not positive semidefinite. Negative eigenvalues are set to zero
+  rs11692435 SCZ: of 768 SNPs, |z_std_diff|>2: 71 (9.2%), >3: 16 (2.1%)
+    worst SNP: rs114177828(z_std_diff=7.48), rs180928114(z_std_diff=-7.23), rs13023295(z_std_diff=4.33)
 Warning message:
 `aes_string()` was deprecated in ggplot2 3.0.0.
 ℹ Please use tidy evaluation idioms with `aes()`.
@@ -85,14 +112,22 @@ Warning message:
  4:   rs382362    17    SCZ  2480         195          87           7.9
  5:     rs4292    17     AD  1157          97          25           8.4
  6:     rs4292    17    SCZ  1157          86          23           7.4
- 7:  rs7575796     2     AD   625          49          14           7.8
- 8:  rs7575796     2    SCZ   625          49          10           7.8
- 9: rs77502336    11     AD  2770         216          77           7.8
-10: rs77502336    11    SCZ  2770         194          74           7.0
-11:  rs3814883    16     AD   615          51          18           8.3
-12:  rs3814883    16    SCZ   615          54          13           8.8
-13:  rs2532240    17     AD  1852         100          31           5.4
-14:  rs2532240    17    SCZ  1852         116          35           6.3
+ 7:   rs602602    15     AD  1946         147          56           7.6
+ 8:   rs602602    15    SCZ  1946         115          32           5.9
+ 9:   rs199456    17     AD   942          84          26           8.9
+10:   rs199456    17    SCZ   942          66          22           7.0
+11:  rs7575796     2     AD   625          49          14           7.8
+12:  rs7575796     2    SCZ   625          49          10           7.8
+13: rs77502336    11     AD  2770         216          77           7.8
+14: rs77502336    11    SCZ  2770         194          74           7.0
+15:  rs3814883    16     AD   615          51          18           8.3
+16:  rs3814883    16    SCZ   615          54          13           8.8
+17:  rs2532240    17     AD  1852         100          31           5.4
+18:  rs2532240    17    SCZ  1852         116          35           6.3
+19: rs11692435     2     AD   768          67          21           8.7
+20: rs11692435     2    SCZ   768          71          16           9.2
+      lead_snp   chr  trait n_snp n_flagged_2 n_flagged_3 pct_flagged_2
+        <char> <int> <char> <int>       <int>       <int>         <num>
     pct_flagged_3
             <num>
  1:           2.9
@@ -101,15 +136,24 @@ Warning message:
  4:           3.5
  5:           2.2
  6:           2.0
- 7:           2.2
+ 7:           2.9
  8:           1.6
  9:           2.8
-10:           2.7
-11:           2.9
-12:           2.1
-13:           1.7
-14:           1.9
+10:           2.3
+11:           2.2
+12:           1.6
+13:           2.8
+14:           2.7
+15:           2.9
+16:           2.1
+17:           1.7
+18:           1.9
+19:           2.7
+20:           2.1
+    pct_flagged_3
+            <num>
 
 Saved: C:/AD_Schizo/results/susie_coloc/susie_ld_diagnostic.tsv
 
-=== [06f] done: 2026-12-15 16:31:57 ===
+=== [06f] done: 2026-12-24 21:41:58 ===
+exit 0

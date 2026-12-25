@@ -1,4 +1,0 @@
-gene	max_phase	drugs	mechanisms	diseases	in_magma	in_twas
-ACE	4.0	Ramipril|Lisinopril|Captopril|Perindopril	ACE inhibitor	Hypertension/CVD|Hypertension/HF|Hypertension	False	True
-CRHR1	2.0	Pexacerfont|Verucerfont	CRF1 antagonist	Anxiety/depression|AUD	True	True
-MAPT	2.0	Gosuranemab|Semorinemab|BIIB080	Anti-tau antibody|Anti-tau ASO	AD/PSP|AD	True	True

@@ -1,7 +1,7 @@
 #!/usr/bin/env Rscript
 # ==== AD-SCZ shared genetic architecture -- analysis code (ADJ-D-26-02921, R1) ====
 # Stage 09 (Gene-based association (MAGMA)): Over-representation analysis after removing MHC genes
-# Manuscript: Sec 2.13, 3.11
+# Manuscript: additional check, not reported in the manuscript
 # Run on: Local (Windows; R 4.5.3)
 # Main outputs: results/magma/shared_gene_analysis/ (noMHC files)
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.

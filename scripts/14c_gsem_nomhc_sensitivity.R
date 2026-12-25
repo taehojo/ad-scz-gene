@@ -1,6 +1,6 @@
 # ==== AD-SCZ shared genetic architecture -- analysis code (ADJ-D-26-02921, R1) ====
 # Stage 14 (Multi-trait GenomicSEM): GenomicSEM with the MHC region excluded
-# Manuscript: Sec 2.13
+# Manuscript: additional check, not reported in the manuscript
 # Run on: Local (Windows; R 4.5.3)
 # Main outputs: results/genomic_sem/model_comparison_lrt_noMHC.tsv
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.

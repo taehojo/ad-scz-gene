@@ -1,0 +1,44 @@
+variants with an rsID in both GWAS: 2842; alleles agree: 2841
+
+strongest variants and the tag
+     rsid  pos_grch37  maf_ad_gwas  scz_info  r2_with_tag      p_ad     p_scz  p_ad_given_tag  p_ad_tag_given_variant  p_scz_given_tag  p_scz_tag_given_variant  posterior_shared  posterior_ad_alone  posterior_scz_alone
+rs4510068    44184828       0.3938     0.939       0.3887 1.366e-10  1.89e-10       0.0001721                 0.04236        0.0002455                   0.0324             0.151             0.07995              0.02144
+rs7225002    44189067        0.403     0.955       0.3826 1.783e-10 9.003e-11       0.0001885                 0.03716        0.0001357                  0.03688            0.2367             0.06499              0.04133
+rs2532240    44265839       0.4025     0.932       0.3862 3.446e-10 2.578e-11       0.0003806                  0.0298        5.376e-05                  0.05428            0.3437             0.02819               0.1384
+rs2696466    44289832       0.4024     0.919       0.3838 3.889e-10 2.637e-11       0.0004155                 0.02763        6.152e-05                  0.04991             0.246             0.02434               0.1147
+ rs382362    43691377       0.2215     0.885       0.9833 4.438e-09 1.532e-08         0.01758                  0.1025           0.6606                   0.7679         8.512e-05            0.002818            0.0003427
+rs8070723    44081064       0.2272     0.967            1 1.972e-08 1.442e-08             NaN                     NaN              NaN                      NaN         1.662e-05           0.0006229            0.0003029
+
+posterior probability by group
+                                  group  n_variants    shared  ad_alone  scz_alone
+KANSL1_variants (r2>0.8 with rs7225002)           4    0.9775    0.1975     0.3159
+                        not_in_LD_panel          19 9.917e-05  0.003799   0.003098
+                                  other         972 1.488e-05  0.007745   0.004907
+      tags_H1H2 (r2>0.8 with rs8070723)        1846   0.02241     0.791     0.6761
+                                  total        2841         1         1          1
+
+smallest P after conditioning
+trait                variants    n conditioned_on  min_p_before  min_p_after top_variant_after
+   AD HapMap3 variants of 13k  285      rs8070723     1.332e-10    0.0001721         rs4510068
+   AD HapMap3 variants of 13k  285      rs4510068     1.332e-10    0.0001229        rs11079727
+   AD HapMap3 variants of 13k  285      rs7225002     1.332e-10    0.0001775        rs11079727
+   AD HapMap3 variants of 13k  285      rs2532240     1.332e-10    0.0002345        rs11079727
+   AD HapMap3 variants of 13k  285      rs2696466     1.332e-10    0.0002407        rs11079727
+   AD     all shared variants 2467      rs8070723     1.332e-10    0.0001445        rs11652003
+   AD     all shared variants 2467      rs4510068     1.332e-10     9.75e-05         rs2316775
+   AD     all shared variants 2467      rs7225002     1.332e-10    0.0001376         rs2316775
+   AD     all shared variants 2467      rs2532240     1.332e-10    0.0001773         rs2316775
+   AD     all shared variants 2467      rs2696466     1.332e-10    0.0001833         rs2316775
+  SCZ HapMap3 variants of 13k  285      rs8070723      8.06e-11    6.058e-05         rs6503454
+  SCZ HapMap3 variants of 13k  285      rs4510068      8.06e-11     0.001351         rs1563304
+  SCZ HapMap3 variants of 13k  285      rs7225002      8.06e-11      0.00135         rs1563304
+  SCZ HapMap3 variants of 13k  285      rs2532240      8.06e-11     0.001659         rs1563304
+  SCZ HapMap3 variants of 13k  285      rs2696466      8.06e-11     0.001446         rs1563304
+  SCZ     all shared variants 2467      rs8070723     2.362e-11    5.036e-05         rs4792830
+  SCZ     all shared variants 2467      rs4510068     2.362e-11    0.0001141        rs80067508
+  SCZ     all shared variants 2467      rs7225002     2.362e-11     7.54e-05        rs80067508
+  SCZ     all shared variants 2467      rs2532240     2.362e-11    7.924e-05        rs80067508
+  SCZ     all shared variants 2467      rs2696466     2.362e-11    7.583e-05        rs80067508
+
+most likely shared variants: rs2532240 0.344, rs2696466 0.246, rs7225002 0.237, rs4510068 0.151, rs62062288 0.000, rs382362 0.000, rs62073098 0.000, rs62073157 0.000
+variants in the 95% set: 4; variants: 2841

@@ -1,0 +1,21 @@
+Rows: all=351405, brain-only=327668
+  AD: 552 FDR<5% genes (brain-only, best-tissue-per-gene)
+  SCZ: 2458 FDR<5% genes (brain-only, best-tissue-per-gene)
+Shared TWAS hits (FDR<5% both, brain-only): 144
+Overlap with MAGMA 29 genes (brain-only TWAS): 19: ['ASPHD1', 'BTNL2', 'CRHR1', 'DOC2A', 'GDPD3', 'HLA-DQB1', 'HLA-DRA', 'INO80E', 'KANSL1', 'KCTD13', 'LRRC37A', 'MAPT', 'PPP4C', 'SPPL2C', 'STH', 'TAOK2', 'TBX6', 'TMEM219', 'YPEL3']
+
+Genes in the all-14-tissue shared set (n=167) but NOT in the brain-only set: 23
+['ARL17B', 'C17orf75', 'EIF2AK1', 'ESRRA', 'FES', 'GABBR1', 'GALNT6', 'LRRC37A2', 'LZTS2', 'MINDY2', 'PLCB3', 'PLTP', 'PTK2B', 'RNF185', 'RP11-333E1.2', 'SEPT4', 'SIGLEC7', 'SIRPG', 'TAP2', 'TCTN2', 'TOMM34', 'WNT3', 'ZBTB12']
+Of those, in the MAGMA-29 overlap: ['ARL17B', 'WNT3']
+
+=== S-PrediXcan, brain-only (13 tissues) ===
+  background (tested in both traits): 18277
+  AD-sig (FDR<5%, within background): 551
+  SCZ-sig (FDR<5%, within background): 2453
+  observed overlap: 144
+  expected by chance: 73.95
+  enrichment: 1.95x
+  hypergeometric p: 5.086e-16
+
+Saved: twas_overlap_hypergeometric_brain_only_sensitivity.tsv, twas_shared_genes_brain_only_sensitivity.tsv
+Saved canonical: twas_shared_genes.tsv, twas_overlap_hypergeometric.tsv

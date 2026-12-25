@@ -16,6 +16,10 @@
 ##              with AD loading on both factors to test AD-psychiatric connection
 ##   Interpretation: If AD loads on F_psych despite being in F_neuro, it supports
 ##              a specific AD-psychiatric pathway beyond neurodegenerative biology.
+##   Model 4 (2-factor plus a residual AD-SCZ covariance)
+##
+## Model names: M4 here is M3 in Table S12. M3 here (AD loading on both factors) is equivalent
+## to M2 by construction and is no longer in the paper. 14g saves the estimates of M4.
 ##
 ## Corrected 2026-08-02: cat()/fit_indices below previously read m1$CFI/m1$SRMR (and
 ## m2/m3/m4 equivalents), which are NOT top-level fields on usermodel()'s return value --

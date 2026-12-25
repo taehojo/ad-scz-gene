@@ -29,21 +29,41 @@ res_dir <- file.path(RES_DIR, "susie_coloc")
 
 cat("=== [06f] SuSiE LD diagnostic start:", format(Sys.time()), "===\n")
 
-bim <- fread(paste0(MERGED_PLINK, ".bim"),
-             col.names = c("CHR","SNP","CM","BP","REF_A1","REF_A2"))[, .(SNP, CHR, BP, REF_A1, REF_A2)]
+# Only the variants of the candidate windows are needed. The panel (10 million variants) and the
+# AD file (21 million rows) are read in blocks of rows, as in 06_susie_coloc.R; read at once they
+# need about 5 GB of memory.
+BIM_TYPES  <- c(CHR = "integer", SNP = "character", CM = "numeric", BP = "integer",
+                REF_A1 = "character", REF_A2 = "character")
+GWAS_TYPES <- c(SNP = "character", A1 = "character", A2 = "character", BETA = "numeric",
+                SE = "numeric", P = "numeric", N = "numeric")
+read_rows <- function(file, types, keep, header = TRUE, block_rows = 1000000L) {
+  con <- gzfile(file, "rt")
+  on.exit(close(con))
+  if (header) stopifnot(identical(strsplit(readLines(con, 1L), "\t")[[1]], names(types)))
+  out <- list()
+  repeat {
+    lines <- readLines(con, block_rows)
+    if (length(lines) == 0) break
+    dt <- fread(text = lines, sep = "\t", header = FALSE, colClasses = unname(types), col.names = names(types))
+    out[[length(out) + 1L]] <- dt[which(keep(dt))]
+  }
+  rbindlist(out)
+}
+all_h4 <- fread(file.path(res_dir, "coloc_H4_candidates.tsv"))
+bim <- read_rows(paste0(MERGED_PLINK, ".bim"), BIM_TYPES, header = FALSE, keep = function(d)
+  !is.na(all_h4[d, on = .(chr = CHR, locus_start <= BP, locus_stop >= BP), mult = "first", which = TRUE]))
+bim <- bim[, .(SNP, CHR, BP, REF_A1, REF_A2)]
 
 load_sumstats <- function(gz_file, label) {
-  dt <- fread(gz_file)
+  dt <- read_rows(gz_file, GWAS_TYPES, keep = function(d) d$SNP %chin% bim$SNP)
   dt <- merge(dt, bim, by = "SNP", all.x = FALSE)
-  dt <- dt[!is.na(CHR) & !is.na(BP)]
-  cat("  ", label, "SNPs after CHR/BP merge:", nrow(dt), "\n")
+  cat("  ", label, "SNPs in the candidate windows:", nrow(dt), "\n")
   dt
 }
 # rsIDs on more than one row are resolved first, as in 06_susie_coloc.R (see 06_ld_helpers.R)
 ad  <- align_to_reference(resolve_duplicate_rsids(load_sumstats(AD_PREP_GZ,  "AD"),  "AD"),  "AD")
 scz <- align_to_reference(resolve_duplicate_rsids(load_sumstats(SCZ_PREP_GZ, "SCZ"), "SCZ"), "SCZ")
 
-all_h4 <- fread(file.path(res_dir, "coloc_H4_candidates.tsv"))
 cat("Loci to diagnose:", nrow(all_h4), "\n")
 
 diagnose_one <- function(lead_snp, locus_chr, locus_start, locus_stop, trait_label, n) {

@@ -1,8 +1,9 @@
 # ==== AD-SCZ shared genetic architecture -- analysis code (ADJ-D-26-02921, R1) ====
-# Stage 07 (Causal inference): MR Steiger directionality and leave-one-out
-# Manuscript: Sec 3.6
+# Stage 07 (Causal inference): MR Steiger directionality, leave-one-out, and AD -> SCZ without the Steiger filter
+# Manuscript: Sec 2.5, 3.6; Table S7
 # Run on: Local (Windows; R 4.5.3)
-# Main outputs: results/mr/MR_steiger_loo_summary.tsv, MR_LOO_SCZ_to_AD.tsv
+# Main outputs: results/mr/MR_steiger_loo_summary.tsv, MR_LOO_SCZ_to_AD.tsv, MR_instrument_flow.tsv,
+#               MR_AD_to_SCZ_without_steiger_filter.tsv
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
 # ============================================================================
 # 08b_mr_sensitivity.R
@@ -13,6 +14,8 @@
 #   1) Is the SCZ->AD direction itself well-supported (r2_exposure > r2_outcome,
 #      tested formally, not just per-SNP filtered)?
 #   2) Is the IVW significance (P=0.045) driven by one or a few SNPs?
+# 2026-12-24: added the number of variants left after each step of the instrument selection (both
+# directions), and the AD -> SCZ estimate with the instruments that the per-variant Steiger filter removes.
 
 library(MendelianRandomization)
 library(data.table)
@@ -123,4 +126,47 @@ fwrite(data.table(test="MR-Steiger", R2_exposure=R2_exposure, R2_outcome=R2_outc
                    n_loo_flip_nonsig=n_loo_nonsig),
        file.path(res_dir, "MR_steiger_loo_summary.tsv"), sep="\t")
 cat("\nSaved MR_LOO_SCZ_to_AD.tsv and MR_steiger_loo_summary.tsv\n")
+
+# ── 3) Instrument flow, and AD -> SCZ without the per-variant Steiger filter ───
+# Same steps and order as run_mr() in 08_mr.R and 08d_mr_revision_presso.R.
+# The prepared SCZ GWAS (script 01) has no variants with imputation INFO < 0.8, so a variant can be absent from it
+# although the released GWAS lists it.
+instrument_steps <- function(ivs, exposure, outcome, label) {
+  e <- exposure[SNP %in% ivs]; o <- outcome[SNP %in% ivs]
+  both <- intersect(e$SNP, o$SNP)
+  e <- e[SNP %in% both][order(SNP)]; o <- o[SNP %in% both][order(SNP)]
+  pal <- is_palindromic(e$A1, e$A2)
+  e <- e[!pal]; o <- o[!pal]
+  a1e <- toupper(e$A1); a2e <- toupper(e$A2); a1o <- toupper(o$A1); a2o <- toupper(o$A2)
+  same <- a1e==a1o & a2e==a2o; flip <- a1e==a2o & a2e==a1o; mismatch <- !same & !flip
+  e <- e[!mismatch]; o <- o[!mismatch]; flip <- flip[!mismatch]
+  o[flip, BETA := -BETA]
+  keep <- (e$BETA / e$SE)^2 / e$N > (o$BETA / o$SE)^2 / o$N
+  list(e = e, o = o, keep = keep,
+       flow = data.table(direction = label, lead_snps = length(ivs), absent_from_prepared_outcome_gwas = length(ivs) - length(both),
+                         strand_ambiguous = sum(pal), allele_mismatch = sum(mismatch), removed_by_steiger_filter = sum(!keep),
+                         instruments = sum(keep), steiger_removed_snps = paste(e$SNP[!keep], collapse = ",")))
+}
+ad_ivs <- plink_clump(merge(ad, bim, by="SNP"), MERGED_PLINK)
+s_scz <- instrument_steps(scz_ivs, scz, ad, "SCZ -> AD")
+s_ad  <- instrument_steps(ad_ivs, ad, scz, "AD -> SCZ")
+stopifnot(identical(s_scz$e$SNP[s_scz$keep], exp_sub_f$SNP))   # the instruments of sections 1 and 2
+flow <- rbind(s_scz$flow, s_ad$flow)
+cat("\n=== Instrument flow ===\n"); print(flow)
+
+mi  <- mr_input(bx=s_ad$e$BETA, bxse=s_ad$e$SE, by=s_ad$o$BETA, byse=s_ad$o$SE, snps=s_ad$e$SNP)
+ivw <- mr_ivw(mi); wm <- mr_median(mi, weighting="weighted"); egg <- mr_egger(mi)
+nofilter <- rbindlist(list(
+  data.table(method="IVW", beta=ivw@Estimate, se=ivw@StdError, p=ivw@Pvalue, n_snps=ivw@SNPs,
+             mean_F=round(mean((s_ad$e$BETA / s_ad$e$SE)^2), 1), Q=ivw@Heter.Stat[1], Q_pval=ivw@Heter.Stat[2]),
+  data.table(method="WeightedMedian", beta=wm@Estimate, se=wm@StdError, p=wm@Pvalue, n_snps=wm@SNPs),
+  data.table(method="MR-Egger", beta=egg@Estimate, se=egg@StdError.Est, p=egg@Pvalue.Est, n_snps=egg@SNPs,
+             intercept=egg@Intercept, intercept_se=egg@StdError.Int, intercept_p=egg@Pvalue.Int)), fill=TRUE)
+nofilter[, direction := "AD -> SCZ, no Steiger filter"]
+nofilter[, ci_lo := beta - 1.959964 * se]; nofilter[, ci_hi := beta + 1.959964 * se]
+cat("\n=== AD -> SCZ with the instruments that the Steiger filter removes ===\n")
+print(nofilter[, .(method, beta, ci_lo, ci_hi, p, n_snps)])
+fwrite(flow, file.path(res_dir, "MR_instrument_flow.tsv"), sep="\t")
+fwrite(nofilter, file.path(res_dir, "MR_AD_to_SCZ_without_steiger_filter.tsv"), sep="\t")
+cat("\nSaved MR_instrument_flow.tsv and MR_AD_to_SCZ_without_steiger_filter.tsv\n")
 cat("=== [08b] done:", format(Sys.time()), "===\n")

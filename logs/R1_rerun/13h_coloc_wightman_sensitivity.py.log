@@ -1,37 +1,150 @@
-16:27:42 Getting hg19 window for 17q21.31 (lifted from hg38 43,500,000-46,000,000)...
-16:27:45 17q21_MAPT_wightman_sensitivity: chr17:41,577,368-44,077,366 (hg19)
-16:27:59   Wightman AD: 10183 SNPs in window
-16:28:10   PGC3 SCZ: 6281 SNPs in window
-16:28:10     10183 AD, 6281 SCZ, 6266 shared variants (6262 shared positions)
-16:28:10   Shared SNPs after merge: 6266
-16:28:10 17q21_leadSNP_rs382362_wightman: chr17:43,191,377-44,191,377 (hg19)
-16:28:24   Wightman AD: 5013 SNPs in window
-16:28:34   PGC3 SCZ: 3210 SNPs in window
-16:28:34     5013 AD, 3210 SCZ, 3196 shared variants (3195 shared positions)
-16:28:34   Shared SNPs after merge: 3196
-16:28:34 17q21_leadSNP_rs2532240_wightman: chr17:43,765,839-44,765,839 (hg19)
-16:28:48   Wightman AD: 4570 SNPs in window
-16:28:59   PGC3 SCZ: 2663 SNPs in window
-16:28:59     4570 AD, 2663 SCZ, 2650 shared variants (2649 shared positions)
-16:28:59   Shared SNPs after merge: 2650
+21:33:36 Getting hg19 window for 17q21.31 (lifted from hg38 44,810,000-47,310,000)...
+21:33:41 17q21_MAPT_wightman_sensitivity: chr17:42,887,368-45,387,366 (hg19)
+21:34:25   Wightman AD: 10381 SNPs in window
+21:34:25   PGC3 SCZ: 6008 SNPs in window
+21:34:25     10381 AD, 6008 SCZ, 5987 shared variants (5983 shared positions)
+21:34:25   Shared SNPs after merge: 5987
+21:34:25 17q21_leadSNP_rs382362_wightman: chr17:43,191,377-44,191,377 (hg19)
+21:34:25   Wightman AD: 5013 SNPs in window
+21:34:25   PGC3 SCZ: 3210 SNPs in window
+21:34:25     5013 AD, 3210 SCZ, 3196 shared variants (3195 shared positions)
+21:34:25   Shared SNPs after merge: 3196
+21:34:25 17q21_leadSNP_rs2532240_wightman: chr17:43,765,839-44,765,839 (hg19)
+21:34:25   Wightman AD: 4570 SNPs in window
+21:34:25   PGC3 SCZ: 2663 SNPs in window
+21:34:25     4570 AD, 2663 SCZ, 2650 shared variants (2649 shared positions)
+21:34:25   Shared SNPs after merge: 2650
+21:34:25 17q21_leadSNP_rs199456_wightman: chr17:44,297,919-45,297,919 (hg19)
+21:34:25   Wightman AD: 2809 SNPs in window
+21:34:25   PGC3 SCZ: 1263 SNPs in window
+21:34:25     2809 AD, 1263 SCZ, 1259 shared variants (1257 shared positions)
+21:34:25   Shared SNPs after merge: 1259
+21:34:25 17q21_inversion_HapMap3_wightman: chr17:43,500,000-44,950,000 (hg19)
+21:34:25   Wightman AD: 6150 SNPs in window
+21:34:25   PGC3 SCZ: 3387 SNPs in window
+21:34:25     6150 AD, 3387 SCZ, 3368 shared variants (3366 shared positions)
+21:34:25   Shared SNPs after merge: 3368
+21:34:25   285 of the 285 variants of the list are shared
+21:34:25 rs7575796: chr2:97,246,526-98,246,526 (hg19)
+21:34:47     16 duplicated variant rows removed
+21:35:16   Wightman AD: 2555 SNPs in window
+21:35:16   PGC3 SCZ: 900 SNPs in window
+21:35:16     2555 AD, 900 SCZ, 895 shared variants (894 shared positions)
+21:35:16   Shared SNPs after merge: 895
+21:35:16 rs7575796: chr2:97,246,526-98,246,526 (hg19)
+21:35:16   Wightman AD: 2555 SNPs in window
+21:35:16   PGC3 SCZ: 900 SNPs in window
+21:35:16     2555 AD, 900 SCZ, 895 shared variants (894 shared positions)
+21:35:16   Shared SNPs after merge: 895
+21:35:16 rs11692435: chr2:97,775,354-98,775,354 (hg19)
+21:35:16   Wightman AD: 2746 SNPs in window
+21:35:16   PGC3 SCZ: 1107 SNPs in window
+21:35:16     2746 AD, 1107 SCZ, 1102 shared variants (1102 shared positions)
+21:35:16   Shared SNPs after merge: 1102
+21:35:16 rs11692435: chr2:97,775,354-98,775,354 (hg19)
+21:35:16   Wightman AD: 2746 SNPs in window
+21:35:16   PGC3 SCZ: 1107 SNPs in window
+21:35:16     2746 AD, 1107 SCZ, 1102 shared variants (1102 shared positions)
+21:35:16   Shared SNPs after merge: 1102
+21:35:16 rs77502336: chr11:122,894,636-123,894,636 (hg19)
+21:36:01   Wightman AD: 5315 SNPs in window
+21:36:01   PGC3 SCZ: 3538 SNPs in window
+21:36:01     5315 AD, 3538 SCZ, 3537 shared variants (3529 shared positions)
+21:36:01   Shared SNPs after merge: 3537
+21:36:01 rs77502336: chr11:122,894,636-123,894,636 (hg19)
+21:36:01   Wightman AD: 5315 SNPs in window
+21:36:01   PGC3 SCZ: 3538 SNPs in window
+21:36:01     5315 AD, 3538 SCZ, 3537 shared variants (3529 shared positions)
+21:36:01   Shared SNPs after merge: 3537
+21:36:01 rs602602: chr15:58,557,023-59,557,023 (hg19)
+21:36:44   Wightman AD: 4493 SNPs in window
+21:36:44   PGC3 SCZ: 2839 SNPs in window
+21:36:44     4493 AD, 2839 SCZ, 2837 shared variants (2834 shared positions)
+21:36:44   Shared SNPs after merge: 2837
+21:36:44 rs602602: chr15:58,557,023-59,557,023 (hg19)
+21:36:44   Wightman AD: 4493 SNPs in window
+21:36:44   PGC3 SCZ: 2839 SNPs in window
+21:36:44     4493 AD, 2839 SCZ, 2837 shared variants (2834 shared positions)
+21:36:44   Shared SNPs after merge: 2837
+21:36:44 rs3814883: chr16:29,494,922-30,494,922 (hg19)
+21:37:25   Wightman AD: 2038 SNPs in window
+21:37:25   PGC3 SCZ: 949 SNPs in window
+21:37:25     2038 AD, 949 SCZ, 949 shared variants (949 shared positions)
+21:37:25   Shared SNPs after merge: 949
+21:37:25 rs3814883: chr16:29,494,922-30,494,922 (hg19)
+21:37:25   Wightman AD: 2038 SNPs in window
+21:37:25   PGC3 SCZ: 949 SNPs in window
+21:37:25     2038 AD, 949 SCZ, 949 shared variants (949 shared positions)
+21:37:25   Shared SNPs after merge: 949
+21:37:25 rs1140239: chr16:29,521,402-30,521,402 (hg19)
+21:37:25   Wightman AD: 2128 SNPs in window
+21:37:25   PGC3 SCZ: 1009 SNPs in window
+21:37:25     2128 AD, 1009 SCZ, 1009 shared variants (1009 shared positions)
+21:37:25   Shared SNPs after merge: 1009
+21:37:25 rs1140239: chr16:29,521,402-30,521,402 (hg19)
+21:37:25   Wightman AD: 2128 SNPs in window
+21:37:25   PGC3 SCZ: 1009 SNPs in window
+21:37:25     2128 AD, 1009 SCZ, 1009 shared variants (1009 shared positions)
+21:37:25   Shared SNPs after merge: 1009
+21:37:25 rs382362: chr17:43,191,377-44,191,377 (hg19)
+21:37:25   Wightman AD: 5013 SNPs in window
+21:37:25   PGC3 SCZ: 3210 SNPs in window
+21:37:25     5013 AD, 3210 SCZ, 3196 shared variants (3195 shared positions)
+21:37:25   Shared SNPs after merge: 3196
+21:37:25 rs382362: chr17:43,191,377-44,191,377 (hg19)
+21:37:25   Wightman AD: 5013 SNPs in window
+21:37:25   PGC3 SCZ: 3210 SNPs in window
+21:37:26     5013 AD, 3210 SCZ, 3196 shared variants (3195 shared positions)
+21:37:26   Shared SNPs after merge: 3196
+21:37:26 rs2532240: chr17:43,765,839-44,765,839 (hg19)
+21:37:26   Wightman AD: 4570 SNPs in window
+21:37:26   PGC3 SCZ: 2663 SNPs in window
+21:37:26     4570 AD, 2663 SCZ, 2650 shared variants (2649 shared positions)
+21:37:26   Shared SNPs after merge: 2650
+21:37:26 rs2532240: chr17:43,765,839-44,765,839 (hg19)
+21:37:26   Wightman AD: 4570 SNPs in window
+21:37:26   PGC3 SCZ: 2663 SNPs in window
+21:37:26     4570 AD, 2663 SCZ, 2650 shared variants (2649 shared positions)
+21:37:26   Shared SNPs after merge: 2650
+21:37:26 rs199456: chr17:44,297,919-45,297,919 (hg19)
+21:37:26   Wightman AD: 2809 SNPs in window
+21:37:26   PGC3 SCZ: 1263 SNPs in window
+21:37:26     2809 AD, 1263 SCZ, 1259 shared variants (1257 shared positions)
+21:37:26   Shared SNPs after merge: 1259
+21:37:26 rs199456: chr17:44,297,919-45,297,919 (hg19)
+21:37:26   Wightman AD: 2809 SNPs in window
+21:37:26   PGC3 SCZ: 1263 SNPs in window
+21:37:26     2809 AD, 1263 SCZ, 1259 shared variants (1257 shared positions)
+21:37:26   Shared SNPs after merge: 1259
+21:37:26 rs4292: chr17:61,054,341-62,054,341 (hg19)
+21:37:26   Wightman AD: 3101 SNPs in window
+21:37:26   PGC3 SCZ: 1706 SNPs in window
+21:37:26     3101 AD, 1706 SCZ, 1701 shared variants (1701 shared positions)
+21:37:26   Shared SNPs after merge: 1701
+21:37:26 rs4292: chr17:61,054,341-62,054,341 (hg19)
+21:37:26   Wightman AD: 3101 SNPs in window
+21:37:26   PGC3 SCZ: 1706 SNPs in window
+21:37:26     3101 AD, 1706 SCZ, 1701 shared variants (1701 shared positions)
+21:37:26   Shared SNPs after merge: 1701
 
 ======================================================================
 COLOCALIZATION (Wightman 2021 AD, excl. UKB+23andMe) at 17q21.31
 ======================================================================
   locus: 17q21_MAPT_wightman_sensitivity
   chr: 17
-  start_hg19: 41577368
-  end_hg19: 44077366
-  n_snps: 6266
-  lead_AD: chr17_43810896_A_G_hg19
-  lead_SCZ: chr17_43856458_A_G_hg19
-  min_P_AD: 1.74e-07
-  min_P_SCZ: 2.35e-09
-  PP.H0: 2.3212620626727115e-09
-  PP.H1: 6.785926400453506e-06
-  PP.H2: 0.0002067500806317508
-  PP.H3: 0.6040128595357713
-  PP.H4: 0.3957736021359354
+  start_hg19: 42887368
+  end_hg19: 45387366
+  n_snps: 5987
+  lead_AD: chr17_44338735_A_G_hg19
+  lead_SCZ: chr17_44265839_A_G_hg19
+  min_P_AD: 7.258e-08
+  min_P_SCZ: 2.578e-11
+  PP.H0: 8.699442353161938e-10
+  PP.H1: 4.180320985214892e-06
+  PP.H2: 0.0001569408319053481
+  PP.H3: 0.753897860869865
+  PP.H4: 0.24594101710730162
+  PP.H4_AD_with_itself: 0.3567993962100914
 
   locus: 17q21_leadSNP_rs382362_wightman
   chr: 17
@@ -47,6 +160,7 @@ COLOCALIZATION (Wightman 2021 AD, excl. UKB+23andMe) at 17q21.31
   PP.H2: 0.0001734226222917897
   PP.H3: 0.6825753326625703
   PP.H4: 0.3172452387736319
+  PP.H4_AD_with_itself: 0.3849442379671069
 
   locus: 17q21_leadSNP_rs2532240_wightman
   chr: 17
@@ -62,7 +176,58 @@ COLOCALIZATION (Wightman 2021 AD, excl. UKB+23andMe) at 17q21.31
   PP.H2: 0.00016498114449202758
   PP.H3: 0.7410080192526136
   PP.H4: 0.25882268836052424
+  PP.H4_AD_with_itself: 0.37753153973540665
+
+  locus: 17q21_leadSNP_rs199456_wightman
+  chr: 17
+  start_hg19: 44297919
+  end_hg19: 45297919
+  n_snps: 1259
+  lead_AD: chr17_44338735_A_G_hg19
+  lead_SCZ: chr17_44334052_A_G_hg19
+  min_P_AD: 7.258e-08
+  min_P_SCZ: 2.184e-09
+  PP.H0: 9.044898965879927e-08
+  PP.H1: 4.9622125937313096e-06
+  PP.H2: 0.0006454186979689095
+  PP.H3: 0.03444405601353837
+  PP.H4: 0.9649054726269096
+  PP.H4_AD_with_itself: 0.9857494477682053
+
+  locus: 17q21_inversion_HapMap3_wightman
+  chr: 17
+  start_hg19: 43500000
+  end_hg19: 44950000
+  n_snps: 285
+  lead_AD: chr17_44102604_A_G_hg19
+  lead_SCZ: chr17_44189067_A_G_hg19
+  min_P_AD: 1.722e-07
+  min_P_SCZ: 9.003e-11
+  PP.H0: 5.5212665253889194e-08
+  PP.H1: 1.4990122661466554e-05
+  PP.H2: 0.0009160521823937445
+  PP.H3: 0.24795512989891008
+  PP.H4: 0.7511137725833696
+  PP.H4_AD_with_itself: 0.900564937981472
 
 Saved: C:\AD_Schizo\results\coloc\coloc_wightman_sensitivity_17q21.tsv
 
-Compare against the Bellenguez-based results: gene-centered window in results/coloc/coloc_results_CANONICAL.tsv; lead-SNP-centered windows in results/susie_coloc/coloc_H4_candidates.tsv (rs2532240, rs382362; PP.H4=0.89-0.93).
+Compare against the Bellenguez-based results: gene-centered window in results/coloc/coloc_results_CANONICAL.tsv; lead-SNP-centered windows in results/susie_coloc/coloc_H4_candidates.tsv.
+
+======================================================================
+COLOCALIZATION (Wightman 2021 AD, excl. UKB+23andMe) at the lead SNPs of Table 2
+======================================================================
+  lead_snp chr  n_snps  min_P_AD  min_P_SCZ    PP.H0    PP.H1    PP.H2  PP.H3  PP.H4  PP.H4_p12_1e-06  PP.H4_p12_5e-05  PP.H4_primary  PP.H4_AD_with_itself
+ rs7575796   2     895   0.00403   2.06e-08  0.00728 0.000176    0.954 0.0231 0.0159          0.00161           0.0747          0.713               0.00323
+rs11692435   2    1102   0.00538   3.18e-08   0.0158 0.000463    0.943 0.0277  0.013          0.00132            0.062          0.785               0.00177
+rs77502336  11    3537  0.000165   1.25e-08  0.00995  0.00135    0.844  0.114   0.03          0.00309            0.134          0.509                 0.149
+  rs602602  15    2837  4.01e-08   4.89e-07 1.21e-05  0.00145 0.000395 0.0462  0.952            0.664             0.99          0.954                 0.982
+ rs3814883  16     949  1.88e-05   1.58e-14 1.78e-09 5.82e-10    0.633  0.206   0.16           0.0187            0.489          0.542                 0.636
+ rs1140239  16    1009  1.88e-05   1.58e-14 1.78e-09 5.84e-10    0.633  0.207   0.16           0.0187            0.488          0.542                 0.636
+  rs382362  17    3196  1.11e-07      9e-11 1.52e-09    6e-06 0.000173  0.683  0.317           0.0444            0.699           0.89                 0.385
+ rs2532240  17    2650  7.26e-08   2.58e-11 9.59e-10 4.31e-06 0.000165  0.741  0.259           0.0337            0.636          0.931                 0.378
+  rs199456  17    1259  7.26e-08   2.18e-09 9.04e-08 4.96e-06 0.000645 0.0344  0.965            0.733            0.993          0.881                 0.986
+    rs4292  17    1701  6.77e-06   1.24e-06   0.0136   0.0189   0.0462 0.0632  0.858            0.377            0.968          0.986                 0.916
+
+Saved: C:\AD_Schizo\results\coloc\coloc_wightman_table2_loci.tsv
+exit 0

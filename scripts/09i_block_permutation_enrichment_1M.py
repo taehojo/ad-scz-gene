@@ -9,7 +9,7 @@
 """
 09i_block_permutation_enrichment_1M.py
 
-The two hypergeometric tests of shared genes (MAGMA 29-gene overlap, TWAS 105/87-gene
+The two hypergeometric tests of shared genes (MAGMA 29-gene overlap, TWAS 144/115-gene
 overlaps) treat every gene as an independent draw, but most shared genes lie in a few
 regions of extended LD (16p11.2, 17q21.31, MHC). This script tests the overlaps against a
 null that keeps neighbouring genes together: genes are grouped by LD block, and in each
@@ -37,6 +37,9 @@ R1 correction (2026-12-15): how genes are assigned to blocks
    blocks contain at least one gene, and how many genes are single-gene units because they
    have no position or lie outside every block.
 The permutation procedure itself is unchanged.
+
+2026-12-24: the TWAS overlaps were 105 and 87 genes before the variant IDs were corrected in 12a.
+The MAGMA test runs first on the random stream, so its result does not depend on the TWAS input.
 
 Usage:  python 09i_block_permutation_enrichment_1M.py            (1,000,000 permutations)
         python 09i_block_permutation_enrichment_1M.py --n-perm 2000   (quick check; the
@@ -245,7 +248,7 @@ results.append(block_permutation_test(
 ))
 
 # ---------------------------------------------------------------------------
-# TEST 2: TWAS 105-gene overlap (S-PrediXcan, brain-only, best-tissue-per-gene)
+# TEST 2: TWAS 144-gene overlap (S-PrediXcan, brain-only, best-tissue-per-gene)
 # ---------------------------------------------------------------------------
 BRAIN_TISSUES = [
     "Brain_Amygdala", "Brain_Anterior_cingulate_cortex_BA24",
@@ -283,7 +286,7 @@ bg_twas = set(best_tables["AD"].gene_name) & set(best_tables["SCZ"].gene_name)
 ad_sig_twas = sig["AD"] & bg_twas
 scz_sig_twas = sig["SCZ"] & bg_twas
 overlap_twas = ad_sig_twas & scz_sig_twas
-assert len(overlap_twas) == 105, f"TWAS overlap drifted from canonical 105: {len(overlap_twas)}"
+assert len(overlap_twas) == 144, f"TWAS overlap drifted from canonical 144: {len(overlap_twas)}"
 
 # TWAS genes are matched by Ensembl gene ID (GTEx v8 = GENCODE v26)
 ENSEMBL_POS = read_gencode_positions(GENCODE_GTF)
@@ -297,11 +300,11 @@ def twas_position(gene_name):
 
 results.append(block_permutation_test(
     bg_twas, ad_sig_twas, scz_sig_twas, len(overlap_twas), twas_position,
-    label="TWAS 105-gene overlap (S-PrediXcan, brain-only, FDR<5%)"
+    label="TWAS 144-gene overlap (S-PrediXcan, brain-only, FDR<5%)"
 ))
 
 # ---------------------------------------------------------------------------
-# TEST 3: TWAS 87-gene overlap (S-MultiXcan, brain-only by construction)
+# TEST 3: TWAS 115-gene overlap (S-MultiXcan, brain-only by construction)
 # ---------------------------------------------------------------------------
 sm = pd.read_csv(f"{ROOT}/results/twas/smultixcan_all.tsv.gz", sep="\t")
 sm["pvalue"] = pd.to_numeric(sm["pvalue"], errors="coerce")
@@ -313,14 +316,14 @@ bg_sm = set(ad_sm.gene_name) & set(scz_sm.gene_name)
 ad_sig_sm = set(ad_sm.loc[ad_sm.fdr < 0.05, "gene_name"]) & bg_sm
 scz_sig_sm = set(scz_sm.loc[scz_sm.fdr < 0.05, "gene_name"]) & bg_sm
 overlap_sm = ad_sig_sm & scz_sig_sm
-assert len(overlap_sm) == 87, f"S-MultiXcan overlap drifted from canonical 87: {len(overlap_sm)}"
+assert len(overlap_sm) == 115, f"S-MultiXcan overlap drifted from canonical 115: {len(overlap_sm)}"
 
 for gid, name in zip(sm["gene"], sm["gene_name"]):
     NAME_TO_ENSEMBL.setdefault(name, str(gid).split(".")[0])
 
 results.append(block_permutation_test(
     bg_sm, ad_sig_sm, scz_sig_sm, len(overlap_sm), twas_position,
-    label="TWAS 87-gene overlap (S-MultiXcan, FDR<5%)"
+    label="TWAS 115-gene overlap (S-MultiXcan, FDR<5%)"
 ))
 
 out_name = "block_permutation_enrichment_1M.tsv" if N_PERM == 1_000_000 else "block_permutation_enrichment_test.tsv"

@@ -24,7 +24,3 @@ Top 5 genes by priority score: DOC2A, INO80E, TMEM219, HIRIP3, TAOK2
 
 ## 4. PPI network (STRINGdb v12; not reported in the paper)
 → 04_string_interactions.tsv | 04_string_communities.tsv
-
-## 5. Drug targets (DGIdb) -- not run (httr failed to load); see 13b instead
-The drug-target analysis reported in the paper is `scripts/13b_drug_targets.py` (Open Targets + curation):
-→ `results/drug_targets/drug_target_raw.tsv` | `drug_targets_summary.tsv` (ACE, MAPT, CRHR1)

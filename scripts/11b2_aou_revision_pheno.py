@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # ==== AD-SCZ shared genetic architecture -- analysis code (ADJ-D-26-02921, R1) ====
 # Stage 11 (All of Us PRS validation): R1: EHR follow-up span, death date and narrower case-definition fields
-# Manuscript: Sec 2.12; Table S17
+# Manuscript: Sec 2.11; Table S17
 # Run on: All of Us Researcher Workbench
 # Main outputs: bucket: revision/phenotype_revision_extra.tsv (individual-level; never exported)
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.

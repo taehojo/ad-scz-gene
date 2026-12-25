@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # ==== AD-SCZ shared genetic architecture -- analysis code (ADJ-D-26-02921, R1) ====
 # Stage 11 (All of Us PRS validation): EUR cohort, AD/SCZ case and control definitions (BigQuery)
-# Manuscript: Sec 2.12; Table S14
+# Manuscript: Sec 2.11; Table S14
 # Run on: All of Us Researcher Workbench
 # Main outputs: bucket: prs/phenotype_aou.tsv (individual-level; never exported)
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.

@@ -2,13 +2,21 @@
 # Stage 07 (Causal inference): R1: MR with 95% CIs and MR-PRESSO outlier-corrected estimates (seeded)
 # Manuscript: Table S7
 # Run on: Local (Windows; R 4.5.3)
-# Main outputs: results/mr/MR_results_R1_with_CI.tsv
+# Main outputs: results/mr/MR_results_R1_with_CI.tsv, MR_PRESSO_outlier_test.tsv
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
 # ============================================================================
 # 08d_mr_revision_presso.R  (R1 revision, 2026-12-10)
 # Identical to 08_mr.R (same instruments, harmonization, Steiger filter) but additionally
 # saves 95% CIs, MR-PRESSO outlier-corrected P, n outliers and distortion-test P.
 # Output: results/mr/MR_results_R1_with_CI.tsv (does not overwrite MR_results.tsv)
+# 2026-12-24: MR-PRESSO uses 50,000 simulated distributions (MRPRESSO_NBOOT in config.R; 1,000 before).
+# The P-value of its outlier test is the share of simulations multiplied by the number of instruments.
+# With 1,000 simulations and 130 instruments the smallest step is 0.13, so the list of outliers
+# depended on the seed. The rsIDs of the outliers and the outlier test of every instrument are saved.
+# The package function refits all leave-one-out regressions in every simulation and would run for hours.
+# mr_presso_run() (08_presso_matrix.R) does the same calculation in matrix form: same regressions, same random
+# draws, and identical files with 1,000 simulations. The package function has not been run to the end with 50,000.
+# A second run with seed 20261224 is in results/mr/MR_PRESSO_seed_check.tsv.
 set.seed(20261210)
 # Mendelian Randomization: AD -> SCZ and SCZ -> AD
 # Methods: IVW, Weighted Median, MR-Egger, MR-PRESSO
@@ -17,6 +25,7 @@ library(MendelianRandomization)
 library(data.table)
 
 source("C:/AD_Schizo/config.R")
+source(file.path(BASE_DIR, "scripts/08_presso_matrix.R"))   # mr_presso_run()
 ref_dir <- REF_DIR
 res_dir <- file.path(RES_DIR, "mr")
 dir.create(res_dir, showWarnings = FALSE, recursive = TRUE)
@@ -122,6 +131,8 @@ is_palindromic <- function(a1, a2) {
   toupper(paste0(a1, a2)) %in% c("AT", "TA", "CG", "GC")
 }
 
+outlier_tests <- list()   # MR-PRESSO outlier test of every instrument, by direction
+
 run_mr <- function(exposure_snps, exposure_dt, outcome_dt, direction_label) {
   cat("\n--- MR:", direction_label, "---\n")
   if (length(exposure_snps) < 3) {
@@ -225,7 +236,7 @@ run_mr <- function(exposure_snps, exposure_dt, outcome_dt, direction_label) {
       BetaOutcome  = out_sub$BETA, SdOutcome  = out_sub$SE
     )
     presso <- tryCatch(
-      MRPRESSO::mr_presso(
+      mr_presso_run(
         BetaOutcome = "BetaOutcome", BetaExposure = "BetaExposure",
         SdOutcome   = "SdOutcome",   SdExposure   = "SdExposure",
         OUTLIERtest = TRUE, DISTORTIONtest = TRUE,
@@ -242,6 +253,9 @@ run_mr <- function(exposure_snps, exposure_dt, outcome_dt, direction_label) {
       results$MRPRESSO_raw <- data.table(method="MRPRESSO-raw", beta=raw_beta,
                                           se=raw_se, p=main_rows[1, "P-value"], n_snps=nrow(exp_sub),
                                           presso_global_p=global_p)
+      if (!is.null(presso[["MR-PRESSO results"]][["Outlier Test"]]))
+        outlier_tests[[direction_label]] <<- data.table(direction=direction_label, SNP=exp_sub$SNP,
+          outlier_p_bonferroni=as.character(presso[["MR-PRESSO results"]][["Outlier Test"]]$Pvalue))
       if (nrow(main_rows) >= 2) {   # outlier-corrected estimate available
         corr_beta <- main_rows[2, "Causal Estimate"]
         corr_se   <- main_rows[2, "Sd"]
@@ -250,11 +264,14 @@ run_mr <- function(exposure_snps, exposure_dt, outcome_dt, direction_label) {
         outl     <- dt_res[["Outliers Indices"]]
         dist_p   <- dt_res[["Pvalue"]]
         n_out    <- if (is.null(outl) || is.character(outl)) 0L else length(outl)
+        out_snps <- if (n_out > 0) paste(exp_sub$SNP[outl], collapse=",") else NA_character_
         cat("  MR-PRESSO corrected P:", corr_p, "| outliers:", n_out, "| distortion P:", dist_p, "\n")
+        cat("  MR-PRESSO outliers:", out_snps, "\n")
         cat("  MR-PRESSO outlier-corrected: beta=", round(corr_beta, 4), "\n")
         results$MRPRESSO_corr <- data.table(method="MRPRESSO-corrected", beta=corr_beta,
                                              se=corr_se, p=corr_p, n_snps=nrow(exp_sub) - n_out,
-                                             presso_n_outliers=n_out, presso_distortion_p=as.character(dist_p))
+                                             presso_n_outliers=n_out, presso_distortion_p=as.character(dist_p),
+                                             presso_outliers=out_snps)
       }
     }
   } else {
@@ -277,7 +294,11 @@ all_mr <- rbindlist(Filter(Negate(is.null), list(mr_ad_scz, mr_scz_ad)), fill = 
 if (nrow(all_mr) > 0) {
   all_mr[, ci_lo := beta - 1.959964 * se]
   all_mr[, ci_hi := beta + 1.959964 * se]
+  all_mr[grepl("^MRPRESSO", method), presso_n_simulations := MRPRESSO_NBOOT]
+  setcolorder(all_mr, c(setdiff(names(all_mr), c("presso_outliers", "presso_n_simulations")),
+                        "presso_outliers", "presso_n_simulations"))
   fwrite(all_mr, file.path(res_dir, "MR_results_R1_with_CI.tsv"), sep = "\t")
+  fwrite(rbindlist(outlier_tests), file.path(res_dir, "MR_PRESSO_outlier_test.tsv"), sep = "\t")
   cat("\nAll MR results:\n")
   print(all_mr[, .(direction, method, beta, se, p, n_snps)])
 

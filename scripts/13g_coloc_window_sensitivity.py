@@ -1,6 +1,6 @@
 # ==== AD-SCZ shared genetic architecture -- analysis code (ADJ-D-26-02921, R1) ====
 # Stage 06 (Colocalization): Window-size sensitivity of the chr17q21.31 colocalization
-# Manuscript: Sec 2.13, 3.5
+# Manuscript: Sec 2.4, 3.5; Table S15
 # Run on: Local (Windows; Python)
 # Main outputs: results/coloc/coloc_17q21_window_sensitivity_FIXED.tsv
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.

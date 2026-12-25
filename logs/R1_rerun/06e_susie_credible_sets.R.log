@@ -1,20 +1,20 @@
 This is coloc version 5.2.3
-=== [06e] SuSiE credible-set extraction start: 2026-12-15 16:44:24 ===
-   AD SNPs after CHR/BP merge: 9185706 
-  AD: 3260 rsIDs on more than one row (6521 rows); for 3258 the row with the panel's alleles was kept, 2 rsIDs were removed (no row or several rows matched); 3263 rows removed
-  AD allele alignment to the LD panel: 4402895 same, 3374058 swapped, 8925 strand-flipped, 1395803 ambiguous (dropped), 762 mismatched (dropped)
-   SCZ SNPs after CHR/BP merge: 7016209 
+=== [06e] SuSiE credible-set extraction start: 2026-12-24 21:07:58 ===
+   AD SNPs in the candidate windows: 18685 
+  AD: 6 rsIDs on more than one row (12 rows); for 6 the row with the panel's alleles was kept, 0 rsIDs were removed (no row or several rows matched); 6 rows removed
+  AD allele alignment to the LD panel: 9361 same, 6551 swapped, 32 strand-flipped, 2733 ambiguous (dropped), 2 mismatched (dropped)
+   SCZ SNPs in the candidate windows: 14066 
   SCZ: no rsID occurs more than once
-  SCZ allele alignment to the LD panel: 1195204 same, 4765528 swapped, 0 strand-flipped, 1055463 ambiguous (dropped), 14 mismatched (dropped)
-Loci to re-examine: 7 
-[ 1 / 7 ] rs1140239 chr 16 
+  SCZ allele alignment to the LD panel: 1973 same, 10044 swapped, 0 strand-flipped, 2049 ambiguous (dropped), 0 mismatched (dropped)
+Loci to re-examine: 10 
+[ 1 / 10 ] rs1140239 chr 16 
 running max iterations: 100
 	converged: TRUE
 running max iterations: 100
 	converged: TRUE
     AD, 95% sets before the purity filter (variants: min/mean/median |r|, * = kept): 36: 0.702/0.881/0.831*; 603: 0.000/0.176/0.104
     SCZ, 95% sets before the purity filter (variants: min/mean/median |r|, * = kept): 28: 0.916/0.984/0.981*; 630: 0.000/0.167/0.099; 629: 0.000/0.167/0.100; 628: 0.000/0.167/0.099
-[ 2 / 7 ] rs382362 chr 17 
+[ 2 / 10 ] rs382362 chr 17 
 running max iterations: 100
 HINT: For large R or large XtX, consider installing the Rfast package for better performance.
 	converged: TRUE
@@ -23,7 +23,7 @@ HINT: For large R or large XtX, consider installing the Rfast package for better
 	converged: TRUE
     AD, 95% sets before the purity filter (variants: min/mean/median |r|, * = kept): 1280: 0.584/0.996/0.997*
     SCZ, 95% sets before the purity filter (variants: min/mean/median |r|, * = kept): 1339: 0.396/0.995/0.997
-[ 3 / 7 ] rs4292 chr 17 
+[ 3 / 10 ] rs4292 chr 17 
 running max iterations: 100
 HINT: For large R or large XtX, consider installing the Rfast package for better performance.
 	converged: TRUE
@@ -32,14 +32,30 @@ HINT: For large R or large XtX, consider installing the Rfast package for better
 	converged: TRUE
     AD, 95% sets before the purity filter (variants: min/mean/median |r|, * = kept): 2: 0.969/0.969/0.969*; 6: 0.967/0.984/0.987*
     SCZ, 95% sets before the purity filter (variants: min/mean/median |r|, * = kept): 24: 0.541/0.776/0.720*; 1098: 0.000/0.212/0.097; 1096: 0.000/0.212/0.097; 1097: 0.000/0.212/0.097; 1097: 0.000/0.212/0.097; 1098: 0.000/0.212/0.097; 1099: 0.000/0.212/0.097
-[ 4 / 7 ] rs7575796 chr 2 
+[ 4 / 10 ] rs602602 chr 15 
+running max iterations: 100
+HINT: For large R or large XtX, consider installing the Rfast package for better performance.
+	converged: TRUE
+running max iterations: 100
+HINT: For large R or large XtX, consider installing the Rfast package for better performance.
+	converged: TRUE
+    AD, 95% sets before the purity filter (variants: min/mean/median |r|, * = kept): 18: 0.838/0.923/0.911*; 1531: 0.000/0.098/0.050; 1808: 0.000/0.101/0.051; 1809: 0.000/0.101/0.051; 1810: 0.000/0.101/0.051; 1810: 0.000/0.101/0.051; 1811: 0.000/0.101/0.051
+    SCZ, 95% sets before the purity filter (variants: min/mean/median |r|, * = kept): 42: 0.157/0.778/0.787; 75: 0.053/0.850/0.898; 1839: 0.000/0.101/0.050
+[ 5 / 10 ] rs199456 chr 17 
+running max iterations: 100
+	converged: TRUE
+running max iterations: 100
+	converged: TRUE
+    AD, 95% sets before the purity filter (variants: min/mean/median |r|, * = kept): 38: 0.778/0.944/0.961*; 875: 0.000/0.190/0.109
+    SCZ, 95% sets before the purity filter (variants: min/mean/median |r|, * = kept): 20: 0.751/0.912/0.922*; 851: 0.000/0.194/0.113; 860: 0.000/0.193/0.112; 867: 0.000/0.191/0.112; 873: 0.000/0.191/0.111
+[ 6 / 10 ] rs7575796 chr 2 
 running max iterations: 100
 	converged: TRUE
 running max iterations: 100
 	converged: TRUE
     AD: no 95% set
     SCZ, 95% sets before the purity filter (variants: min/mean/median |r|, * = kept): 3: 0.473/0.622/0.579; 589: 0.000/0.262/0.176; 588: 0.000/0.261/0.175; 587: 0.000/0.261/0.174; 586: 0.000/0.261/0.174; 586: 0.000/0.262/0.176
-[ 5 / 7 ] rs77502336 chr 11 
+[ 7 / 10 ] rs77502336 chr 11 
 running max iterations: 100
 HINT: For large R or large XtX, consider installing the Rfast package for better performance.
 	converged: TRUE
@@ -48,14 +64,14 @@ HINT: For large R or large XtX, consider installing the Rfast package for better
 	converged: TRUE
     AD, 95% sets before the purity filter (variants: min/mean/median |r|, * = kept): 2582: 0.000/0.075/0.043; 2583: 0.000/0.075/0.043; 2582: 0.000/0.075/0.043; 2580: 0.000/0.075/0.043; 2578: 0.000/0.075/0.043; 2576: 0.000/0.075/0.043; 2575: 0.000/0.075/0.043; 2577: 0.000/0.075/0.043
     SCZ, 95% sets before the purity filter (variants: min/mean/median |r|, * = kept): 2: 0.998/0.998/0.998*; 2281: 0.000/0.082/0.045; 2573: 0.000/0.079/0.044; 2572: 0.000/0.079/0.044; 2570: 0.000/0.079/0.044; 2567: 0.000/0.079/0.044; 2565: 0.000/0.079/0.044; 2564: 0.000/0.079/0.044; 2566: 0.000/0.079/0.044
-[ 6 / 7 ] rs3814883 chr 16 
+[ 8 / 10 ] rs3814883 chr 16 
 running max iterations: 100
 	converged: TRUE
 running max iterations: 100
 	converged: TRUE
     AD, 95% sets before the purity filter (variants: min/mean/median |r|, * = kept): 36: 0.702/0.887/0.831*; 556: 0.000/0.184/0.108
     SCZ, 95% sets before the purity filter (variants: min/mean/median |r|, * = kept): 28: 0.916/0.984/0.981*; 583: 0.000/0.174/0.102; 583: 0.000/0.174/0.103
-[ 7 / 7 ] rs2532240 chr 17 
+[ 9 / 10 ] rs2532240 chr 17 
 running max iterations: 100
 HINT: For large R or large XtX, consider installing the Rfast package for better performance.
 	converged: TRUE
@@ -64,6 +80,13 @@ HINT: For large R or large XtX, consider installing the Rfast package for better
 	converged: TRUE
     AD, 95% sets before the purity filter (variants: min/mean/median |r|, * = kept): 1211: 0.582/0.994/0.997*
     SCZ, 95% sets before the purity filter (variants: min/mean/median |r|, * = kept): 1217: 0.396/0.993/0.997
+[ 10 / 10 ] rs11692435 chr 2 
+running max iterations: 100
+	converged: TRUE
+running max iterations: 100
+	converged: TRUE
+    AD: no 95% set
+    SCZ, 95% sets before the purity filter (variants: min/mean/median |r|, * = kept): 5: 0.865/0.935/0.946*; 604: 0.000/0.237/0.148
 Warning messages:
 1: In check_dataset(d, suffix, req = c("beta", "varbeta", "LD", "snp",  :
   minimum p value is: 1.5684e-06
@@ -77,6 +100,10 @@ If this is not as small as you expected, please check you supplied var(beta) and
   minimum p value is: 0.00020247
 If this is what you expected, this is not a problem.
 If this is not as small as you expected, please check you supplied var(beta) and not sd(beta) for the varbeta argument. If that's not the explanation, please check the 02_data vignette.
+4: In check_dataset(d, suffix, req = c("beta", "varbeta", "LD", "snp",  :
+  minimum p value is: 0.0002156
+If this is what you expected, this is not a problem.
+If this is not as small as you expected, please check you supplied var(beta) and not sd(beta) for the varbeta argument. If that's not the explanation, please check the 02_data vignette.
 
 === Credible set summary ===
       lead_snp   chr n_snps susie_converged best_susie_H4 susie_H3_at_best
@@ -87,14 +114,22 @@ If this is not as small as you expected, please check you supplied var(beta) and
  4:   rs382362    17   2480            TRUE            NA               NA
  5:     rs4292    17   1157            TRUE     0.9815088       0.01542312
  6:     rs4292    17   1157            TRUE     0.9815088       0.01542312
- 7:  rs7575796     2    625            TRUE            NA               NA
- 8:  rs7575796     2    625            TRUE            NA               NA
- 9: rs77502336    11   2770            TRUE            NA               NA
-10: rs77502336    11   2770            TRUE            NA               NA
-11:  rs3814883    16    615            TRUE     0.4381182       0.56187918
-12:  rs3814883    16    615            TRUE     0.4381182       0.56187918
-13:  rs2532240    17   1852            TRUE            NA               NA
-14:  rs2532240    17   1852            TRUE            NA               NA
+ 7:   rs602602    15   1946            TRUE            NA               NA
+ 8:   rs602602    15   1946            TRUE            NA               NA
+ 9:   rs199456    17    942            TRUE     0.8055001       0.19444447
+10:   rs199456    17    942            TRUE     0.8055001       0.19444447
+11:  rs7575796     2    625            TRUE            NA               NA
+12:  rs7575796     2    625            TRUE            NA               NA
+13: rs77502336    11   2770            TRUE            NA               NA
+14: rs77502336    11   2770            TRUE            NA               NA
+15:  rs3814883    16    615            TRUE     0.4381182       0.56187918
+16:  rs3814883    16    615            TRUE     0.4381182       0.56187918
+17:  rs2532240    17   1852            TRUE            NA               NA
+18:  rs2532240    17   1852            TRUE            NA               NA
+19: rs11692435     2    768            TRUE            NA               NA
+20: rs11692435     2    768            TRUE            NA               NA
+      lead_snp   chr n_snps susie_converged best_susie_H4 susie_H3_at_best
+        <char> <int>  <int>          <lgcl>         <num>            <num>
      trait  n_cs cs_sizes purity_min
     <char> <int>   <char>      <num>
  1:     AD     1       36   0.702422
@@ -103,14 +138,22 @@ If this is not as small as you expected, please check you supplied var(beta) and
  4:    SCZ     0     <NA>         NA
  5:     AD     2      2,6   0.967278
  6:    SCZ     1       24   0.540578
- 7:     AD     0     <NA>         NA
+ 7:     AD     1       18   0.837721
  8:    SCZ     0     <NA>         NA
- 9:     AD     0     <NA>         NA
-10:    SCZ     1        2   0.997632
-11:     AD     1       36   0.702422
-12:    SCZ     1       28   0.915891
-13:     AD     1     1211   0.581557
-14:    SCZ     0     <NA>         NA
+ 9:     AD     1       38   0.778282
+10:    SCZ     1       20   0.750785
+11:     AD     0     <NA>         NA
+12:    SCZ     0     <NA>         NA
+13:     AD     0     <NA>         NA
+14:    SCZ     1        2   0.997632
+15:     AD     1       36   0.702422
+16:    SCZ     1       28   0.915891
+17:     AD     1     1211   0.581557
+18:    SCZ     0     <NA>         NA
+19:     AD     0     <NA>         NA
+20:    SCZ     1        5   0.865158
+     trait  n_cs cs_sizes purity_min
+    <char> <int>   <char>      <num>
 
 === coloc.susie, every pair of credible sets ===
     lead_snp   chr n_snps cs_AD cs_SCZ cs_AD_size cs_SCZ_size lead_in_cs_AD
@@ -118,18 +161,22 @@ If this is not as small as you expected, please check you supplied var(beta) and
 1: rs1140239    16    664     1      1         36          28         FALSE
 2:    rs4292    17   1157     2      1          2          24         FALSE
 3:    rs4292    17   1157     1      1          6          24          TRUE
-4: rs3814883    16    615     1      1         36          28         FALSE
+4:  rs199456    17    942     1      1         38          20          TRUE
+5: rs3814883    16    615     1      1         36          28         FALSE
    lead_in_cs_SCZ  top_snp_AD top_snp_SCZ        PP.H0        PP.H1
            <lgcl>      <char>      <char>        <num>        <num>
 1:          FALSE  rs12325539   rs3814883 1.060412e-14 2.540962e-09
 2:           TRUE rs185105129   rs6504163 4.504743e-02 1.035543e-01
 3:           TRUE      rs4292   rs6504163 7.351154e-12 3.068112e-03
-4:           TRUE  rs12325539   rs3814883 1.002857e-14 2.181264e-09
+4:           TRUE    rs199451  rs62073157 3.101965e-09 1.505067e-05
+5:           TRUE  rs12325539   rs3814883 1.002857e-14 2.181264e-09
           PP.H2      PP.H3       PP.H4
           <num>      <num>       <num>
 1: 2.354145e-06 0.56322711 0.436770534
 2: 2.552713e-01 0.58679477 0.009332218
 3: 4.165695e-11 0.01542312 0.981508764
-4: 2.587323e-06 0.56187918 0.438118235
+4: 4.040732e-05 0.19444447 0.805500064
+5: 2.587323e-06 0.56187918 0.438118235
 
-=== [06e] done: 2026-12-15 16:48:31 ===
+=== [06e] done: 2026-12-24 21:21:00 ===
+exit 0

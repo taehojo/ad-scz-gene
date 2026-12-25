@@ -2,33 +2,35 @@
 # Stage 14 (Multi-trait GenomicSEM): M4 re-fit with AD/PD residual variances fixed (Heywood case)
 # Manuscript: Sec 3.10; Table S12
 # Run on: Local (Windows; R 4.5.3)
-# Main outputs: results/genomic_sem/m4_fixed_variance_results.tsv
+# Main outputs: results/genomic_sem/m4_fixed_variance_results.tsv, m4_fixed_variance_fit.tsv
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
 # ============================================================================
 ## Step 14e: GenomicSEM M4 refit with AD/PD residual variances fixed
+##
+## Model names: M4 here is M3 in Table S12, and M4-fixed is M3-fixed.
 ##
 ## Context (added 2026-08-06, internal co-author review):
 ## M4 ("F_psych =~ SCZ+MDD+ASD \n F_neuro =~ AD+PD \n F_psych~~F_neuro \n AD~~SCZ",
 ## from 14_multifactor_gsem.R / 14b_gsem_model_comparison.R) is a Heywood case in its
 ## original, unconstrained specification: AD's own residual variance is estimated
-## negative (~-52.5) and AD's loading onto F_neuro has SE in the tens of thousands
-## (~123,000-153,000 across reruns) -- the model's standardized fit does not converge
+## negative (-52.5) and AD's loading onto F_neuro is not identified (7.25, SE about
+## 123,000; saved by 14g) -- the model's standardized fit does not converge
 ## at all. The manuscript's originally-cited Wald test for the residual AD-SCZ
 ## covariance (est=0.0079, SE=0.0027, Z=2.93, P=0.0034) came only from the
 ## unstandardized fit, obtained with CFIcalc=FALSE specifically to sidestep the
 ## standardization failure (see 14b's own comments) -- a real instability, not a
 ## resolved caveat.
 ##
-## Fix: fix AD's and PD's own residual variances to the values independently
-## identified in the well-behaved M2 model (2-factor, no AD-SCZ residual term) --
-## a standard SEM technique for resolving Heywood cases by anchoring an
-## under-identified nuisance parameter rather than letting it float to an
-## implausible solution. This refit converges cleanly (CFI=1.0, SRMR=0.019, chisq=3.05,
-## df=5, no Heywood case) and confirms the residual AD-SCZ covariance, at a smaller
-## magnitude and weaker (but still real) significance than the original unstable fit:
-## est=0.0060, SE=0.0024, Z=2.51, P=0.012. This P=0.012 is now the manuscript's
-## operative statistic for this claim (Results Section 3.10, Table S5), not the
-## original P=0.0034.
+## Fix: fix AD's and PD's own residual variances to their values in M2 (2-factor, no
+## AD-SCZ residual term), as an identification constraint. The values come from the
+## same data. This refit converges cleanly (CFI=1.0, SRMR=0.019, chisq=3.05,
+## df=5, no Heywood case), and the residual AD-SCZ covariance is smaller and less
+## significant than in the unstable fit: est=0.0060, SE=0.0024, Z=2.50, P=0.012.
+## This P=0.012 is the manuscript's operative statistic for this claim (Results
+## Section 3.10, Table S12), not the original P=0.0034.
+##
+## R1 change (2026-12-24): the fit indices are now written to m4_fixed_variance_fit.tsv.
+## Before, they were only printed. The estimates did not change.
 
 suppressPackageStartupMessages({library(GenomicSEM)})
 ROOT <- "C:/AD_Schizo"
@@ -79,14 +81,16 @@ if (!is.null(m4_fixed)) {
       " chisq:", m4_fixed$modelfit$chisq, " df:", m4_fixed$modelfit$df, "\n\n")
   print(m4_fixed$results[, c("lhs", "op", "rhs", "Unstand_Est", "Unstand_SE",
                               "STD_Genotype", "STD_Genotype_SE", "p_value")])
-  ad_scz <- m4_fixed$results[m4_fixed$results$lhs == "AD" & m4_fixed$results$rhs == "SCZ" & m4_fixed$results$op == "~~", ]
+  ad_scz <- m4_fixed$results[m4_fixed$results$lhs == "SCZ" & m4_fixed$results$rhs == "AD" & m4_fixed$results$op == "~~", ]
   est <- as.numeric(ad_scz$Unstand_Est[1]); se <- as.numeric(ad_scz$Unstand_SE[1])
   cat(sprintf("\n>>> Residual AD-SCZ covariance (M4-fixed): est=%.5f SE=%.5f Z=%.3f P=%.5f\n",
               est, se, est / se, 2 * pnorm(-abs(est / se))))
   saveRDS(m4_fixed, file.path(RESULTS, "m4_fixed_variance.rds"))
   write.table(m4_fixed$results, file.path(RESULTS, "m4_fixed_variance_results.tsv"),
               sep = "\t", row.names = FALSE, quote = FALSE)
-  cat("\nSaved: results/genomic_sem/m4_fixed_variance_results.tsv\n")
+  write.table(m4_fixed$modelfit, file.path(RESULTS, "m4_fixed_variance_fit.tsv"),
+              sep = "\t", row.names = FALSE, quote = FALSE)
+  cat("\nSaved: results/genomic_sem/m4_fixed_variance_results.tsv, m4_fixed_variance_fit.tsv\n")
 } else {
   cat("M4-fixed refit did not converge -- investigate before trusting any reported statistic.\n")
 }

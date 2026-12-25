@@ -1,0 +1,52 @@
+=== [08c] MR MHC-excluded sensitivity start: 2026-12-24 22:05:30 ===
+  AD: 23374 SNPs | SCZ: 23458 SNPs
+  MHC exclusion (chr 6 : 25000000 - 35000000 ): removed 5638 AD SNPs, 5988 SCZ SNPs
+  plink clumped: 62 independent loci (r2 < 0.001 )
+  plink clumped: 154 independent loci (r2 < 0.001 )
+  AD instruments (MHC-excluded): 62 
+  SCZ instruments (MHC-excluded): 154 
+
+--- MR (MHC-excluded): AD -> SCZ ---
+  Instruments with outcome data: 49 
+  Removing 7 palindromic SNPs (A/T or C/G)
+  Mean F-statistic: 99.3 | Weak IVs (F < 10 ): 0 
+  Steiger: removed 3 IVs with r2_outcome >= r2_exposure
+  IVs after Steiger: 39 
+  IVW: beta= 0.0054 SE= 0.0232 P= 8.16e-01 
+  IVW Q= 65.28 P-het= 3.85e-03 
+  WM:  beta= 0.0147 SE= 0.0272 P= 5.90e-01 
+  Egger: beta= 0.0296 intercept= -0.0031 P= 4.52e-01 | intercept_se= 0.00401 intercept_P= 4.44e-01 
+  MR-PRESSO global P: 4.98e-03 
+  MR-PRESSO corrected P: NA | outliers: 0 | distortion P: NA 
+  MR-PRESSO outliers: NA 
+  MR-PRESSO outlier-corrected: beta= NA 
+
+--- MR (MHC-excluded): SCZ -> AD ---
+  Instruments with outcome data: 154 
+  Removing 25 palindromic SNPs (A/T or C/G)
+  Mean F-statistic: 43.8 | Weak IVs (F < 10 ): 0 
+  IVs after Steiger: 129 
+  IVW: beta= 0.0409 SE= 0.0192 P= 3.28e-02 
+  IVW Q= 300.25 P-het= 7.14e-16 
+  WM:  beta= 0.0454 SE= 0.0197 P= 2.15e-02 
+  Egger: beta= 0.1305 intercept= -0.0059 P= 1.31e-01 | intercept_se= 0.00553 intercept_P= 2.88e-01 
+  MR-PRESSO global P: <2e-05 
+  MR-PRESSO corrected P: 0.03734612 | outliers: 3 | distortion P: 0.61468 
+  MR-PRESSO outliers: rs2532240,rs3814883,rs73229090 
+  MR-PRESSO outlier-corrected: beta= 0.0343 
+
+All MR results (MHC-excluded):
+    direction             method        beta         se          p n_snps
+       <char>             <char>       <num>      <num>      <num>  <int>
+ 1: AD -> SCZ                IVW 0.005402221 0.02318778 0.81577923     39
+ 2: AD -> SCZ     WeightedMedian 0.014668478 0.02721400 0.58988348     39
+ 3: AD -> SCZ           MR-Egger 0.029557107 0.03926206 0.45156046     39
+ 4: AD -> SCZ       MRPRESSO-raw 0.005402221 0.02318778 0.81702961     39
+ 5: AD -> SCZ MRPRESSO-corrected          NA         NA         NA     39
+ 6: SCZ -> AD                IVW 0.040915314 0.01916448 0.03276460    129
+ 7: SCZ -> AD     WeightedMedian 0.045385394 0.01974589 0.02153489    129
+ 8: SCZ -> AD           MR-Egger 0.130465617 0.08637205 0.13091403    129
+ 9: SCZ -> AD       MRPRESSO-raw 0.040915314 0.01916448 0.03467011    129
+10: SCZ -> AD MRPRESSO-corrected 0.034264370 0.01628221 0.03734612    126
+
+=== [08c] MR MHC-excluded sensitivity done: 2026-12-24 22:06:56 ===

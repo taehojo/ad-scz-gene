@@ -1,2 +1,2 @@
 method	background_M	ad_sig_n	scz_sig_N	observed_k	expected	enrichment	p_value
-S-PrediXcan_brain_only_13tissue	16648	385	2306	105	53.33	1.969	1.978940251875442e-12
+S-PrediXcan_brain_only_13tissue	18277	551	2453	144	73.95	1.947	5.086042764925308e-16

@@ -1,5 +1,5 @@
 # ==== AD-SCZ shared genetic architecture -- analysis code (ADJ-D-26-02921, R1) ====
-# Stage 16 (Figures): Figures 2, 4 and S1 (its Figure 1 and Figure 3 panels are superseded by 14_lava_manhattan_figure.py and 14b_figure3_R1.py)
+# Stage 16 (Figures): Figures 2, 4 and S1 (Figure 1: 14_lava_manhattan_figure.py; Figure 3: 14b_figure3_R1.py)
 # Manuscript: Figure 2; Figure 4; Figure S1
 # Run on: Local (Windows; Python)
 # Main outputs: Manuscript/Figures/Main/, Manuscript/Figures/Supplementary/
@@ -8,8 +8,7 @@
 """
 Generate publication figures for the AD-SCZ shared genetic architecture manuscript.
 All data pulled directly from results/ files (no invented numbers).
-Palette: dataviz skill reference palette (categorical slots 1=blue,2=aqua,3=yellow,4=green,5=violet;
-diverging blue<->red; light chart surface).
+Palette: blue = AD, green = SCZ in every figure; the loci of Figure 2 use blue, yellow, violet and dark green.
 """
 import csv
 import math
@@ -17,22 +16,16 @@ import os
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-import matplotlib.font_manager as fm
-from matplotlib.patches import Rectangle
 import matplotlib.ticker as mticker
 
 REPO = "C:/AD_Schizo"
 OUT = f"{REPO}/Manuscript/Figures/Main"
 OUT_SUPP = f"{REPO}/Manuscript/Figures/Supplementary"
-# Main text: Figures 1-4 (MAGMA scatter, LAVA Manhattan, cell-type, 17q21.31 convergence).
-# Supplementary: Figure S1 (MiXeR overlap) — its headline numbers are already stated in
-# the main text (20-replicate means, 82.2%/2.7%) and its table is likewise supplementary (Table S3); the
-# figure adds a helpful visualization but is not itself a novel qualitative finding the
-# way Figures 1-4 each are (new genes / new loci / cell-type dissociation / mechanism).
+MIXER = f"{REPO}/results/mixer/replicates"
 os.makedirs(OUT, exist_ok=True)
 os.makedirs(OUT_SUPP, exist_ok=True)
 
-# ---- palette (dataviz skill reference instance) ----
+# ---- palette ----
 SURFACE = "#fcfcfb"
 INK_PRIMARY = "#0b0b0b"
 INK_SECONDARY = "#52514e"
@@ -69,6 +62,16 @@ def style_ax(ax, grid_axis="y"):
     ax.grid(axis=grid_axis, color=GRID, linewidth=0.8, zorder=0)
     ax.set_axisbelow(True)
     ax.tick_params(length=0)
+
+def save(fig, stem):
+    """PNG (300 dpi) and LZW-compressed RGB TIFF (600 dpi) with the same crop"""
+    from PIL import Image
+    fig.savefig(f"{stem}.png", dpi=300, bbox_inches="tight")
+    fig.savefig(f"{stem}_600.png", dpi=600, bbox_inches="tight")
+    Image.open(f"{stem}_600.png").convert("RGB").save(f"{stem}.tif", dpi=(600, 600), compression="tiff_lzw")
+    os.remove(f"{stem}_600.png")
+    plt.close(fig)
+
 
 # ============================================================
 # FIGURE 2: MAGMA 29 shared-gene scatter (AD vs SCZ -log10 p)
@@ -156,162 +159,61 @@ plt.close(fig)
 print("Figure 2 done")
 
 # ============================================================
-# FIGURE 1: LAVA genome-wide local rg Manhattan-style plot
+# FIGURE S1 (supplementary): MiXeR polygenic overlap, one dot per replicate
 # ============================================================
-rows = []
-with open(f"{REPO}/results/lava/LAVA_local_rg_all.tsv") as f:
-    r = csv.DictReader(f, delimiter="\t")
-    for row in r:
-        if row["p"].strip() == "":
-            continue
-        rows.append(row)
+# The 20 replicates differ only in the random seed, so the spread of the dots is optimization
+# variability, not a confidence interval.
+import glob
+import json
+reps = []
+for fn in glob.glob(f"{MIXER}/AD_vs_SCZ.fit_rep*.json"):
+    with open(fn) as f:
+        ci = json.load(f)["ci"]
+    reps.append({k: ci[k]["point_estimate"] for k in ("nc1u", "nc2u", "nc12", "pi12_over_pi1u", "pi12_over_pi2u")})
+assert len(reps) == 20, len(reps)
 
-n_tested = len(rows)
-bonf = 0.05 / n_tested
-sig_locs = {"LOC454", "LOC1338", "LOC82", "LOC53"}
-# Gene labels for the 4 Bonferroni-significant loci (the "Notable gene(s)" column of Table 1 in the first submission) and
-# per-point offsets tuned by hand so leader lines don't cross: LOC1338 sits at the far right
-# edge of the plot (chr21) so its label is pulled left/up to avoid running off-canvas; LOC82
-# and LOC53 both fall on chr1 close enough in local rg (-log10 P = 4.50 vs 4.32) that stacking
-# their labels directly above one another would collide, so LOC53's label is pushed below.
-sig_labels = {"LOC454": "MEF2C", "LOC1338": "DYRK1A", "LOC82": "RAB29/NUCKS1", "LOC53": "PTPN22"}
-sig_label_offsets = {
-    "LOC454": (12, 10),
-    "LOC1338": (-78, 14),
-    "LOC82": (14, 14),
-    "LOC53": (14, -20),
-}
-sig_points = {}
 
-# chromosome offsets for plotting position
-chrom_data = {}
-for row in rows:
-    c = row["CHR"]
-    pos = (int(row["START"]) + int(row["STOP"])) / 2
-    chrom_data.setdefault(c, []).append((pos, row))
+def strip(ax, y, values, color, text, dx):
+    """dots of the 20 replicates (small fixed vertical offsets) and their mean"""
+    values = sorted(values)
+    off = [0.0, 0.13, -0.13, 0.065, -0.065]
+    ax.scatter(values, [y + off[k % 5] for k in range(len(values))], s=24, color=color, alpha=0.65, linewidth=0, zorder=3)
+    m = sum(values) / len(values)
+    ax.plot([m, m], [y - 0.3, y + 0.3], color=INK_PRIMARY, linewidth=1.6, zorder=4)
+    ax.text(m, y + 0.36, text, ha=dx, va="bottom", fontsize=9, color=INK_PRIMARY)
+    return m
 
-chrom_order = [str(i) for i in range(1, 23)]
-offsets = {}
-cum = 0
-chrom_centers = {}
-for c in chrom_order:
-    if c not in chrom_data:
-        continue
-    positions = [p for p, _ in chrom_data[c]]
-    span = max(positions) - min(positions) if len(positions) > 1 else 1
-    offsets[c] = cum - min(positions)
-    chrom_centers[c] = cum + span / 2
-    cum += span + 3_000_000  # small gap between chromosomes
 
-fig, ax = plt.subplots(figsize=(9.5, 4.2), dpi=300)
-for i, c in enumerate(chrom_order):
-    if c not in chrom_data:
-        continue
-    color = INK_MUTED if i % 2 == 0 else BASELINE
-    xs, ys, hi_x, hi_y, hi_color = [], [], [], [], []
-    for pos, row in chrom_data[c]:
-        x = pos + offsets[c]
-        y = -math.log10(float(row["p"]))
-        loc = row["LOC"]
-        if loc in sig_locs:
-            hi_x.append(x); hi_y.append(y)
-            hi_color.append(BLUE if float(row["rho"]) > 0 else RED)
-            sig_points[loc] = (x, y)
-        else:
-            xs.append(x); ys.append(y)
-    ax.scatter(xs, ys, s=7, color=color, alpha=0.75, zorder=2, linewidth=0)
-    if hi_x:
-        ax.scatter(hi_x, hi_y, s=42, color=hi_color, edgecolor=INK_PRIMARY, linewidth=0.6, zorder=4)
+fig, axes = plt.subplots(1, 2, figsize=(9.5, 3.1), dpi=300, gridspec_kw={"width_ratios": [1.15, 1], "wspace": 0.38})
+ax = axes[0]
+means = [strip(ax, 2, [r["nc1u"] for r in reps], BLUE, "mean 1,038", "center"),
+         strip(ax, 1, [r["nc2u"] for r in reps], AQUA, "mean 31,054", "center"),
+         strip(ax, 0, [r["nc12"] for r in reps], INK_SECONDARY, "mean 846", "center")]
+assert [round(m) for m in means] == [1038, 31054, 846], means
+ax.set_xscale("log"); ax.set_xlim(100, 100000)
+ax.set_yticks([2, 1, 0]); ax.set_yticklabels(["AD", "SCZ", "Shared"], fontsize=10)
+ax.set_xlabel("Estimated causal variants (log scale)", fontsize=9.5)
+ax.set_title("A. Number of causal variants", fontsize=10.5, weight="bold", loc="left", pad=8)
 
-for loc, (x, y) in sig_points.items():
-    ax.annotate(sig_labels[loc], (x, y), textcoords="offset points", xytext=sig_label_offsets[loc],
-                fontsize=8, color=INK_SECONDARY, zorder=5,
-                arrowprops=dict(arrowstyle="-", color=INK_MUTED, linewidth=0.6, shrinkA=0, shrinkB=4))
+ax = axes[1]
+m1 = strip(ax, 1, [100 * r["pi12_over_pi1u"] for r in reps], BLUE, "mean 82%", "center")
+m2 = strip(ax, 0, [100 * r["pi12_over_pi2u"] for r in reps], AQUA, "mean 2.7%", "left")
+assert round(m1) == 82 and round(m2, 1) == 2.7, (m1, m2)
+ax.set_xlim(-3, 103); ax.xaxis.set_major_locator(mticker.MultipleLocator(20))
+ax.set_yticks([1, 0]); ax.set_yticklabels(["AD variants\nshared with SCZ", "SCZ variants\nshared with AD"], fontsize=9.5)
+ax.set_xlabel("Proportion of the trait's causal variants (%)", fontsize=9.5)
+ax.set_title("B. Proportion shared", fontsize=10.5, weight="bold", loc="left", pad=8)
 
-ax.axhline(-math.log10(bonf), color=INK_SECONDARY, linewidth=1.0, linestyle=(0, (4, 3)), zorder=1)
-ax.text(cum * 0.995, -math.log10(bonf) + 0.15, f"Bonferroni (P={bonf:.1e})", ha="right",
-        fontsize=7.5, color=INK_SECONDARY)
-
-xticks = [chrom_centers[c] for c in chrom_order if c in chrom_centers]
-xlabels = [c for c in chrom_order if c in chrom_centers]
-# Show every chromosome label. (A previous version hid even-numbered labels >18 to
-# reduce crowding, but this hid chr22's tick even though chr22 contains one of the
-# four significant LAVA loci -- fixed 2026-08-03.)
-xlabels_display = xlabels
-ax.set_xticks(xticks)
-ax.set_xticklabels(xlabels_display, fontsize=6.5)
-ax.set_xlim(-5_000_000, cum)
-
-style_ax(ax, grid_axis="y")
-ax.set_ylabel("−log₁₀(P), local rg (LAVA)", fontsize=10)
-ax.set_xlabel("Chromosome", fontsize=10)
-ax.set_title("Local genetic correlation (LAVA) across the genome", fontsize=11, weight="bold", loc="left", pad=12)
-
-handles = [
-    plt.Line2D([0], [0], marker="o", linestyle="", color=BLUE, markeredgecolor=INK_PRIMARY, markersize=8, label="Significant, ρ > 0"),
-    plt.Line2D([0], [0], marker="o", linestyle="", color=RED, markeredgecolor=INK_PRIMARY, markersize=8, label="Significant, ρ < 0"),
-]
-leg = ax.legend(handles=handles, loc="upper right", frameon=False, fontsize=8.5)
-
-fig.tight_layout()
-fig.savefig(f"{OUT}/Figure1_LAVA_manhattan.png", dpi=300)
-plt.close(fig)
-print("Figure 1 done")
-
-# ============================================================
-# FIGURE S1 (supplementary): MiXeR polygenic overlap (segmented horizontal bars, log scale)
-# ============================================================
-AD_TOTAL = 1038
-SCZ_TOTAL = 31054
-SHARED = 846
-AD_UNIQUE = AD_TOTAL - SHARED
-SCZ_UNIQUE = SCZ_TOTAL - SHARED
-
-fig, ax = plt.subplots(figsize=(7.2, 2.6), dpi=300)
-bar_h = 0.5
-y_ad, y_scz = 1, 0
-
-# AD bar: unique (light) + shared (dark)
-ax.barh(y_ad, AD_UNIQUE, height=bar_h, left=0, color=BLUE, alpha=0.35, zorder=3, label="Trait-specific")
-ax.barh(y_ad, SHARED, height=bar_h, left=AD_UNIQUE, color=BLUE, alpha=1.0, zorder=3, label="Shared with other trait")
-# SCZ bar
-ax.barh(y_scz, SCZ_UNIQUE, height=bar_h, left=0, color=AQUA, alpha=0.35, zorder=3)
-ax.barh(y_scz, SHARED, height=bar_h, left=SCZ_UNIQUE, color=AQUA, alpha=1.0, zorder=3)
-
-ax.set_xscale("log")
-ax.set_xlim(100, 60000)
-ax.set_yticks([y_ad, y_scz])
-ax.set_yticklabels(["AD\n(~1,038 variants)", "SCZ\n(~31,054 variants)"], fontsize=9.5)
-ax.set_xlabel("Estimated causal genetic variants (log scale)", fontsize=10)
-
-# annotate % shared
-ax.annotate("82.2% of AD variants\nalso influence SCZ (±22.6%)", xy=(AD_UNIQUE + SHARED / 2, y_ad),
-            xytext=(SHARED * 3, y_ad + 0.62), fontsize=8.5, color=INK_SECONDARY,
-            ha="left", va="center",
-            arrowprops=dict(arrowstyle="-", color=INK_MUTED, linewidth=0.8))
-ax.annotate("2.7% of SCZ variants\nalso influence AD (±1.0%)", xy=(SCZ_UNIQUE + SHARED / 2, y_scz),
-            xytext=(SCZ_UNIQUE * 0.35, y_scz - 0.62), fontsize=8.5, color=INK_SECONDARY,
-            ha="right", va="center",
-            arrowprops=dict(arrowstyle="-", color=INK_MUTED, linewidth=0.8))
-
-for spine in ["top", "right", "left"]:
-    ax.spines[spine].set_visible(False)
-ax.spines["bottom"].set_color(BASELINE)
-ax.grid(axis="x", which="major", color=GRID, linewidth=0.8, zorder=0)
-ax.set_axisbelow(True)
-ax.tick_params(length=0)
-ax.set_ylim(-1.1, 2.0)
-
-ax.set_title("MiXeR: asymmetric polygenic overlap", fontsize=11, weight="bold", loc="left", pad=10)
-handles = [
-    plt.Rectangle((0, 0), 1, 1, color=INK_MUTED, alpha=0.35, label="Trait-specific variants"),
-    plt.Rectangle((0, 0), 1, 1, color=INK_MUTED, alpha=1.0, label="Shared variants (~846)"),
-]
-leg = ax.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.5, -0.32), ncol=2, frameon=False, fontsize=8.5)
-
-fig.tight_layout()
-fig.savefig(f"{OUT_SUPP}/FigureS1_MiXeR_overlap.png", dpi=300, bbox_inches="tight")
-plt.close(fig)
+for ax, top in zip(axes, (2.75, 1.75)):
+    style_ax(ax, grid_axis="x")
+    ax.spines["left"].set_visible(False)
+    ax.set_ylim(-0.5, top)
+    ax.tick_params(axis="x", labelsize=9, colors=INK_SECONDARY)
+    ax.tick_params(axis="y", colors=INK_PRIMARY)
+handles = [plt.Line2D([0], [0], marker="o", linestyle="", color=INK_MUTED, markersize=5.5, label="one replicate (20 random seeds)"),
+           plt.Line2D([0], [0], marker="|", linestyle="", color=INK_PRIMARY, markersize=11, markeredgewidth=1.6, label="mean")]
+fig.legend(handles=handles, loc="lower center", bbox_to_anchor=(0.5, -0.13), ncol=2, frameon=False, fontsize=9)
+save(fig, f"{OUT_SUPP}/FigureS1_MiXeR_overlap")
 print("Figure S1 done (supplementary)")
 
 # ============================================================
@@ -347,8 +249,8 @@ def pale(hex_color, alpha=0.30):
 fig, axes = plt.subplots(1, 2, figsize=(9.5, 4.0), dpi=300, sharex=False)
 
 for ax, data, color, title in [
-    (axes[0], ad_top, BLUE, "AD — top cell types"),
-    (axes[1], scz_top, AQUA, "SCZ — top cell types"),
+    (axes[0], ad_top, BLUE, "AD: top cell types"),
+    (axes[1], scz_top, AQUA, "SCZ: top cell types"),
 ]:
     data = data[::-1]
     labels = [d["cell_type"] for d in data]
@@ -367,80 +269,18 @@ for ax, data, color, title in [
         ax.spines[spine].set_color(BASELINE)
     ax.grid(axis="x", color=GRID, linewidth=0.8, zorder=0)
     ax.set_axisbelow(True)
-    ax.tick_params(length=0)
+    ax.tick_params(length=0, colors=INK_SECONDARY)
     ax.set_xlabel("−log10(P), S-LDSC coefficient (one-sided)", fontsize=9.5)
     n_sig = sum(1 for b in bryois if b["trait"] == title[:3].strip() and float(b["coeff_fdr"]) < 0.05)
     ax.set_title(f"{title} ({n_sig} of {N_CT} at FDR<5%)", fontsize=10.5, weight="bold",
                  loc="left", pad=8, color=INK_PRIMARY)
 
-axes[1].text(bonf_line, len(scz_top) - 0.42, " Bonferroni", fontsize=7.5, color=INK_MUTED,
+axes[1].text(bonf_line, len(scz_top) - 0.42, " Bonferroni", fontsize=8, color=INK_SECONDARY,
              ha="left", va="bottom")
 fig.suptitle(f"Cell-type-specific heritability (Bryois sc-LDSC, {N_CT} brain cell types)",
              fontsize=11, weight="bold", x=0.02, ha="left", y=1.02)
 fig.tight_layout()
-fig.savefig(f"{OUT}/Figure4_Bryois_celltype.png", dpi=300, bbox_inches="tight")
-plt.close(fig)
+save(fig, f"{OUT}/Figure4_Bryois_celltype")
 print("Figure 4 done")
-
-# ============================================================
-# FIGURE 3 (main): chr17q21.31 convergent evidence summary (multi-track)
-# ============================================================
-fig, axes = plt.subplots(1, 3, figsize=(10.0, 3.6), dpi=300)
-
-# Panel A: MAGMA gene-level -log10(p)
-magma_genes = ["MAPT", "CRHR1", "KANSL1"]
-magma_lookup = {g["gene"]: g for g in genes}
-ad_vals = [-math.log10(float(magma_lookup[g]["gene_p_ad"])) for g in magma_genes]
-scz_vals = [-math.log10(float(magma_lookup[g]["gene_p_scz"])) for g in magma_genes]
-x = range(len(magma_genes))
-w = 0.35
-ax = axes[0]
-ax.bar([i - w/2 for i in x], ad_vals, width=w, color=BLUE, label="AD", zorder=3)
-ax.bar([i + w/2 for i in x], scz_vals, width=w, color=AQUA, label="SCZ", zorder=3)
-ax.axhline(-math.log10(2.5e-6), color=INK_MUTED, linewidth=1.0, linestyle=(0, (4, 3)), zorder=1)
-ax.set_xticks(list(x)); ax.set_xticklabels(magma_genes, fontsize=9)
-ax.set_ylim(0, 9.6)
-ax.set_ylabel("−log₁₀(P)", fontsize=9.5)
-ax.set_title("A. MAGMA gene-level", fontsize=10, weight="bold", loc="left")
-style_ax(ax, grid_axis="y")
-# Legend placed inside the axes (fixed 2026-08-03; the previous bbox_to_anchor=(0.5, 1.14)
-# placed it above the axes where it visually overlapped this panel's own title text).
-ax.legend(frameon=False, fontsize=8, loc="upper left", ncol=1)
-
-# Panel B: Colocalization PP.H4
-ax = axes[1]
-coloc_labels = ["rs2532240", "rs382362"]
-coloc_vals = [0.931, 0.890]
-ax.bar(range(len(coloc_labels)), coloc_vals, width=0.5, color=VIOLET, zorder=3)
-ax.set_ylim(0, 1.0)
-ax.set_xticks(range(len(coloc_labels))); ax.set_xticklabels(coloc_labels, fontsize=8.5, rotation=12)
-ax.axhline(0.8, color=INK_MUTED, linewidth=1.0, linestyle=(0, (4, 3)), zorder=1)
-ax.set_ylabel("PP.H4 (shared causal variant)", fontsize=9.5)
-ax.set_title("B. Colocalization", fontsize=10, weight="bold", loc="left")
-style_ax(ax, grid_axis="y")
-
-# Panel C: SMR/HEIDI for MAPT sQTL
-ax = axes[2]
-heidi_labels = ["AD", "SCZ"]
-heidi_vals = [0.650, 0.207]
-smr_p = [1.05e-4, 7.99e-5]
-heidi_n_snps = [5, 4]  # N SNPs used in the HEIDI test (Table 5) -- low N limits test power; labeled directly (M6)
-bars = ax.bar(range(len(heidi_labels)), heidi_vals, width=0.5, color=[BLUE, AQUA], zorder=3)
-ax.axhline(0.05, color=INK_MUTED, linewidth=1.0, linestyle=(0, (4, 3)), zorder=1)
-ax.text(1.4, 0.07, "P_HEIDI = 0.05\n(pleiotropy threshold)", fontsize=7, color=INK_MUTED, va="bottom")
-for i, (bar, n) in enumerate(zip(bars, heidi_n_snps)):
-    ax.text(bar.get_x() + bar.get_width() / 2, bar.get_height() + 0.02, f"N={n} SNPs",
-            fontsize=7.5, color=INK_SECONDARY, ha="center", va="bottom")
-ax.set_xticks(range(len(heidi_labels))); ax.set_xticklabels(heidi_labels, fontsize=9)
-ax.set_ylabel("P_HEIDI (MAPT sQTL, rs968028)", fontsize=9.5)
-ax.set_ylim(0, 0.8)
-ax.set_title("C. SMR/HEIDI (low N — underpowered test)", fontsize=10, weight="bold", loc="left")
-style_ax(ax, grid_axis="y")
-
-fig.suptitle("Concordant evidence at chr17q21.31 (MAPT/KANSL1/CRHR1)", fontsize=11.5, weight="bold", x=0.02, ha="left", y=1.03)
-fig.tight_layout()
-fig.savefig(f"{OUT}/Figure3_17q21_convergence.png", dpi=300, bbox_inches="tight")
-plt.close(fig)
-print("Figure 3 done")
 
 print(f"\nMain figures written to {OUT}; supplementary to {OUT_SUPP}")

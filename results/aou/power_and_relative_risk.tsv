@@ -1,0 +1,29 @@
+analysis	setting	cases_analyzed	power	cases_for_80pct_power	OR_per_SD_implied_by_rg	liability_correlation	relative_risk	rg
+cross-trait prediction	AD score -> SCZ; SNP heritability: SCZ 0.24, AD 0.05	1084	0.612341	1688	1.07262			0.0777
+cross-trait prediction	AD score -> SCZ; SNP heritability: SCZ 0.24, AD 0.15	1084	0.254035	5063	1.04131			0.0777
+cross-trait prediction	SCZ score -> AD; SNP heritability: SCZ 0.24, AD 0.05	372	0.0643566	23491	1.01864			0.0777
+cross-trait prediction	SCZ score -> AD; SNP heritability: SCZ 0.24, AD 0.15	372	0.093692	7830	1.0325			0.0777
+relative risk of AD given SCZ	SNP heritability: SCZ 0.24, AD 0.05; AD prevalence 0.05					0.00851161	1.04806	0.0777
+relative risk of AD given SCZ	SNP heritability: SCZ 0.24, AD 0.05; AD prevalence 0.1					0.00851161	1.04074	0.0777
+relative risk of AD given SCZ	SNP heritability: SCZ 0.24, AD 0.15; AD prevalence 0.05					0.0147425	1.08427	0.0777
+relative risk of AD given SCZ	SNP heritability: SCZ 0.24, AD 0.15; AD prevalence 0.1					0.0147425	1.07124	0.0777
+relative risk of AD given SCZ	twin heritability: SCZ 0.8, AD 0.6; AD prevalence 0.05					0.0538321	1.3319	0.0777
+relative risk of AD given SCZ	twin heritability: SCZ 0.8, AD 0.6; AD prevalence 0.1					0.0538321	1.27584	0.0777
+relative risk of AD given SCZ	twin heritability: SCZ 0.8, AD 0.8; AD prevalence 0.05					0.06216	1.38941	0.0777
+relative risk of AD given SCZ	twin heritability: SCZ 0.8, AD 0.8; AD prevalence 0.1					0.06216	1.32244	0.0777
+relative risk of AD given SCZ	SNP heritability: SCZ 0.24, AD 0.05; AD prevalence 0.05; rg 0.133 (upper 95% limit)					0.0145694	1.08325	0.133
+relative risk of AD given SCZ	SNP heritability: SCZ 0.24, AD 0.05; AD prevalence 0.1; rg 0.133 (upper 95% limit)					0.0145694	1.07039	0.133
+relative risk of AD given SCZ	SNP heritability: SCZ 0.24, AD 0.15; AD prevalence 0.05; rg 0.133 (upper 95% limit)					0.025235	1.14723	0.133
+relative risk of AD given SCZ	SNP heritability: SCZ 0.24, AD 0.15; AD prevalence 0.1; rg 0.133 (upper 95% limit)					0.025235	1.1239	0.133
+relative risk of AD given SCZ	twin heritability: SCZ 0.8, AD 0.6; AD prevalence 0.05; rg 0.133 (upper 95% limit)					0.0921451	1.61102	0.133
+relative risk of AD given SCZ	twin heritability: SCZ 0.8, AD 0.6; AD prevalence 0.1; rg 0.133 (upper 95% limit)					0.0921451	1.49924	0.133
+relative risk of AD given SCZ	twin heritability: SCZ 0.8, AD 0.8; AD prevalence 0.05; rg 0.133 (upper 95% limit)					0.1064	1.72465	0.133
+relative risk of AD given SCZ	twin heritability: SCZ 0.8, AD 0.8; AD prevalence 0.1; rg 0.133 (upper 95% limit)					0.1064	1.58832	0.133
+relative risk of AD given SCZ	SNP heritability: SCZ 0.24, AD 0.05; AD prevalence 0.05; rg 0.168 (cross-trait intercept fixed at zero)					0.0184035	1.10595	0.168
+relative risk of AD given SCZ	SNP heritability: SCZ 0.24, AD 0.05; AD prevalence 0.1; rg 0.168 (cross-trait intercept fixed at zero)					0.0184035	1.08943	0.168
+relative risk of AD given SCZ	SNP heritability: SCZ 0.24, AD 0.15; AD prevalence 0.05; rg 0.168 (cross-trait intercept fixed at zero)					0.0318758	1.18838	0.168
+relative risk of AD given SCZ	SNP heritability: SCZ 0.24, AD 0.15; AD prevalence 0.1; rg 0.168 (cross-trait intercept fixed at zero)					0.0318758	1.15808	0.168
+relative risk of AD given SCZ	twin heritability: SCZ 0.8, AD 0.6; AD prevalence 0.05; rg 0.168 (cross-trait intercept fixed at zero)					0.116394	1.80762	0.168
+relative risk of AD given SCZ	twin heritability: SCZ 0.8, AD 0.6; AD prevalence 0.1; rg 0.168 (cross-trait intercept fixed at zero)					0.116394	1.65273	0.168
+relative risk of AD given SCZ	twin heritability: SCZ 0.8, AD 0.8; AD prevalence 0.05; rg 0.168 (cross-trait intercept fixed at zero)					0.1344	1.96417	0.168
+relative risk of AD given SCZ	twin heritability: SCZ 0.8, AD 0.8; AD prevalence 0.1; rg 0.168 (cross-trait intercept fixed at zero)					0.1344	1.77293	0.168

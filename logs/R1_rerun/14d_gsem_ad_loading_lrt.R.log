@@ -1,0 +1,22 @@
+There were 23 warnings (use warnings() to see them)
+Running ldsc()...
+ldsc(): matrix of the first rerun (14_multifactor_gsem.R)
+ldsc() done.
+Fitting M1 (AD loading free)...
+[1] "Running primary model"
+[1] "Calculating Standardized Results"
+[1] "Calculating SRMR"
+elapsed 
+   1.39 
+Fitting M1_constrained (AD loading fixed to 0)...
+[1] "Running primary model"
+[1] "Calculating Standardized Results"
+[1] "Calculating SRMR"
+elapsed 
+   2.01 
+
+=== AD loading LRT ===
+M1 chi2=25.4036 df=5
+M1_constrained (AD=0) chi2=25.6571 df=6
+Delta chi2=0.2535, delta df=1, P=0.614611
+Done. Results written to ad_loading_lrt_summary.csv

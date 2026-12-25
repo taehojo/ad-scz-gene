@@ -1,0 +1,3 @@
+direction	lead_snps	absent_from_prepared_outcome_gwas	strand_ambiguous	allele_mismatch	removed_by_steiger_filter	instruments	steiger_removed_snps
+SCZ -> AD	155	0	25	0	0	130	""
+AD -> SCZ	63	14	7	0	3	39	rs382362,rs4292,rs976271

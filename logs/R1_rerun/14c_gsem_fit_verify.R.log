@@ -1,0 +1,70 @@
+There were 23 warnings (use warnings() to see them)
+Running 5-trait LDSC (this takes a few minutes)...
+ldsc(): matrix of the first rerun (14_multifactor_gsem.R)
+class(ldsc_out): list 
+names(ldsc_out): V, S 
+
+--- M1 ---
+[1] "Running primary model"
+[1] "Calculating Standardized Results"
+[1] "Calculating SRMR"
+elapsed 
+   1.36 
+names(f): modelfit, results 
+modelfit:
+      chisq df      p_chisq      AIC       CFI       SRMR
+df 25.40358  5 0.0001164288 45.40358 0.9566908 0.05991273
+
+--- M2 ---
+[1] "Running primary model"
+[1] "Calculating Standardized Results"
+[1] "Calculating SRMR"
+elapsed 
+   2.11 
+names(f): modelfit, results 
+modelfit:
+      chisq df    p_chisq      AIC       CFI       SRMR
+df 10.74921  4 0.02953194 32.74921 0.9856739 0.02742943
+
+--- M3 ---
+[1] "Running primary model"
+[1] "Calculating Standardized Results"
+[1] "Calculating SRMR"
+elapsed 
+    1.2 
+names(f): modelfit, results 
+modelfit:
+      chisq df    p_chisq      AIC       CFI       SRMR
+df 10.74921  4 0.02953194 32.74921 0.9856739 0.02742942
+
+--- M4 ---
+[1] "Running primary model"
+[1] "Calculating Standardized Results"
+       lhs op     rhs Unstandardized_Estimate           SE
+1  F_psych =~     SCZ             0.208732945 1.815323e-02
+2  F_psych =~     MDD             0.276184286 2.222249e-02
+3  F_psych =~     ASD             0.200736907 1.779147e-02
+4  F_neuro =~      AD             7.249352783 1.232703e+05
+5  F_neuro =~      PD             0.000798048 1.357029e+01
+6  F_psych ~~ F_neuro            -0.001211770 2.060504e+01
+7      SCZ ~~      AD             0.007925474 2.705759e-03
+8       AD ~~      AD           -52.525831115 1.787260e+06
+9      SCZ ~~     SCZ             0.168775638 8.568386e-03
+10     MDD ~~     MDD             0.025496568 1.216883e-02
+11      PD ~~      PD             0.028779653 2.164148e-02
+12     ASD ~~     ASD             0.089024386 1.142154e-02
+Warning message:
+In usermodel(covstruc = ldsc_out, model = specs[[nm]], CFIcalc = TRUE,  :
+  The standardized model failed to converge. This likely indicates more general problems with the model solution. Unstandardized results are printed below but this should be interpreted with caution.
+
+
+===== VERIFIED MODEL COMPARISON =====
+ Model  chi2 df         p    CFI    SRMR   AIC
+    M1 25.40  5 0.0001164 0.9567 0.05991 45.40
+    M2 10.75  4 0.0295319 0.9857 0.02743 32.75
+    M3 10.75  4 0.0295319 0.9857 0.02743 32.75
+
+LRT M2 vs M1: delta-chi2=14.6544 delta-df=1 p=0.000129
+M2 factor correlation F_psych~~F_neuro: 0.0551  p= 0.4299094 
+M3 AD->F_psych: STD=-0.1324 p=0.52831
+M3 AD->F_neuro: STD=1.0113 p=6.2297e-30

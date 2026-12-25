@@ -1,0 +1,31 @@
+munged SNPs: AD 1,199,311, SCZ 1,169,767; LD score SNPs 1,290,028; M 1,173,569
+AD with LD scores: 1,169,881
+repeat of the published analysis
+  rg        LDSC log 0.0777    this script 0.07766  ok
+  rg_se     LDSC log 0.0282    this script 0.02822  ok
+  h2_1      LDSC log 0.0279    this script 0.02789  ok
+  h2_2      LDSC log 0.2125    this script 0.21254  ok
+  int_1     LDSC log 1.0883    this script 1.08827  ok
+  int_2     LDSC log 1.0565    this script 1.05654  ok
+  gcov_int  LDSC log 0.0288    this script 0.02884  ok
+  n_snps    LDSC log 1151628   this script 1151628.00000  ok
+                                   0                     1                     2
+analysis     all SNPs (as published)  APOE +-1 Mb excluded  APOE +-2 Mb excluded
+n_snps                       1151628               1150879               1150190
+rg                           0.07766               0.07342               0.07352
+rg_se                        0.02822               0.02739               0.02853
+z                            2.75216               2.68084               2.57716
+p                            0.00592               0.00734               0.00996
+h2_1                         0.02789               0.03117               0.03119
+h2_1_se                      0.00471               0.00325               0.00324
+int_1                        1.08827               1.06131               1.06065
+int_1_se                     0.02934               0.01131               0.01112
+h2_2                         0.21254               0.21248               0.21254
+h2_2_se                      0.00699               0.00692                0.0072
+int_2                        1.05654               1.05698               1.05718
+int_2_se                      0.0132               0.01308               0.01356
+gcov_int                     0.02884               0.02874                0.0288
+gcov_int_se                  0.00618               0.00618               0.00658
+mean_chi2_1                  1.27566               1.26872               1.26823
+max_chi2_1                 367.18224             225.51029             225.51029
+Saved: C:/AD_Schizo/results/ldsc/AD_SCZ_rg_no_APOE.tsv

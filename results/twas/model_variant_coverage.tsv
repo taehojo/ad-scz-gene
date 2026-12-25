@@ -1,0 +1,33 @@
+trait	tissue	n_model_variants	n_in_gwas	fraction
+AD	Brain_Amygdala	17844	16430	0.9208
+AD	Brain_Anterior_cingulate_cortex_BA24	19604	18084	0.9225
+AD	Brain_Caudate_basal_ganglia	21693	19941	0.9192
+AD	Brain_Cerebellar_Hemisphere	21621	19835	0.9174
+AD	Brain_Cerebellum	22555	20627	0.9145
+AD	Brain_Cortex	22250	20398	0.9168
+AD	Brain_Frontal_Cortex_BA9	21451	19652	0.9161
+AD	Brain_Hippocampus	19818	18224	0.9196
+AD	Brain_Hypothalamus	20105	18457	0.918
+AD	Brain_Nucleus_accumbens_basal_ganglia	21368	19614	0.9179
+AD	Brain_Putamen_basal_ganglia	20741	19079	0.9199
+AD	Brain_Spinal_cord_cervical_c-1	18362	16929	0.922
+AD	Brain_Substantia_nigra	17473	16109	0.9219
+AD	Whole_Blood	22251	20403	0.9169
+AD	13 brain tissues	94137	85618	0.9095
+AD	all 14 tissues	102601	93256	0.9089
+SCZ	Brain_Amygdala	17844	14769	0.8277
+SCZ	Brain_Anterior_cingulate_cortex_BA24	19604	16333	0.8331
+SCZ	Brain_Caudate_basal_ganglia	21693	18020	0.8307
+SCZ	Brain_Cerebellar_Hemisphere	21621	17965	0.8309
+SCZ	Brain_Cerebellum	22555	18734	0.8306
+SCZ	Brain_Cortex	22250	18548	0.8336
+SCZ	Brain_Frontal_Cortex_BA9	21451	17817	0.8306
+SCZ	Brain_Hippocampus	19818	16469	0.831
+SCZ	Brain_Hypothalamus	20105	16678	0.8295
+SCZ	Brain_Nucleus_accumbens_basal_ganglia	21368	17753	0.8308
+SCZ	Brain_Putamen_basal_ganglia	20741	17282	0.8332
+SCZ	Brain_Spinal_cord_cervical_c-1	18362	15258	0.831
+SCZ	Brain_Substantia_nigra	17473	14544	0.8324
+SCZ	Whole_Blood	22251	18390	0.8265
+SCZ	13 brain tissues	94137	78742	0.8365
+SCZ	all 14 tissues	102601	85749	0.8358

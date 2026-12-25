@@ -1,7 +1,7 @@
 #!/usr/bin/env Rscript
 # ==== AD-SCZ shared genetic architecture -- analysis code (ADJ-D-26-02921, R1) ====
 # Stage 11 (All of Us PRS validation): Shared constants for the AoU R scripts (same study parameters as config.R)
-# Manuscript: Sec 2.12
+# Manuscript: Sec 2.11
 # Run on: All of Us Researcher Workbench
 # Main outputs: -
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
@@ -59,11 +59,9 @@ MIN_DX_AD   <- 2L    # minimum number of AD diagnosis records
 MIN_DX_SCZ  <- 2L    # minimum number of SCZ diagnosis records
 MIN_AD_AGE  <- 60L   # minimum AD onset age (years)
 
-# ── PPI + drug-target parameters (not used in the reported analyses) ───────────
+# ── PPI parameters (not used in the reported analyses) ─────────────────────────
 STRING_VERSION    <- "12.0"  # STRINGdb version
 STRING_SCORE_MIN  <- 400L    # minimum combined score (medium confidence)
-DGIDB_BATCH_SIZE  <- 50L     # DGIdb API batch size
-MIN_CASES_DRUG    <- 10L     # minimum cases for drug-AD analyses (not used in the reported analyses)
 
 # ── Survival-analysis parameters (11g) ──────────────────────────────────────────
 MIN_LOGISTIC_CASE <- 10L     # minimum cases for logistic regression

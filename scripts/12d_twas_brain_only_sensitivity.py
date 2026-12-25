@@ -1,5 +1,5 @@
 # ==== AD-SCZ shared genetic architecture -- analysis code (ADJ-D-26-02921, R1) ====
-# Stage 12 (TWAS): S-PrediXcan FDR and shared genes restricted to the 13 brain tissues (the reported analysis: 105 shared genes); writes the canonical files
+# Stage 12 (TWAS): S-PrediXcan FDR and shared genes restricted to the 13 brain tissues (the reported analysis: 144 shared genes); writes the canonical files
 # Manuscript: Sec 2.6, 3.7; Table S2
 # Run on: Local (Windows; Python)
 # Main outputs: results/twas/twas_shared_genes.tsv, twas_overlap_hypergeometric.tsv
@@ -21,6 +21,9 @@ the prediction models themselves. S-MultiXcan's 87-shared-gene figure is
 already brain-tissue-only by construction (scripts/12a's model_dbs list for
 S-MultiXcan was always restricted to BRAIN_TISSUES) and is unaffected; this
 script does not touch it.
+
+2026-12-24: counts after the correction of the variant IDs in 12a (before it in brackets):
+144 shared genes in the 13 brain tissues (105), 167 with whole blood (124), 115 for S-MultiXcan (87).
 """
 import pandas as pd
 import numpy as np
@@ -72,7 +75,7 @@ magma = set(pd.read_csv(magma_f, sep="\t")["gene"])
 overlap = shared & magma
 print(f"Overlap with MAGMA {len(magma)} genes (brain-only TWAS): {len(overlap)}: {sorted(overlap)}")
 
-# Which genes drop out of the all-tissue 124 set when Whole_Blood is excluded
+# Which genes drop out of the all-tissue set when Whole_Blood is excluded
 all_sig = {}
 for trait in ["AD", "SCZ"]:
     sub = all_sp[all_sp.trait == trait].dropna(subset=["pvalue"]).copy()
@@ -125,9 +128,9 @@ out.to_csv(f"{RESULTS}/twas_shared_genes_brain_only_sensitivity.tsv", sep="\t", 
 print(f"\nSaved: twas_overlap_hypergeometric_brain_only_sensitivity.tsv, twas_shared_genes_brain_only_sensitivity.tsv")
 
 # ── Canonical files used downstream (added for the code release) ──────────────
-# The 13-brain-tissue analysis above is the one reported in the paper (105 shared genes;
+# The 13-brain-tissue analysis above is the one reported in the paper (144 shared genes;
 # Section 3.7, Table S2). On 2026-08-03 its outputs were copied by hand to the canonical
-# file names read by 13b_drug_targets.py and used for the tables; this block does the same
+# file names used for the tables; this block does the same
 # so that no manual step is needed. Run order: 12a -> 12c -> 12d.
 #   twas_shared_genes.tsv           = the brain-only shared-gene table written above
 #   twas_overlap_hypergeometric.tsv = S-PrediXcan row from this script (brain-only)

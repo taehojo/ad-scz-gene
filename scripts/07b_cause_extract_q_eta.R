@@ -40,8 +40,8 @@ extract_q_eta <- function(rds_path, label) {
 }
 
 out <- rbindlist(list(
-  extract_q_eta(file.path(res_dir, "cause_AD_SCZ.rds"), "AD_to_SCZ"),
-  extract_q_eta(file.path(res_dir, "cause_SCZ_AD.rds"), "SCZ_to_AD")
+  extract_q_eta(file.path(res_dir, "cause_AD_SCZ_ldpruned.rds"), "AD_to_SCZ"),
+  extract_q_eta(file.path(res_dir, "cause_SCZ_AD_ldpruned.rds"), "SCZ_to_AD")
 ))
 
 fwrite(out, file.path(res_dir, "CAUSE_q_eta_summary.tsv"), sep = "\t")

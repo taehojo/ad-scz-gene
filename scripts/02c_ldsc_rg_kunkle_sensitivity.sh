@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # ==== AD-SCZ shared genetic architecture -- analysis code (ADJ-D-26-02921, R1) ====
 # Stage 02 (Genome-wide genetic correlation): rg with an AD GWAS without by-proxy cases (Kunkle 2019)
-# Manuscript: Sec 2.13; Table S4
+# Manuscript: Sec 2.12; Table S4
 # Run on: Local (Windows; Git Bash)
 # Main outputs: results/ldsc/AD_kunkle2019_SCZ_rg*.log
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.

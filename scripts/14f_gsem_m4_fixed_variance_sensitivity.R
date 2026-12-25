@@ -9,6 +9,8 @@
 ## Step 14f: Sensitivity of the M4-fixed residual AD-SCZ covariance (14e) to the values
 ## at which the residual variances of AD and PD are fixed.
 ##
+## Model names: M4 here is M3 in Table S12, and M4-fixed is M3-fixed.
+##
 ## 14e resolves the Heywood case in M4 by fixing the residual variances of AD and PD to
 ## their estimates in M2. Those values are estimates with standard errors, so this script
 ## refits the model at seven settings of the two fixed values:
@@ -25,6 +27,8 @@
 ## R1 change (2026-12-15): the seven fits are now written to
 ## results/genomic_sem/m4_fixed_variance_sensitivity.tsv. Before, they were only printed to
 ## the console, so the ranges quoted in the manuscript could not be traced to a file.
+## R1 change (2026-12-24): the script was rerun, and chi-square, df and its P value were
+## added as the last columns of the file.
 
 suppressPackageStartupMessages({library(GenomicSEM)})
 ROOT <- "C:/AD_Schizo"
@@ -69,7 +73,8 @@ run_fixed <- function(ad_fix, pd_fix, label) {
     cat(sprintf("%-28s: FAILED TO CONVERGE\n", label))
     return(data.frame(setting = label, AD_fixed = ad_fix, PD_fixed = pd_fix, converged = FALSE,
                       est = NA_real_, se = NA_real_, z = NA_real_, p = NA_real_,
-                      CFI = NA_real_, SRMR = NA_real_))
+                      CFI = NA_real_, SRMR = NA_real_,
+                      chisq = NA_real_, df = NA_real_, p_chisq = NA_real_))
   }
   row <- m$results[m$results$lhs == "AD" & m$results$rhs == "SCZ" & m$results$op == "~~", ]
   if (nrow(row) == 0) row <- m$results[m$results$lhs == "SCZ" & m$results$rhs == "AD" & m$results$op == "~~", ]
@@ -79,7 +84,8 @@ run_fixed <- function(ad_fix, pd_fix, label) {
               label, ad_fix, pd_fix, est, se, z, p, m$modelfit$CFI))
   data.frame(setting = label, AD_fixed = ad_fix, PD_fixed = pd_fix, converged = TRUE,
              est = est, se = se, z = z, p = p,
-             CFI = as.numeric(m$modelfit$CFI), SRMR = as.numeric(m$modelfit$SRMR))
+             CFI = as.numeric(m$modelfit$CFI), SRMR = as.numeric(m$modelfit$SRMR),
+             chisq = m$modelfit$chisq, df = m$modelfit$df, p_chisq = m$modelfit$p_chisq)
 }
 
 cat("=== Sensitivity of the AD-SCZ residual covariance test to the fixed values ===\n")

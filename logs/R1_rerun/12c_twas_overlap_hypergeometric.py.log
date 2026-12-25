@@ -1,0 +1,20 @@
+=== S-PrediXcan ===
+  background (tested in both traits): 18646
+  AD-sig (FDR<5%, within background): 590
+  SCZ-sig (FDR<5%, within background): 2594
+  observed overlap: 167
+  expected by chance: 82.1
+  enrichment: 2.03x
+  hypergeometric p: 1.415e-20
+
+=== S-MultiXcan ===
+  background (tested in both traits): 18277
+  AD-sig (FDR<5%, within background): 482
+  SCZ-sig (FDR<5%, within background): 2180
+  observed overlap: 115
+  expected by chance: 57.5
+  enrichment: 2.00x
+  hypergeometric p: 1.147e-13
+
+Saved: results/twas/twas_overlap_hypergeometric.tsv
+Saved: results/twas/twas_overlap_hypergeometric_with_whole_blood.tsv

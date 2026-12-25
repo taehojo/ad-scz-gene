@@ -1,0 +1,22 @@
+Loaded 1703 autosomal LD blocks from C:/AD_Schizo/reference/ld_blocks/berisa_pickrell_EUR_hg19.bed
+
+=== MAGMA 29-gene overlap (AD P<2.5e-6, SCZ P<2.5e-6) ===
+  universe genes: 18160  ->  1566 units: 1566 LD blocks holding 18160 genes, 0 single genes without a position, 0 single genes outside every block (largest block: 98 genes)
+  observed: AD-sig=170, SCZ-sig=632, overlap=29
+  block-permutation null: mean=5.93, median=0.0, max=155, 95th pct=30.0
+  empirical P (overlap >= 29): 0.05366  (n_perm=1000000)
+
+=== TWAS 144-gene overlap (S-PrediXcan, brain-only, FDR<5%) ===
+  universe genes: 18277  ->  1591 units: 1573 LD blocks holding 18259 genes, 18 single genes without a position, 0 single genes outside every block (largest block: 93 genes)
+  observed: AD-sig=551, SCZ-sig=2453, overlap=144
+  block-permutation null: mean=73.91, median=69.0, max=339, 95th pct=143.0
+  empirical P (overlap >= 144): 0.04923  (n_perm=1000000)
+
+=== TWAS 115-gene overlap (S-MultiXcan, FDR<5%) ===
+  universe genes: 18277  ->  1591 units: 1573 LD blocks holding 18259 genes, 18 single genes without a position, 0 single genes outside every block (largest block: 93 genes)
+  observed: AD-sig=482, SCZ-sig=2180, overlap=115
+  block-permutation null: mean=57.55, median=53.0, max=298, 95th pct=120.0
+  empirical P (overlap >= 115): 0.06405  (n_perm=1000000)
+
+Saved: results/magma/shared_gene_analysis/block_permutation_enrichment_1M.tsv
+exit 0

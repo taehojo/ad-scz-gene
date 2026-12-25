@@ -255,7 +255,7 @@ run_magma_gene <- function(ss_dt, label) {
   setnames(result, names(result), toupper(names(result)))
 
   # MAGMA's GENE column is an Entrez ID -- map to HGNC symbol so downstream
-  # scripts (09b, TWAS overlap, drug-target lookup, presentation) that key on
+  # scripts (09b, TWAS overlap) that key on
   # gene SYMBOL keep working unchanged.
   gi_file <- file.path(REF_DIR, "Homo_sapiens.gene_info.gz")
   id2sym <- fread(gi_file, select = c("GeneID","Symbol"), colClasses = list(character = "GeneID"))

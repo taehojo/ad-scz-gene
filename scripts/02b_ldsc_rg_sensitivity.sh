@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # ==== AD-SCZ shared genetic architecture -- analysis code (ADJ-D-26-02921, R1) ====
 # Stage 02 (Genome-wide genetic correlation): rg sensitivity: MHC excluded; intercept-constrained (gencov) runs
-# Manuscript: Sec 2.13, 3.1; Table S4
+# Manuscript: Sec 2.12, 3.1; Table S4
 # Run on: Local (Windows; Git Bash)
 # Main outputs: results/ldsc/*_noMHC*.log, *_gencov0only.log
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.

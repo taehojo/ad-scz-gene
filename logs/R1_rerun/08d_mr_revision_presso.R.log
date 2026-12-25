@@ -1,0 +1,63 @@
+=== [08] MR start: 2026-12-24 22:03:53 ===
+[1/4] Loading summary statistics...
+  AD: 23374 SNPs | SCZ: 23458 SNPs
+[2/4] Selecting independent GWAS instruments...
+  plink clumped: 63 independent loci (r2 < 0.001 )
+  plink clumped: 155 independent loci (r2 < 0.001 )
+  AD instruments: 63 
+  SCZ instruments: 155 
+[3/4] Running MR...
+
+--- MR: AD -> SCZ ---
+  Instruments with outcome data: 49 
+  Removing 7 palindromic SNPs (A/T or C/G)
+  Mean F-statistic: 99.3 | Weak IVs (F < 10 ): 0 
+  Steiger: removed 3 IVs with r2_outcome >= r2_exposure
+  IVs after Steiger: 39 
+  IVW: beta= 0.0054 SE= 0.0232 P= 8.16e-01 
+  IVW Q= 65.28 P-het= 3.85e-03 
+  WM:  beta= 0.0147 SE= 0.0272 P= 5.90e-01 
+  Egger: beta= 0.0296 intercept= -0.0031 P= 4.52e-01 | intercept_se= 0.00401 intercept_P= 4.44e-01 
+  MR-PRESSO global P: 4.98e-03 
+  MR-PRESSO corrected P: NA | outliers: 0 | distortion P: NA 
+  MR-PRESSO outliers: NA 
+  MR-PRESSO outlier-corrected: beta= NA 
+
+--- MR: SCZ -> AD ---
+  Instruments with outcome data: 155 
+  Removing 25 palindromic SNPs (A/T or C/G)
+  Mean F-statistic: 44.9 | Weak IVs (F < 10 ): 0 
+  IVs after Steiger: 130 
+  IVW: beta= 0.0374 SE= 0.0187 P= 4.51e-02 
+  IVW Q= 297.94 P-het= 2.16e-15 
+  WM:  beta= 0.0406 SE= 0.0197 P= 3.90e-02 
+  Egger: beta= 0.0878 intercept= -0.0034 P= 2.34e-01 | intercept_se= 0.0048 intercept_P= 4.80e-01 
+  MR-PRESSO global P: <2e-05 
+  MR-PRESSO corrected P: 0.05290242 | outliers: 3 | distortion P: 0.60122 
+  MR-PRESSO outliers: rs2532240,rs3814883,rs73229090 
+  MR-PRESSO outlier-corrected: beta= 0.0309 
+
+[4/4] Saving MR results...
+
+All MR results:
+    direction             method        beta         se          p n_snps
+       <char>             <char>       <num>      <num>      <num>  <int>
+ 1: AD -> SCZ                IVW 0.005402221 0.02318778 0.81577923     39
+ 2: AD -> SCZ     WeightedMedian 0.014668478 0.02721400 0.58988348     39
+ 3: AD -> SCZ           MR-Egger 0.029557107 0.03926206 0.45156046     39
+ 4: AD -> SCZ       MRPRESSO-raw 0.005402221 0.02318778 0.81702961     39
+ 5: AD -> SCZ MRPRESSO-corrected          NA         NA         NA     39
+ 6: SCZ -> AD                IVW 0.037433507 0.01868269 0.04510789    130
+ 7: SCZ -> AD     WeightedMedian 0.040596543 0.01966303 0.03895963    130
+ 8: SCZ -> AD           MR-Egger 0.087838763 0.07384990 0.23427329    130
+ 9: SCZ -> AD       MRPRESSO-raw 0.037433507 0.01868269 0.04720282    130
+10: SCZ -> AD MRPRESSO-corrected 0.030921220 0.01582361 0.05290242    127
+
+Nominally significant MR results (P < 0.05): 3 
+   direction         method       beta         se          p
+      <char>         <char>      <num>      <num>      <num>
+1: SCZ -> AD            IVW 0.03743351 0.01868269 0.04510789
+2: SCZ -> AD WeightedMedian 0.04059654 0.01966303 0.03895963
+3: SCZ -> AD   MRPRESSO-raw 0.03743351 0.01868269 0.04720282
+
+=== [08] MR done: 2026-12-24 22:05:27 ===

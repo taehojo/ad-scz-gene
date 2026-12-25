@@ -1,8 +1,8 @@
 # ==== AD-SCZ shared genetic architecture -- analysis code (ADJ-D-26-02921, R1) ====
 # Stage 07 (Causal inference): MR with MHC instruments excluded
-# Manuscript: Sec 2.13
+# Manuscript: Sec 3.6; Table S7
 # Run on: Local (Windows; R 4.5.3)
-# Main outputs: results/mr/MR_results_MHC_excluded_sensitivity.tsv
+# Main outputs: results/mr/MR_results_MHC_excluded_sensitivity.tsv, MR_PRESSO_outlier_test_MHC_excluded.tsv
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
 # ============================================================================
 # 08c_mr_mhc_excluded_sensitivity.R
@@ -13,11 +13,17 @@
 # standard two-sample MR can be biased under sample overlap, and the MHC being
 # the most likely single source of unmodeled correlated pleiotropy shared by
 # both AD and SCZ GWAS.
+# 2026-12-24: fixed seed, 50,000 simulated distributions for MR-PRESSO (MRPRESSO_NBOOT in config.R; 1,000
+# before, not seeded), and the outlier-corrected P, 95% CIs, distortion-test P and rsIDs of the outliers
+# are saved, as in 08d. MR-PRESSO is run in matrix form (mr_presso_run() in 08_presso_matrix.R; see 08d).
+# A second run with seed 20261224 is in results/mr/MR_PRESSO_seed_check.tsv.
+set.seed(20261210)
 
 library(MendelianRandomization)
 library(data.table)
 
 source("C:/AD_Schizo/config.R")
+source(file.path(BASE_DIR, "scripts/08_presso_matrix.R"))   # mr_presso_run()
 res_dir <- file.path(RES_DIR, "mr")
 dir.create(res_dir, showWarnings = FALSE, recursive = TRUE)
 
@@ -108,6 +114,8 @@ steiger_filter <- function(exp_sub, out_sub) {
 is_palindromic <- function(a1, a2) {
   toupper(paste0(a1, a2)) %in% c("AT", "TA", "CG", "GC")
 }
+
+outlier_tests <- list()   # MR-PRESSO outlier test of every instrument, by direction
 
 run_mr <- function(exposure_snps, exposure_dt, outcome_dt, direction_label) {
   cat("\n--- MR (MHC-excluded):", direction_label, "---\n")
@@ -203,7 +211,7 @@ run_mr <- function(exposure_snps, exposure_dt, outcome_dt, direction_label) {
       BetaOutcome  = out_sub$BETA, SdOutcome  = out_sub$SE
     )
     presso <- tryCatch(
-      MRPRESSO::mr_presso(
+      mr_presso_run(
         BetaOutcome = "BetaOutcome", BetaExposure = "BetaExposure",
         SdOutcome   = "SdOutcome",   SdExposure   = "SdExposure",
         OUTLIERtest = TRUE, DISTORTIONtest = TRUE,
@@ -218,14 +226,27 @@ run_mr <- function(exposure_snps, exposure_dt, outcome_dt, direction_label) {
       raw_beta <- main_rows[1, "Causal Estimate"]
       raw_se   <- main_rows[1, "Sd"]
       results$MRPRESSO_raw <- data.table(method="MRPRESSO-raw", beta=raw_beta,
-                                          se=raw_se, p=NA_real_, n_snps=nrow(exp_sub),
+                                          se=raw_se, p=main_rows[1, "P-value"], n_snps=nrow(exp_sub),
                                           presso_global_p=global_p)
+      if (!is.null(presso[["MR-PRESSO results"]][["Outlier Test"]]))
+        outlier_tests[[direction_label]] <<- data.table(direction=direction_label, SNP=exp_sub$SNP,
+          outlier_p_bonferroni=as.character(presso[["MR-PRESSO results"]][["Outlier Test"]]$Pvalue))
       if (nrow(main_rows) >= 2) {
         corr_beta <- main_rows[2, "Causal Estimate"]
         corr_se   <- main_rows[2, "Sd"]
+        corr_p   <- main_rows[2, "P-value"]
+        dt_res   <- presso[["MR-PRESSO results"]][["Distortion Test"]]
+        outl     <- dt_res[["Outliers Indices"]]
+        dist_p   <- dt_res[["Pvalue"]]
+        n_out    <- if (is.null(outl) || is.character(outl)) 0L else length(outl)
+        out_snps <- if (n_out > 0) paste(exp_sub$SNP[outl], collapse=",") else NA_character_
+        cat("  MR-PRESSO corrected P:", corr_p, "| outliers:", n_out, "| distortion P:", dist_p, "\n")
+        cat("  MR-PRESSO outliers:", out_snps, "\n")
         cat("  MR-PRESSO outlier-corrected: beta=", round(corr_beta, 4), "\n")
         results$MRPRESSO_corr <- data.table(method="MRPRESSO-corrected", beta=corr_beta,
-                                             se=corr_se, p=NA_real_, n_snps=nrow(exp_sub))
+                                             se=corr_se, p=corr_p, n_snps=nrow(exp_sub) - n_out,
+                                             presso_n_outliers=n_out, presso_distortion_p=as.character(dist_p),
+                                             presso_outliers=out_snps)
       }
     }
   } else {
@@ -243,7 +264,13 @@ mr_scz_ad <- run_mr(scz_ivs, scz, ad,  "SCZ -> AD")
 
 all_mr <- rbindlist(Filter(Negate(is.null), list(mr_ad_scz, mr_scz_ad)), fill = TRUE)
 if (nrow(all_mr) > 0) {
+  all_mr[, ci_lo := beta - 1.959964 * se]
+  all_mr[, ci_hi := beta + 1.959964 * se]
+  all_mr[grepl("^MRPRESSO", method), presso_n_simulations := MRPRESSO_NBOOT]
+  new_cols <- c("presso_n_outliers", "presso_distortion_p", "ci_lo", "ci_hi", "presso_outliers", "presso_n_simulations")
+  setcolorder(all_mr, c(setdiff(names(all_mr), new_cols), new_cols))
   fwrite(all_mr, file.path(res_dir, "MR_results_MHC_excluded_sensitivity.tsv"), sep = "\t")
+  fwrite(rbindlist(outlier_tests), file.path(res_dir, "MR_PRESSO_outlier_test_MHC_excluded.tsv"), sep = "\t")
   cat("\nAll MR results (MHC-excluded):\n")
   print(all_mr[, .(direction, method, beta, se, p, n_snps)])
 }

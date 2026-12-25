@@ -1,7 +1,7 @@
 #!/usr/bin/env Rscript
 # ==== AD-SCZ shared genetic architecture -- analysis code (ADJ-D-26-02921, R1) ====
 # Stage 11 (All of Us PRS validation): Converts the processed GWAS to LDpred2 input (local; uploaded to the workspace bucket)
-# Manuscript: Sec 2.12
+# Manuscript: Sec 2.11
 # Run on: Local (Windows; R 4.5.3)
 # Main outputs: results/prs/ldpred2_input/{AD,SCZ}_ldpred2_input.tsv.gz
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.

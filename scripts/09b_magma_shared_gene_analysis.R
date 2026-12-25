@@ -12,9 +12,7 @@
 #   2. cross-check against coloc H4 loci
 #   3. GO / KEGG / Reactome pathway enrichment (clusterProfiler)
 #   4. PPI network (STRINGdb v12 + igraph)
-#   5. drug targets (DGIdb API) -- always empty because httr failed to load; the reported
-#      drug-target results come from scripts/13b_drug_targets.py -> results/drug_targets/ (Open Targets + curation)
-#   6. summary report
+#   5. summary report
 #
 # Run: Rscript scripts/09b_magma_shared_gene_analysis.R
 # Output: results/magma/shared_gene_analysis/
@@ -47,8 +45,6 @@ HAS_ORGHS    <- check_pkg("org.Hs.eg.db",   bioc = TRUE)
 HAS_REACTOME <- check_pkg("ReactomePA",      bioc = TRUE)
 HAS_STRING   <- check_pkg("STRINGdb",        bioc = TRUE)
 HAS_IGRAPH   <- check_pkg("igraph")
-HAS_HTTR     <- check_pkg("httr")
-HAS_JSONLITE <- check_pkg("jsonlite")
 HAS_GGRAPH   <- check_pkg("ggraph")
 HAS_GGREPEL  <- check_pkg("ggrepel")
 
@@ -86,7 +82,7 @@ cat(sprintf("Data loaded: shared=%d, H4=%d loci, gene boundaries=%d\n",
 # ─────────────────────────────────────────────────────────────────────────────
 #  1. Regional cluster classification
 # ─────────────────────────────────────────────────────────────────────────────
-cat("\n━━━ [1/5] Regional cluster classification ━━━\n")
+cat("\n━━━ [1/4] Regional cluster classification ━━━\n")
 
 region_label <- function(chr) {
   fcase(
@@ -134,7 +130,7 @@ ggsave(file.path(OUT_DIR, "01_priority_barplot.pdf"),
 # ─────────────────────────────────────────────────────────────────────────────
 #  2. Cross-check against coloc H4 loci
 # ─────────────────────────────────────────────────────────────────────────────
-cat("\n━━━ [2/5] Cross-check against coloc H4 loci ━━━\n")
+cat("\n━━━ [2/4] Cross-check against coloc H4 loci ━━━\n")
 # H4 locus coordinates are hg19; gene_boundaries is hg38
 # hg19->hg38 coordinate shifts in these regions:
 #   chr2, chr11: shifts of a few hundred kb or less
@@ -196,7 +192,7 @@ fwrite(chr_overlap, file.path(OUT_DIR, "02_coloc_chr_overlap.tsv"), sep = "\t")
 # ─────────────────────────────────────────────────────────────────────────────
 #  3. GO / KEGG / Reactome pathway enrichment
 # ─────────────────────────────────────────────────────────────────────────────
-cat("\n━━━ [3/5] Pathway enrichment ━━━\n")
+cat("\n━━━ [3/4] Pathway enrichment ━━━\n")
 
 if (HAS_CP && HAS_ORGHS) {
   suppressPackageStartupMessages({
@@ -296,7 +292,7 @@ if (HAS_CP && HAS_ORGHS) {
 # ─────────────────────────────────────────────────────────────────────────────
 #  4. PPI network (STRINGdb v12)
 # ─────────────────────────────────────────────────────────────────────────────
-cat("\n━━━ [4/5] PPI network (STRINGdb) ━━━\n")
+cat("\n━━━ [4/4] PPI network (STRINGdb) ━━━\n")
 
 if (HAS_STRING && HAS_IGRAPH) {
   suppressPackageStartupMessages({
@@ -456,106 +452,7 @@ if (HAS_STRING && HAS_IGRAPH) {
 
 
 # ─────────────────────────────────────────────────────────────────────────────
-#  5. Drug targets (DGIdb API v2) -- not used in the paper (see header)
-# ─────────────────────────────────────────────────────────────────────────────
-cat("\n━━━ [5/5] Drug targets (DGIdb) ━━━\n")
-
-if (HAS_HTTR && HAS_JSONLITE) {
-  library(httr)
-  library(jsonlite)
-
-  # DGIdb v2 API: requests in batches of DGIDB_BATCH_SIZE genes (avoids URL-length limits)
-  genes_all  <- shared$gene
-  # DGIDB_BATCH_SIZE comes from config.R
-  drug_list  <- list()
-
-  for (batch_start in seq(1, length(genes_all), by = DGIDB_BATCH_SIZE)) {
-    batch <- genes_all[batch_start:min(batch_start + DGIDB_BATCH_SIZE - 1, length(genes_all))]
-    url   <- paste0("https://www.dgidb.org/api/v2/interactions.json?genes=",
-                    paste(batch, collapse = ","))
-
-    resp <- tryCatch(
-      GET(url, timeout(30), add_headers(Accept = "application/json")),
-      error = function(e) {
-        cat(sprintf("  API connection failed (batch %d): %s\n",
-                    batch_start, conditionMessage(e))); NULL
-      }
-    )
-    if (is.null(resp) || status_code(resp) != 200) next
-
-    parsed <- tryCatch(
-      fromJSON(rawToChar(resp$content), simplifyDataFrame = FALSE),
-      error = function(e) NULL
-    )
-    if (is.null(parsed) || is.null(parsed$matchedTerms)) next
-
-    for (term in parsed$matchedTerms) {
-      if (length(term$interactions) == 0) next
-      for (ix in term$interactions) {
-        null_to_na <- function(x, default = NA_character_) if (is.null(x)) default else x
-        drug_list[[length(drug_list) + 1]] <- data.table(
-          gene         = term$geneName,
-          drug         = null_to_na(ix$drugName),
-          drug_chembl  = null_to_na(ix$drugChemblId),
-          approved     = identical(ix$approved, TRUE),
-          int_type     = paste(unlist(ix$interactionTypes), collapse = ";"),
-          sources      = paste(unlist(ix$sources), collapse = ";"),
-          score        = null_to_na(ix$score, NA_real_)
-        )
-      }
-    }
-    Sys.sleep(0.3)  # API rate limiting
-  }
-
-  if (length(drug_list) > 0) {
-    drug_dt <- rbindlist(drug_list)
-    fwrite(drug_dt, file.path(OUT_DIR, "05_drug_targets_all.tsv"), sep = "\t")
-    cat(sprintf("  all drug interactions: %d (%d genes)\n",
-                nrow(drug_dt), drug_dt[, uniqueN(gene)]))
-
-    fda_dt <- drug_dt[approved == TRUE]
-    if (nrow(fda_dt) > 0) {
-      fwrite(fda_dt, file.path(OUT_DIR, "05_drug_targets_fda.tsv"), sep = "\t")
-      cat(sprintf("  FDA-approved drugs: %d (%d genes)\n",
-                  nrow(fda_dt), fda_dt[, uniqueN(gene)]))
-      cat("  FDA-approved drugs per gene:\n")
-      print(fda_dt[, .(n_drugs = uniqueN(drug)), by = gene][order(-n_drugs)])
-    } else {
-      cat("  no FDA-approved drugs\n")
-    }
-
-    # bar chart of drug counts (top 20)
-    gene_ndrug <- drug_dt[, .(n_drugs = uniqueN(drug)), by = gene][order(-n_drugs)]
-    top_n      <- min(20L, nrow(gene_ndrug[n_drugs > 0]))
-    if (top_n > 0) {
-      p_drug <- ggplot(gene_ndrug[1:top_n],
-                       aes(x = reorder(gene, n_drugs), y = n_drugs,
-                           fill = (gene %in% fda_dt$gene))) +
-        geom_col() +
-        coord_flip() +
-        scale_fill_manual(values = c("TRUE" = "#2563eb", "FALSE" = "#93c5fd"),
-                          labels = c("TRUE" = "includes FDA-approved", "FALSE" = "non-approved only"),
-                          name   = "Drug status") +
-        labs(title = "AD-SCZ shared genes: number of DGIdb drugs",
-             x = NULL, y = "Number of drugs") +
-        theme_minimal(base_size = 11) +
-        theme(legend.position = "bottom")
-      ggsave(file.path(OUT_DIR, "05_drug_barplot.pdf"),
-             p_drug, width = 8, height = 5)
-      cat("  saved: 05_drug_barplot.pdf\n")
-    }
-  } else {
-    cat("  no DGIdb drug data (API unreachable or no response)\n")
-    cat("  check the URL: https://www.dgidb.org/api/v2/interactions.json?genes=MAPK3\n")
-  }
-} else {
-  cat("  httr / jsonlite not available -- skipping DGIdb\n")
-  cat("  install: install.packages(c('httr','jsonlite'))\n")
-}
-
-
-# ─────────────────────────────────────────────────────────────────────────────
-#  6. Summary report
+#  5. Summary report
 # ─────────────────────────────────────────────────────────────────────────────
 cat("\n━━━ Writing the summary report ━━━\n")
 
@@ -587,10 +484,6 @@ summary_md <- c(
   "",
   "## 4. PPI network (STRINGdb v12)",
   if (HAS_STRING) "→ 04_string_interactions.tsv | 04_string_communities.tsv | 04_string_network_ggraph.pdf"
-  else "  (package not available -- not run)",
-  "",
-  "## 5. Drug targets (DGIdb)",
-  if (HAS_HTTR) "→ 05_drug_targets_all.tsv | 05_drug_targets_fda.tsv | 05_drug_barplot.pdf"
   else "  (package not available -- not run)"
 )
 

@@ -1,0 +1,48 @@
+=== [08b] MR sensitivity start: 2026-12-24 21:10:49 ===
+SCZ instruments (clumped): 155 
+Final harmonized + Steiger-filtered IVs: 130 
+
+=== MR-Steiger directionality test (SCZ -> AD) ===
+R2_exposure(SCZ)=0.04465  R2_outcome(AD)=0.00063
+r_exp=0.2113 r_out=0.0251  z=60.801  p=0.000e+00
+Correct direction (SCZ explains more variance in its own IVs than AD does): TRUE
+
+=== Leave-one-out IVW sensitivity (SCZ -> AD) ===
+Full IVW: beta=0.0374 se=0.0187 p=4.511e-02 Q=297.9 (n=130)
+LOO beta range: [0.0308, 0.0442]  (full=0.0374)
+LOO p range: [1.321e-02, 8.591e-02]
+Number of single-SNP exclusions that flip IVW to P>=0.05: 38 / 130
+Top 5 most influential SNPs (largest |beta shift| from full estimate):
+   excluded_snp       beta         se          p        Q  beta_shift
+         <char>      <num>      <num>      <num>    <num>       <num>
+1:   rs73229090 0.04423414 0.01785059 0.01321135 267.2169 0.006800633
+2:    rs3814883 0.03077758 0.01792099 0.08590539 269.2593 0.006655928
+3:    rs2532240 0.03090626 0.01764851 0.07990959 261.7629 0.006527245
+4:     rs778371 0.04131807 0.01861076 0.02641083 289.7981 0.003884563
+5:   rs13107325 0.03367129 0.01869871 0.07174583 291.7301 0.003762219
+
+Saved MR_LOO_SCZ_to_AD.tsv and MR_steiger_loo_summary.tsv
+
+=== Instrument flow ===
+   direction lead_snps absent_from_prepared_outcome_gwas strand_ambiguous
+      <char>     <int>                             <int>            <int>
+1: SCZ -> AD       155                                 0               25
+2: AD -> SCZ        63                                14                7
+   allele_mismatch removed_by_steiger_filter instruments
+             <int>                     <int>       <int>
+1:               0                         0         130
+2:               0                         3          39
+       steiger_removed_snps
+                     <char>
+1:                         
+2: rs382362,rs4292,rs976271
+
+=== AD -> SCZ with the instruments that the Steiger filter removes ===
+           method       beta       ci_lo      ci_hi         p n_snps
+           <char>      <num>       <num>      <num>     <num>  <int>
+1:            IVW 0.02000250 -0.04032205 0.08032706 0.5157647     42
+2: WeightedMedian 0.01806120 -0.03518848 0.07131089 0.5061914     42
+3:       MR-Egger 0.02475718 -0.07893052 0.12844489 0.6398029     42
+
+Saved MR_instrument_flow.tsv and MR_AD_to_SCZ_without_steiger_filter.tsv
+=== [08b] done: 2026-12-24 21:11:02 ===

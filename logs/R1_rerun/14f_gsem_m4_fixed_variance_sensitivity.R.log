@@ -1,0 +1,54 @@
+There were 23 warnings (use warnings() to see them)
+[1] "Running primary model"
+[1] "Calculating Standardized Results"
+[1] "Calculating SRMR"
+elapsed 
+   1.62 
+M2 AD~~AD = 0.023695 (SE 0.008688), PD~~PD = 0.019456 (SE 0.020415)
+
+=== Sensitivity of the AD-SCZ residual covariance test to the fixed values ===
+[1] "Running primary model"
+[1] "Calculating Standardized Results"
+[1] "Calculating SRMR"
+elapsed 
+   1.85 
+Central (as reported)       : AD_fix=0.02369 PD_fix=0.01946 -> est=0.00598 SE=0.00239 Z=2.505 P=0.01225  CFI=1.000
+[1] "Running primary model"
+[1] "Calculating Standardized Results"
+[1] "Calculating SRMR"
+elapsed 
+   1.19 
+Both -1 SE                  : AD_fix=0.01501 PD_fix=-0.00096 -> est=0.00593 SE=0.00221 Z=2.676 P=0.00746  CFI=0.993
+[1] "Running primary model"
+[1] "Calculating Standardized Results"
+[1] "Calculating SRMR"
+elapsed 
+   0.89 
+Both +1 SE                  : AD_fix=0.03238 PD_fix=0.03987 -> est=0.00696 SE=0.00276 Z=2.525 P=0.01156  CFI=0.939
+[1] "Running primary model"
+[1] "Calculating Standardized Results"
+[1] "Calculating SRMR"
+elapsed 
+   1.05 
+AD-1SE, PD+1SE              : AD_fix=0.01501 PD_fix=0.03987 -> est=0.00744 SE=0.00277 Z=2.688 P=0.00718  CFI=0.959
+[1] "Running primary model"
+[1] "Calculating Standardized Results"
+[1] "Calculating SRMR"
+elapsed 
+   1.05 
+AD+1SE, PD-1SE              : AD_fix=0.03238 PD_fix=-0.00096 -> est=0.00594 SE=0.00221 Z=2.693 P=0.00709  CFI=1.000
+[1] "Running primary model"
+[1] "Calculating Standardized Results"
+[1] "Calculating SRMR"
+elapsed 
+   1.08 
+Both x0.5                   : AD_fix=0.01185 PD_fix=0.00973 -> est=0.00590 SE=0.00227 Z=2.592 P=0.00954  CFI=0.986
+[1] "Running primary model"
+[1] "Calculating Standardized Results"
+[1] "Calculating SRMR"
+elapsed 
+   1.23 
+Both x1.5                   : AD_fix=0.03554 PD_fix=0.02918 -> est=0.00622 SE=0.00254 Z=2.452 P=0.01419  CFI=0.978
+
+Written: C:/AD_Schizo/results/genomic_sem/m4_fixed_variance_sensitivity.tsv
+7 of 7 fits converged; P range 0.0071-0.0142; estimate range 0.00590-0.00744

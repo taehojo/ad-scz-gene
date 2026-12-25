@@ -1,0 +1,294 @@
+gene	disorder	level	counted	reason_not_counted	pmid	first_author	date	journal	trait	trait_class	snp	p_value	name_in_catalog	mapped_gene	n_reported_genes
+ALDOA	SCZ	REPORTED GENE(S)	yes		25056061	Ripke S	2014-07-22	Nature	Schizophrenia	own	rs12691307	5E-11	ALDOA	KCTD13-DT	16
+ALDOA	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs8054556	4E-10	ALDOA	TMEM219	16
+ALDOA	SCZ	REPORTED GENE(S)	yes		29483656	Pardinas AF	2018-02-26	Nat Genet	Schizophrenia	own	rs11646127	6E-13	ALDOA	TMEM219	16
+ARL17B	AD	MAPPED_GENE	yes		25778476	Jun G	2015-03-17	Mol Psychiatry	Alzheimer's disease in APOE e4- carriers	own	rs2732703	6E-9	ARL17B	ARL17B	
+ARL17B	AD	MAPPED_GENE	no	P not below 5e-8	31473137	Moreno-Grau S	2019-08-13	Alzheimers Dement	Alzheimer's disease	own	rs2732703	1E-7	ARL17B	ARL17B	
+ARL17B	AD	MAPPED_GENE	no	P not below 5e-8	33637690	He L	2021-02-26	Transl Psychiatry	Alzheimer's disease (age of onset) in APOE e4 non-carriers	own	rs2732703	3E-6	ARL17B	ARL17B	
+ARL17B	SCZ	MAPPED_GENE	yes		37467357	Tang M	2023-07-19	Schizophr Bull	Schizophrenia or ER positive breast cancer (pleiotropy)	cross_trait	rs2532363	4E-15	ARL17B	MAPK8IP1P1 - ARL17B	
+ARL17B	SCZ	MAPPED_GENE	yes		39753749	Dang X	2025-01-03	Nat Hum Behav	Schizophrenia	own	rs62073157	2E-10	ARL17B	MAPK8IP1P1 - ARL17B	
+ASPHD1	SCZ	REPORTED GENE(S)	yes		25056061	Ripke S	2014-07-22	Nature	Schizophrenia	own	rs12691307	5E-11	ASPHD1	KCTD13-DT	16
+ASPHD1	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs8054556	4E-10	ASPHD1	TMEM219	16
+ASPHD1	SCZ	REPORTED GENE(S)	yes		28991256	Li Z	2017-10-09	Nat Genet	Schizophrenia	own	rs3814881	8E-13	ASPHD1	TAOK2	10
+ASPHD1	SCZ	REPORTED GENE(S)	yes		29483656	Pardinas AF	2018-02-26	Nat Genet	Schizophrenia	own	rs11646127	6E-13	ASPHD1	TMEM219	16
+BTNL2	AD	MAPPED_GENE	yes		39998322	Willett JDS	2025-02-01	Alzheimers Dement	Alzheimer's disease or family history of Alzheimer's disease	own	rs3793127	2E-9	BTNL2	TSBP1-AS1, BTNL2	
+BTNL2	AD	MAPPED_GENE	no	P not below 5e-8	39129223	Zhang YR	2024-08-11	Alzheimers Dement	Alzheimer's disease, proxy Alzheimer's disease or related dementias	own	rs9268480	2E-6	BTNL2	TSBP1-AS1, BTNL2	
+BTNL2	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs114086406	1E-12	BTNL2	TSBP1-AS1	6
+BTNL2	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs114882497	2E-16	BTNL2	TSBP1-AS1 - HLA-DRA	7
+BTNL2	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs115558405	2E-13	BTNL2	TSBP1, TSBP1-AS1	10
+BTNL2	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs116047537	2E-9	BTNL2	TSBP1-AS1 - HLA-DRA	7
+BTNL2	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs116460775	2E-10	BTNL2	NOTCH4 - TSBP1-AS1	8
+BTNL2	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs140865314	2E-12	BTNL2	PBX2	10
+BTNL2	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs149721896	3E-11	BTNL2	TSBP1-AS1 - HLA-DRA	9
+BTNL2	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs2760981	4E-11	BTNL2	HLA-DRB1 - HLA-DQA1	8
+BTNL2	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs115035678	1E-14	BTNL2	TSBP1-AS1	103
+BTNL2	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs115052633	2E-12	BTNL2	PRRC2A	75
+BTNL2	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs115344853	4E-14	BTNL2	NOTCH4	46
+BTNL2	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs115497191	4E-14	BTNL2	HLA-DMB	46
+BTNL2	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs116633139	6E-18	BTNL2	HLA-DQB1 - MTCO3P1	74
+BTNL2	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs140502984	5E-15	BTNL2	HCP5, MICB-DT	126
+BTNL2	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs145547914	3E-15	BTNL2	NOTCH4 - TSBP1-AS1	52
+BTNL2	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs180778602	4E-12	BTNL2	HLA-DRB5 - RNU1-61P	29
+BTNL2	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs369637	2E-10	BTNL2	TNXB	114
+CLU	AD	MAPPED_GENE	yes		19734902	Harold D	2009-09-06	Nat Genet	Alzheimer's disease	own	rs11136000	9E-10	CLU	CLU	1
+CLU	AD	MAPPED_GENE	yes		19734903	Lambert JC	2009-09-06	Nat Genet	Alzheimer's disease	own	rs2279590; rs11136000; rs9331888	6E-10	CLU	CLU; CLU; CLU	1
+CLU	AD	MAPPED_GENE	yes		21627779	Antunez C	2011-05-31	Genome Med	Alzheimer's disease	own	rs569214	4E-8	CLU	CLU - SCARA3	1
+CLU	AD	MAPPED_GENE	yes		24162737	Lambert JC	2013-10-27	Nat Genet	Alzheimer's disease (late onset)	own	rs9331896	3E-25	CLU	CLU	1
+CLU	AD	MAPPED_GENE	yes		25778476	Jun G	2015-03-17	Mol Psychiatry	Alzheimer's disease in APOE e4+ carriers	own	rs9331896	3E-9	CLU	CLU	1
+CLU	AD	MAPPED_GENE	yes		28714976	Sims R	2017-09-01	Nat Genet	Alzheimer's disease (late onset)	own	rs1532278	6E-10	CLU	CLU	1
+CLU	AD	MAPPED_GENE	yes		29777097	Marioni RE	2018-05-18	Transl Psychiatry	Alzheimer's disease or family history of Alzheimer's disease	own	rs4236673	4E-25	CLU	CLU	
+CLU	AD	MAPPED_GENE	yes		30617256	Jansen IE	2019-01-07	Nat Genet	Family history of Alzheimer's disease	own	rs1532278	7E-9	CLU	CLU	2
+CLU	AD	MAPPED_GENE	yes		30617256	Jansen IE	2019-01-07	Nat Genet	Alzheimer's disease (late onset)	own	rs4236673	6E-20	CLU	CLU	2
+CLU	AD	MAPPED_GENE	yes		30617256	Jansen IE	2019-01-07	Nat Genet	Alzheimer's disease or family history of Alzheimer's disease	own	rs4236673	3E-19	CLU	CLU	2
+CLU	AD	MAPPED_GENE	yes		30617256	Jansen IE	2019-01-07	Nat Genet	Alzheimer's disease (late onset)	own	rs9331896	1E-18	CLU	CLU	1
+CLU	AD	MAPPED_GENE	yes		30617256	Jansen IE	2019-01-07	Nat Genet	Alzheimer's disease or family history of Alzheimer's disease	own	rs9331896	7E-17	CLU	CLU	1
+CLU	AD	MAPPED_GENE	yes		30805717	Zhu Z	2019-02-25	Hum Genet	Alzheimer's disease or fasting insulin levels (pleiotropy)	cross_trait	rs2279590	1E-17	CLU	CLU	2
+CLU	AD	MAPPED_GENE	yes		31473137	Moreno-Grau S	2019-08-13	Alzheimers Dement	Alzheimer's disease	own	rs9331896	6E-15	CLU	CLU	1
+CLU	AD	MAPPED_GENE	yes		33589840	Schwartzentruber J	2021-02-15	Nat Genet	Alzheimer's disease or family history of Alzheimer's disease	own	rs867230	8E-26	CLU	CLU	1
+CLU	AD	MAPPED_GENE	yes		34493870	Wightman DP	2021-09-07	Nat Genet	Late-onset Alzheimer's disease	own	rs1532278	2E-22	CLU	CLU	
+CLU	AD	MAPPED_GENE	yes		34743297	Kulminski AM	2021-11-06	Geroscience	Alzheimer's disease or educational attainment (pleiotropy)	cross_trait	rs7982	3E-16	CLU	CLU	
+CLU	AD	MAPPED_GENE	yes		35379992	Bellenguez C	2022-04-04	Nat Genet	Alzheimer's disease	own	rs11787077	2E-44	CLU	CLU	
+CLU	AD	MAPPED_GENE	yes		35589863	Gouveia C	2022-05-19	Sci Rep	Alzheimer’s disease polygenic risk score (upper quantile vs lower quantile)	polygenic_score	rs525716	3E-9	CLU	CLU - SCARA3	
+CLU	AD	MAPPED_GENE	yes		37198259	Lake J	2023-05-18	Mol Psychiatry	Alzheimer's disease	own	rs1532276	2E-37	CLU	CLU	
+CLU	AD	MAPPED_GENE	yes		37985413	Dalmasso MC	2023-11-20	Alzheimers Dement	Alzheimer's disease	own	rs11787077	6E-34	CLU	CLU	
+CLU	AD	MAPPED_GENE	yes		39129223	Zhang YR	2024-08-11	Alzheimers Dement	Alzheimer's disease, proxy Alzheimer's disease or related dementias	own	rs7982	4E-13	CLU	CLU	
+CLU	AD	MAPPED_GENE	yes		39537608	Koskeridis F	2024-11-13	Nat Commun	Alzheimer's disease (MTAG)	cross_trait	rs11787077	6E-13	CLU	CLU	
+CLU	AD	MAPPED_GENE	yes		39537608	Koskeridis F	2024-11-13	Nat Commun	Alzheimer's disease (MTAG)	cross_trait	rs1532276	1E-10	CLU	CLU	
+CLU	AD	MAPPED_GENE	yes		39537608	Koskeridis F	2024-11-13	Nat Commun	Alzheimer's disease (MTAG)	cross_trait	rs1532278	9E-17	CLU	CLU	
+CLU	AD	MAPPED_GENE	yes		39537608	Koskeridis F	2024-11-13	Nat Commun	Alzheimer's disease (MTAG)	cross_trait	rs4236673	4E-16	CLU	CLU	
+CLU	AD	MAPPED_GENE	yes		39537608	Koskeridis F	2024-11-13	Nat Commun	Alzheimer's disease (MTAG)	cross_trait	rs4236673	1E-18	CLU	CLU	
+CLU	AD	MAPPED_GENE	yes		40676597	Rajabli F	2025-07-17	Genome Biol	Alzheimer's disease	own	rs1532278	4E-8	CLU	CLU	
+CLU	AD	MAPPED_GENE	yes		42237039	EADB	2026-06-03	Nat Genet	Alzheimer's disease	own	rs1532276	2E-34	CLU	CLU	
+CLU	AD	MAPPED_GENE	yes		42237039	EADB	2026-06-03	Nat Genet	Alzheimer's disease or related dementias	own	rs1532276	1E-43	CLU	CLU	
+CLU	AD	MAPPED_GENE	yes		42237039	EADB	2026-06-03	Nat Genet	Alzheimer's disease, proxy Alzheimer's disease or related dementias	own	rs1532276	1E-47	CLU	CLU	
+CLU	AD	MAPPED_GENE	yes		42237039	EADB	2026-06-03	Nat Genet	Alzheimer's disease	own	rs9331896	1E-34	CLU	CLU	
+CLU	AD	MAPPED_GENE	yes		42237039	EADB	2026-06-03	Nat Genet	Alzheimer's disease or related dementias	own	rs9331896	1E-42	CLU	CLU	
+CLU	AD	REPORTED GENE(S)	yes		33589840	Schwartzentruber J	2021-02-15	Nat Genet	Alzheimer's disease or family history of Alzheimer's disease	own	rs73223431	2E-15	CLU	PTK2B	1
+CLU	AD	MAPPED_GENE	no	P not below 5e-8	21460841	Naj AC	2011-04-03	Nat Genet	Alzheimer's disease (late onset)	own	rs1532278	8E-8	CLU	CLU	1
+CLU	AD	MAPPED_GENE	no	P not below 5e-8	25778476	Jun G	2015-03-17	Mol Psychiatry	Alzheimer's disease in APOE e4- carriers	own	rs2279590	2E-6	CLU	CLU	1
+CLU	AD	MAPPED_GENE	no	P not below 5e-8	29777097	Marioni RE	2018-05-18	Transl Psychiatry	Family history of Alzheimer's disease	own	rs4236673	1E-7	CLU	CLU	
+CLU	AD	MAPPED_GENE	no	P not below 5e-8	29777097	Marioni RE	2018-05-18	Transl Psychiatry	Alzheimer's disease or family history of Alzheimer's disease	own	rs485902	5E-8	CLU	CLU - SCARA3	
+CLU	AD	MAPPED_GENE	no	P not below 5e-8	29777097	Marioni RE	2018-05-18	Transl Psychiatry	Alzheimer's disease or family history of Alzheimer's disease	own	rs576748	5E-8	CLU	CLU - SCARA3	
+CLU	AD	MAPPED_GENE	no	P not below 5e-8	29777097	Marioni RE	2018-05-18	Transl Psychiatry	Family history of Alzheimer's disease	own	rs9331896	2E-7	CLU	CLU	
+CLU	AD	MAPPED_GENE	no	P not below 5e-8	29777097	Marioni RE	2018-05-18	Transl Psychiatry	Maternal history of Alzheimer's disease	own	rs9331896	1E-6	CLU	CLU	
+CLU	AD	MAPPED_GENE	no	P not below 5e-8	29777097	Marioni RE	2018-05-18	Transl Psychiatry	Alzheimer's disease or family history of Alzheimer's disease	own	rs9331908	5E-8	CLU	CLU	
+CLU	AD	MAPPED_GENE	no	P not below 5e-8	30617256	Jansen IE	2019-01-07	Nat Genet	Family history of Alzheimer's disease	own	rs9331896	6E-8	CLU	CLU	1
+CLU	AD	MAPPED_GENE	no	P not below 5e-8	33637690	He L	2021-02-26	Transl Psychiatry	Alzheimer's disease (age of onset)	own	rs7982	1E-7	CLU	CLU	
+CLU	AD	MAPPED_GENE	no	P not below 5e-8	35851147	Adewuyi EO	2022-07-18	Commun Biol	Alzheimer's disease or peptic ulcer disease	cross_trait	rs4732732	3E-7	CLU	CLU - SCARA3	
+CLU	SCZ	REPORTED GENE(S)	yes		25056061	Ripke S	2014-07-22	Nature	Schizophrenia	own	rs73229090	2E-8	CLU	GULOP	2
+CLU	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs56223946	3E-9	CLU	EPHX2 - GULOP	7
+CLU	SCZ	REPORTED GENE(S)	yes		29483656	Pardinas AF	2018-02-26	Nat Genet	Schizophrenia	own	rs11783093	8E-12	CLU	GULOP	5
+CLU	SCZ	REPORTED GENE(S)	yes		31835028	Cross-Disorder Group of the Psychiatric Genomics Consortium	2019-12-01	Cell	Anorexia nervosa, attention-deficit/hyperactivity disorder, autism spectrum disorder, bipolar disorder, major depression, obsessive-compulsive disorder, schizophrenia, or Tourette syndrome (pleiotropy)	cross_trait	rs188099135	3E-8	CLU	EPHX2 - GULOP	2
+CRHR1	AD	MAPPED_GENE	yes		35589863	Gouveia C	2022-05-19	Sci Rep	Alzheimer’s disease polygenic risk score (upper quantile vs lower quantile)	polygenic_score	rs55938136	1E-14	LINC02210-CRHR1	LINC02210-CRHR1	
+CRHR1	AD	MAPPED_GENE	no	P not below 5e-8	25778476	Jun G	2015-03-17	Mol Psychiatry	Alzheimer's disease in APOE e4- carriers	own	rs7207400	5E-6	LINC02210-CRHR1	LINC02210-CRHR1	1
+CRHR1	AD	MAPPED_GENE	no	P not below 5e-8	34743297	Kulminski AM	2021-11-06	Geroscience	Alzheimer's disease or educational attainment (pleiotropy)	cross_trait	rs111609130	2E-7	LINC02210-CRHR1	LINC02210-CRHR1	
+CRHR1	SCZ	MAPPED_GENE	yes		31374203	Lam M	2019-08-01	Am J Hum Genet	Cognitive ability, years of educational attainment or schizophrenia (pleiotropy)	cross_trait	rs35076622	3E-12	LINC02210-CRHR1	LINC02210-CRHR1	
+CRHR1	SCZ	MAPPED_GENE	yes		33169155	Bigdeli TB	2020-11-10	Schizophr Bull	Schizophrenia	own	rs1635298	3E-8	LINC02210-CRHR1	LINC02210-CRHR1	1
+CRHR1	SCZ	MAPPED_GENE	no	P not below 5e-8	35396580	Trubetskoy V	2022-04-08	Nature	Schizophrenia	own	rs35909029	1E-7	LINC02210-CRHR1	LINC02210-CRHR1	
+DOC2A	AD	MAPPED_GENE	yes		33541420	Bone WP	2021-02-04	Alzheimers Res Ther	Alzheimer's disease or LDL levels (pleiotropy)	cross_trait	rs11642612	2E-8	DOC2A	DOC2A	
+DOC2A	AD	MAPPED_GENE	yes		35379992	Bellenguez C	2022-04-04	Nat Genet	Alzheimer's disease	own	rs1140239	3E-13	DOC2A	DOC2A	
+DOC2A	AD	MAPPED_GENE	yes		35589863	Gouveia C	2022-05-19	Sci Rep	Alzheimer’s disease polygenic risk score (upper quantile vs lower quantile)	polygenic_score	rs12921753	3E-12	DOC2A	DOC2A	
+DOC2A	AD	MAPPED_GENE	yes		37198259	Lake J	2023-05-18	Mol Psychiatry	Alzheimer's disease	own	rs1140239	2E-11	DOC2A	DOC2A	
+DOC2A	AD	MAPPED_GENE	yes		37985413	Dalmasso MC	2023-11-20	Alzheimers Dement	Alzheimer's disease	own	rs1140239	2E-12	DOC2A	DOC2A	
+DOC2A	AD	MAPPED_GENE	yes		42237039	EADB	2026-06-03	Nat Genet	Alzheimer's disease	own	rs1140239	2E-10	DOC2A	DOC2A	
+DOC2A	AD	MAPPED_GENE	yes		42237039	EADB	2026-06-03	Nat Genet	Alzheimer's disease or related dementias	own	rs1140239	5E-11	DOC2A	DOC2A	
+DOC2A	AD	MAPPED_GENE	yes		42237039	EADB	2026-06-03	Nat Genet	Alzheimer's disease, proxy Alzheimer's disease or related dementias	own	rs1140239	4E-12	DOC2A	DOC2A	
+DOC2A	SCZ	REPORTED GENE(S)	yes		25056061	Ripke S	2014-07-22	Nature	Schizophrenia	own	rs12691307	5E-11	DOC2A	KCTD13-DT	16
+DOC2A	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs8054556	4E-10	DOC2A	TMEM219	16
+DOC2A	SCZ	REPORTED GENE(S)	yes		28991256	Li Z	2017-10-09	Nat Genet	Schizophrenia	own	rs3814881	8E-13	DOC2A	TAOK2	10
+DOC2A	SCZ	REPORTED GENE(S)	yes		29483656	Pardinas AF	2018-02-26	Nat Genet	Schizophrenia	own	rs11646127	6E-13	DOC2A	TMEM219	16
+FIMP1	SCZ	REPORTED GENE(S)	yes		25056061	Ripke S	2014-07-22	Nature	Schizophrenia	own	rs12691307	5E-11	C16orf92	KCTD13-DT	16
+FIMP1	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs8054556	4E-10	C16orf92	TMEM219	16
+FIMP1	SCZ	REPORTED GENE(S)	yes		29483656	Pardinas AF	2018-02-26	Nat Genet	Schizophrenia	own	rs11646127	6E-13	C16orf92	TMEM219	16
+GDPD3	SCZ	REPORTED GENE(S)	yes		25056061	Ripke S	2014-07-22	Nature	Schizophrenia	own	rs12691307	5E-11	GDPD3	KCTD13-DT	16
+GDPD3	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs8054556	4E-10	GDPD3	TMEM219	16
+GDPD3	SCZ	REPORTED GENE(S)	yes		29483656	Pardinas AF	2018-02-26	Nat Genet	Schizophrenia	own	rs11646127	6E-13	GDPD3	TMEM219	16
+HIRIP3	SCZ	REPORTED GENE(S)	yes		25056061	Ripke S	2014-07-22	Nature	Schizophrenia	own	rs12691307	5E-11	HIRIP3	KCTD13-DT	16
+HIRIP3	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs8054556	4E-10	HIRIP3	TMEM219	16
+HIRIP3	SCZ	REPORTED GENE(S)	yes		29483656	Pardinas AF	2018-02-26	Nat Genet	Schizophrenia	own	rs11646127	6E-13	HIRIP3	TMEM219	16
+HLA-DQB1	AD	MAPPED_GENE	yes		42237039	EADB	2026-06-03	Nat Genet	Alzheimer's disease	own	rs34751870	2E-9	HLA-DQB1	HLA-DQB1 - MTCO3P1	
+HLA-DQB1	AD	MAPPED_GENE	yes		42237039	EADB	2026-06-03	Nat Genet	Alzheimer's disease or related dementias	own	rs34751870	5E-17	HLA-DQB1	HLA-DQB1 - MTCO3P1	
+HLA-DQB1	AD	MAPPED_GENE	yes		42237039	EADB	2026-06-03	Nat Genet	Alzheimer's disease	own	rs9275207	4E-15	HLA-DQB1	HLA-DQB1 - MTCO3P1	
+HLA-DQB1	AD	MAPPED_GENE	yes		42237039	EADB	2026-06-03	Nat Genet	Alzheimer's disease or related dementias	own	rs9275207	2E-19	HLA-DQB1	HLA-DQB1 - MTCO3P1	
+HLA-DQB1	SCZ	MAPPED_GENE	yes		26198764	Goes FS	2015-07-21	Am J Med Genet B Neuropsychiatr Genet	Schizophrenia	own	rs9274623	6E-19	HLA-DQB1	HLA-DQB1	
+HLA-DQB1	SCZ	MAPPED_GENE	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs116633139	6E-18	HLA-DQB1	HLA-DQB1 - MTCO3P1	74
+HLA-DQB1	SCZ	MAPPED_GENE	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs145607970	1E-8	HLA-DQB1	HLA-DQA1 - HLA-DQB1	
+HLA-DQB1	SCZ	MAPPED_GENE	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs147875011	3E-10	HLA-DQB1	HLA-DQB1 - MTCO3P1	2
+HLA-DQB1	SCZ	MAPPED_GENE	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs17843707	7E-11	HLA-DQB1	HLA-DQA1 - HLA-DQB1	1
+HLA-DQB1	SCZ	MAPPED_GENE	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs9274299	4E-13	HLA-DQB1	HLA-DQB1	5
+HLA-DQB1	SCZ	MAPPED_GENE	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs9274390	2E-14	HLA-DQB1	HLA-DQB1	1
+HLA-DQB1	SCZ	MAPPED_GENE	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs9274657	1E-8	HLA-DQB1	HLA-DQB1 - MTCO3P1	4
+HLA-DQB1	SCZ	MAPPED_GENE	yes		30285260	Ikeda M	2018-10-03	Schizophr Bull	Schizophrenia	own	rs77296290	4E-19	HLA-DQB1	HLA-DQB1	1
+HLA-DQB1	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs114771361	5E-10	HLA-DQB1	MTCO3P1	2
+HLA-DQB1	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs115443066	4E-9	HLA-DQB1	HLA-DQA1	2
+HLA-DQB1	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs116139966	1E-9	HLA-DQB1	HLA-DQA1	4
+HLA-DQB1	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs149721896	3E-11	HLA-DQB1	TSBP1-AS1 - HLA-DRA	9
+HLA-DQB1	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs78110044	3E-14	HLA-DQB1	HLA-DRB6, HLA-DRB6	4
+HLA-DQB1	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs9273177	1E-13	HLA-DQB1	HLA-DQA1	2
+HLA-DQB1	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs115035678	1E-14	HLA-DQB1	TSBP1-AS1	103
+HLA-DQB1	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs115497191	4E-14	HLA-DQB1	HLA-DMB	46
+HLA-DQB1	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs145547914	3E-15	HLA-DQB1	NOTCH4 - TSBP1-AS1	52
+HLA-DQB1	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs180778602	4E-12	HLA-DQB1	HLA-DRB5 - RNU1-61P	29
+HLA-DQB1	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs369637	2E-10	HLA-DQB1	TNXB	114
+HLA-DRA	AD	MAPPED_GENE	yes		30617256	Jansen IE	2019-01-07	Nat Genet	Alzheimer's disease or family history of Alzheimer's disease	own	rs9469112	1E-10	HLA-DRA	HLA-DRA - HLA-DRB9	1
+HLA-DRA	AD	MAPPED_GENE	yes		35851147	Adewuyi EO	2022-07-18	Commun Biol	Alzheimer's disease or gastroesophageal reflux disease	cross_trait	rs28895026	2E-8	HLA-DRA	TSBP1-AS1 - HLA-DRA	
+HLA-DRA	AD	MAPPED_GENE	yes		35851147	Adewuyi EO	2022-07-18	Commun Biol	Alzheimer's disease or gastroesophageal reflux disease and/or peptic ulcer disease	cross_trait	rs28895026	5E-9	HLA-DRA	TSBP1-AS1 - HLA-DRA	
+HLA-DRA	AD	MAPPED_GENE	yes		39998322	Willett JDS	2025-02-01	Alzheimers Dement	Alzheimer's disease or family history of Alzheimer's disease	own	rs9268522	5E-9	HLA-DRA	TSBP1-AS1 - HLA-DRA	
+HLA-DRA	AD	MAPPED_GENE	yes		39998322	Willett JDS	2025-02-01	Alzheimers Dement	Alzheimer's disease or family history of Alzheimer's disease	own	rs9268627	7E-9	HLA-DRA	TSBP1-AS1 - HLA-DRA	
+HLA-DRA	AD	MAPPED_GENE	yes		42237039	EADB	2026-06-03	Nat Genet	Alzheimer's disease	own	rs9469112	7E-10	HLA-DRA	HLA-DRA - HLA-DRB9	
+HLA-DRA	AD	MAPPED_GENE	yes		42237039	EADB	2026-06-03	Nat Genet	Alzheimer's disease or related dementias	own	rs9469112	3E-16	HLA-DRA	HLA-DRA - HLA-DRB9	
+HLA-DRA	AD	MAPPED_GENE	yes		42237039	EADB	2026-06-03	Nat Genet	Alzheimer's disease, proxy Alzheimer's disease or related dementias	own	rs9469112	2E-17	HLA-DRA	HLA-DRA - HLA-DRB9	
+HLA-DRA	AD	MAPPED_GENE	no	P not below 5e-8	35851147	Adewuyi EO	2022-07-18	Commun Biol	Alzheimer's disease or gastroesophageal reflux disease and/or peptic ulcer disease	cross_trait	rs28732222	1E-7	HLA-DRA	HLA-DRA - HLA-DRB9	
+HLA-DRA	SCZ	MAPPED_GENE	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs114882497	2E-16	HLA-DRA	TSBP1-AS1 - HLA-DRA	7
+HLA-DRA	SCZ	MAPPED_GENE	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs116047537	2E-9	HLA-DRA	TSBP1-AS1 - HLA-DRA	7
+HLA-DRA	SCZ	MAPPED_GENE	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs149721896	3E-11	HLA-DRA	TSBP1-AS1 - HLA-DRA	9
+HLA-DRA	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs111639056	2E-15	HLA-DRA	HLA-DRB6 - HLA-DRB1	5
+HLA-DRA	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs114086406	1E-12	HLA-DRA	TSBP1-AS1	6
+HLA-DRA	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs115558405	2E-13	HLA-DRA	TSBP1, TSBP1-AS1	10
+HLA-DRA	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs116460775	2E-10	HLA-DRA	NOTCH4 - TSBP1-AS1	8
+HLA-DRA	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs140865314	2E-12	HLA-DRA	PBX2	10
+HLA-DRA	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs2760981	4E-11	HLA-DRA	HLA-DRB1 - HLA-DQA1	8
+HLA-DRA	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs9269271	4E-15	HLA-DRA	HLA-DRB6 - HLA-DRB1	4
+HLA-DRA	SCZ	MAPPED_GENE	no	P not below 5e-8	38336841	Liao Y	2024-02-09	Mol Psychiatry	Triglycerides level in antipsychotic-treated schizophrenia (6-week)	in_patients	rs147727030	3E-6	HLA-DRA	HLA-DRA - HLA-DRB9	
+HLA-DRA	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs115035678	1E-14	HLA-DRA	TSBP1-AS1	103
+HLA-DRA	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs115052633	2E-12	HLA-DRA	PRRC2A	75
+HLA-DRA	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs115497191	4E-14	HLA-DRA	HLA-DMB	46
+HLA-DRA	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs116633139	6E-18	HLA-DRA	HLA-DQB1 - MTCO3P1	74
+HLA-DRA	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs140502984	5E-15	HLA-DRA	HCP5, MICB-DT	126
+HLA-DRA	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs145547914	3E-15	HLA-DRA	NOTCH4 - TSBP1-AS1	52
+HLA-DRA	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs180778602	4E-12	HLA-DRA	HLA-DRB5 - RNU1-61P	29
+HLA-DRA	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs369637	2E-10	HLA-DRA	TNXB	114
+INO80E	SCZ	REPORTED GENE(S)	yes		25056061	Ripke S	2014-07-22	Nature	Schizophrenia	own	rs12691307	5E-11	INO80E	KCTD13-DT	16
+INO80E	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs8054556	4E-10	INO80E	TMEM219	16
+INO80E	SCZ	REPORTED GENE(S)	yes		28991256	Li Z	2017-10-09	Nat Genet	Schizophrenia	own	rs3814881	8E-13	INO80E	TAOK2	10
+INO80E	SCZ	REPORTED GENE(S)	yes		29483656	Pardinas AF	2018-02-26	Nat Genet	Schizophrenia	own	rs11646127	6E-13	INO80E	TMEM219	16
+KANSL1	AD	MAPPED_GENE	yes		34743297	Kulminski AM	2021-11-06	Geroscience	Alzheimer's disease or educational attainment (pleiotropy)	cross_trait	rs143364530	3E-8	KANSL1	KANSL1	
+KANSL1	AD	MAPPED_GENE	yes		35589863	Gouveia C	2022-05-19	Sci Rep	Alzheimer’s disease polygenic risk score (upper quantile vs lower quantile)	polygenic_score	rs2696697	5E-16	KANSL1	KANSL1	
+KANSL1	AD	REPORTED GENE(S)	yes		25778476	Jun G	2015-03-17	Mol Psychiatry	Alzheimer's disease in APOE e4- carriers	own	rs2732703	6E-9	KANSL1	ARL17B	3
+KANSL1	SCZ	MAPPED_GENE	yes		35396580	Trubetskoy V	2022-04-08	Nature	Schizophrenia	own	rs2696466	3E-11	KANSL1	KANSL1	
+KCTD13	SCZ	REPORTED GENE(S)	yes		25056061	Ripke S	2014-07-22	Nature	Schizophrenia	own	rs12691307	5E-11	KCTD13	KCTD13-DT	16
+KCTD13	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs8054556	4E-10	KCTD13	TMEM219	16
+KCTD13	SCZ	REPORTED GENE(S)	yes		28991256	Li Z	2017-10-09	Nat Genet	Schizophrenia	own	rs3814881	8E-13	KCTD13	TAOK2	10
+KCTD13	SCZ	REPORTED GENE(S)	yes		29483656	Pardinas AF	2018-02-26	Nat Genet	Schizophrenia	own	rs11646127	6E-13	KCTD13	TMEM219	16
+KCTD13	SCZ	REPORTED GENE(S)	yes		30285260	Ikeda M	2018-10-03	Schizophr Bull	Schizophrenia	own	rs12691307	2E-10	KCTD13	KCTD13-DT	1
+KCTD13	SCZ	REPORTED GENE(S)	yes		31835028	Cross-Disorder Group of the Psychiatric Genomics Consortium	2019-12-01	Cell	Anorexia nervosa, attention-deficit/hyperactivity disorder, autism spectrum disorder, bipolar disorder, major depression, obsessive-compulsive disorder, schizophrenia, or Tourette syndrome (pleiotropy)	cross_trait	rs8054556	4E-11	KCTD13	TMEM219	2
+KCTD13	SCZ	none	no	mapped to another gene	26198764	Goes FS	2015-07-21	Am J Med Genet B Neuropsychiatr Genet	Schizophrenia	own	rs12691307	2E-10	KCTD13-DT	KCTD13-DT	
+KCTD13	SCZ	none	no	mapped to another gene	31268507	Periyasamy S	2019-07-03	JAMA Psychiatry	Schizophrenia	own	rs12691307	4E-10	KCTD13-DT	KCTD13-DT	
+KCTD13	SCZ	none	no	mapped to another gene	32606422	Wu Y	2020-06-30	Transl Psychiatry	Schizophrenia (MTAG)	cross_trait	rs12691307	5E-10	KCTD13-DT	KCTD13-DT	
+LRRC37A	AD	REPORTED GENE(S)	yes		25778476	Jun G	2015-03-17	Mol Psychiatry	Alzheimer's disease in APOE e4- carriers	own	rs2732703	6E-9	LRRC27A	ARL17B	3
+MAPT	AD	MAPPED_GENE	yes		34743297	Kulminski AM	2021-11-06	Geroscience	Alzheimer's disease or educational attainment (pleiotropy)	cross_trait	rs113568679	7E-9	MAPT	MAPT	
+MAPT	AD	MAPPED_GENE	yes		42237039	EADB	2026-06-03	Nat Genet	Alzheimer's disease	own	rs62062271	1E-10	MAPT	MAPT	
+MAPT	AD	MAPPED_GENE	yes		42237039	EADB	2026-06-03	Nat Genet	Alzheimer's disease or related dementias	own	rs62062271	9E-16	MAPT	MAPT	
+MAPT	AD	MAPPED_GENE	yes		42237039	EADB	2026-06-03	Nat Genet	Alzheimer's disease, proxy Alzheimer's disease or related dementias	own	rs62062271	7E-15	MAPT	MAPT	
+MAPT	AD	MAPPED_GENE	yes		42237039	EADB	2026-06-03	Nat Genet	Alzheimer's disease	own	rs8712	2E-10	MAPT	MAPT	
+MAPT	AD	MAPPED_GENE	yes		42237039	EADB	2026-06-03	Nat Genet	Alzheimer's disease or related dementias	own	rs8712	9E-16	MAPT	MAPT	
+MAPT	AD	REPORTED GENE(S)	yes		25778476	Jun G	2015-03-17	Mol Psychiatry	Alzheimer's disease in APOE e4- carriers	own	rs2732703	6E-9	MAPT	ARL17B	3
+MAPT	AD	MAPPED_GENE	no	P not below 5e-8	42237039	EADB	2026-06-03	Nat Genet	Alzheimer's disease, proxy Alzheimer's disease or related dementias	own	rs192325801	1E-5	MAPT	MAPT	
+MAPT	AD	REPORTED GENE(S)	no	P not below 5e-8	31473137	Moreno-Grau S	2019-08-13	Alzheimers Dement	Alzheimer's disease	own	rs2732703	1E-7	MAPT	ARL17B	1
+MAPT	AD	none	no	P not below 5e-8	33637690	He L	2021-02-26	Transl Psychiatry	Alzheimer's disease (age of onset) in APOE e4 non-carriers	own	rs12373123	7E-8	MAPT-AS1	SPPL2C, MAPT-AS1	
+MAPT	SCZ	MAPPED_GENE	yes		37467357	Tang M	2023-07-19	Schizophr Bull	Schizophrenia or breast cancer (pleiotropy)	cross_trait	rs62061733	7E-17	MAPT	MAPT	
+NSF	AD	MAPPED_GENE	no	P not below 5e-8	33637690	He L	2021-02-26	Transl Psychiatry	Alzheimer's disease (age of onset) (adjusted for APOE e4 carrier status)	own	rs199533	4E-7	NSF	NSF	
+NSF	AD	MAPPED_GENE	no	P not below 5e-8	33637690	He L	2021-02-26	Transl Psychiatry	Alzheimer's disease (age of onset) in APOE e4 non-carriers	own	rs199533	1E-7	NSF	NSF	
+PPP4C	SCZ	REPORTED GENE(S)	yes		25056061	Ripke S	2014-07-22	Nature	Schizophrenia	own	rs12691307	5E-11	PPP4C	KCTD13-DT	16
+PPP4C	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs8054556	4E-10	PPP4C	TMEM219	16
+PPP4C	SCZ	REPORTED GENE(S)	yes		29483656	Pardinas AF	2018-02-26	Nat Genet	Schizophrenia	own	rs11646127	6E-13	PPP4C	TMEM219	16
+SPPL2C	AD	MAPPED_GENE	no	P not below 5e-8	33637690	He L	2021-02-26	Transl Psychiatry	Alzheimer's disease (age of onset) in APOE e4 non-carriers	own	rs12373123	7E-8	SPPL2C	SPPL2C, MAPT-AS1	
+TAOK2	SCZ	MAPPED_GENE	yes		28991256	Li Z	2017-10-09	Nat Genet	Schizophrenia	own	rs3814881	8E-13	TAOK2	TAOK2	10
+TAOK2	SCZ	MAPPED_GENE	yes		30285260	Ikeda M	2018-10-03	Schizophr Bull	Schizophrenia	own	rs3814881	4E-12	TAOK2	TAOK2	1
+TAOK2	SCZ	MAPPED_GENE	yes		31374203	Lam M	2019-08-01	Am J Hum Genet	Cognitive ability, years of educational attainment or schizophrenia (pleiotropy)	cross_trait	rs3814883	2E-9	TAOK2	TAOK2	1
+TAOK2	SCZ	MAPPED_GENE	yes		31740837	Lam M	2019-11-18	Nat Genet	Schizophrenia	own	rs3814881	7E-12	TAOK2	TAOK2	
+TAOK2	SCZ	MAPPED_GENE	yes		33479212	Yao X	2021-01-21	Transl Psychiatry	Schizophrenia (MTAG)	cross_trait	rs3814883	7E-12	TAOK2	TAOK2	
+TAOK2	SCZ	MAPPED_GENE	yes		35396580	Trubetskoy V	2022-04-08	Nature	Schizophrenia	own	rs9925915	5E-16	TAOK2	TAOK2	
+TAOK2	SCZ	MAPPED_GENE	yes		39753749	Dang X	2025-01-03	Nat Hum Behav	Schizophrenia	own	rs3814881	8E-18	TAOK2	TAOK2	
+TAOK2	SCZ	REPORTED GENE(S)	yes		25056061	Ripke S	2014-07-22	Nature	Schizophrenia	own	rs12691307	5E-11	TAOK2	KCTD13-DT	16
+TAOK2	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs8054556	4E-10	TAOK2	TMEM219	16
+TAOK2	SCZ	REPORTED GENE(S)	yes		29483656	Pardinas AF	2018-02-26	Nat Genet	Schizophrenia	own	rs11646127	6E-13	TAOK2	TMEM219	16
+TBX6	AD	MAPPED_GENE	yes		42237039	EADB	2026-06-03	Nat Genet	Alzheimer's disease	own	rs3833842	8E-11	TBX6	TBX6	
+TBX6	AD	MAPPED_GENE	yes		42237039	EADB	2026-06-03	Nat Genet	Alzheimer's disease or related dementias	own	rs3833842	4E-11	TBX6	TBX6	
+TBX6	SCZ	REPORTED GENE(S)	yes		25056061	Ripke S	2014-07-22	Nature	Schizophrenia	own	rs12691307	5E-11	TBX6	KCTD13-DT	16
+TBX6	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs8054556	4E-10	TBX6	TMEM219	16
+TBX6	SCZ	REPORTED GENE(S)	yes		29483656	Pardinas AF	2018-02-26	Nat Genet	Schizophrenia	own	rs11646127	6E-13	TBX6	TMEM219	16
+TLCD3B	SCZ	REPORTED GENE(S)	yes		25056061	Ripke S	2014-07-22	Nature	Schizophrenia	own	rs12691307	5E-11	FAM57B	KCTD13-DT	16
+TLCD3B	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs8054556	4E-10	FAM57B	TMEM219	16
+TLCD3B	SCZ	REPORTED GENE(S)	yes		28991256	Li Z	2017-10-09	Nat Genet	Schizophrenia	own	rs3814881	8E-13	FAM57B	TAOK2	10
+TLCD3B	SCZ	REPORTED GENE(S)	yes		29483656	Pardinas AF	2018-02-26	Nat Genet	Schizophrenia	own	rs11646127	6E-13	FAM57B	TMEM219	16
+TLCD3B	SCZ	MAPPED_GENE	no	P not below 5e-8	35396580	Trubetskoy V	2022-04-08	Nature	Schizophrenia	own	rs35478648	3E-7	TLCD3B	TLCD3B	
+TMEM219	SCZ	MAPPED_GENE	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs8054556	4E-10	TMEM219	TMEM219	16
+TMEM219	SCZ	MAPPED_GENE	yes		29483656	Pardinas AF	2018-02-26	Nat Genet	Schizophrenia	own	rs11646127	6E-13	TMEM219	TMEM219	16
+TMEM219	SCZ	MAPPED_GENE	yes		31835028	Cross-Disorder Group of the Psychiatric Genomics Consortium	2019-12-01	Cell	Anorexia nervosa, attention-deficit/hyperactivity disorder, autism spectrum disorder, bipolar disorder, major depression, obsessive-compulsive disorder, schizophrenia, or Tourette syndrome (pleiotropy)	cross_trait	rs8054556	4E-11	TMEM219	TMEM219	2
+TMEM219	SCZ	MAPPED_GENE	yes		34159505	Wang H	2021-06-16	Sci China Life Sci	Schizophrenia (MTAG)	cross_trait	rs4788196	2E-10	TMEM219	TMEM219	
+TMEM219	SCZ	MAPPED_GENE	yes		36137488	Ding H	2022-09-06	J Psychosom Res	Obesity class II and Obsesive-compulsive disorder or Schizophrenia	cross_trait	rs4788196	3E-15	TMEM219	TMEM219	
+TMEM219	SCZ	REPORTED GENE(S)	yes		25056061	Ripke S	2014-07-22	Nature	Schizophrenia	own	rs12691307	5E-11	TMEM219	KCTD13-DT	16
+TMEM219	SCZ	REPORTED GENE(S)	yes		28991256	Li Z	2017-10-09	Nat Genet	Schizophrenia	own	rs3814881	8E-13	TMEM219	TAOK2	10
+TSBP1	AD	none	no	P not below 5e-8	34743297	Kulminski AM	2021-11-06	Geroscience	Alzheimer's disease or educational attainment (pleiotropy)	cross_trait	rs140677956	3E-7	TSBP1-AS1	TSBP1-AS1	
+TSBP1	AD	none	no	mapped to another gene	35851147	Adewuyi EO	2022-07-18	Commun Biol	Alzheimer's disease or gastroesophageal reflux disease	cross_trait	rs28895026	2E-8	TSBP1-AS1	TSBP1-AS1 - HLA-DRA	
+TSBP1	AD	none	no	mapped to another gene	35851147	Adewuyi EO	2022-07-18	Commun Biol	Alzheimer's disease or gastroesophageal reflux disease and/or peptic ulcer disease	cross_trait	rs28895026	5E-9	TSBP1-AS1	TSBP1-AS1 - HLA-DRA	
+TSBP1	AD	none	no	P not below 5e-8	39129223	Zhang YR	2024-08-11	Alzheimers Dement	Alzheimer's disease, proxy Alzheimer's disease or related dementias	own	rs9268480	2E-6	TSBP1-AS1	TSBP1-AS1, BTNL2	
+TSBP1	AD	none	no	mapped to another gene	39998322	Willett JDS	2025-02-01	Alzheimers Dement	Alzheimer's disease or family history of Alzheimer's disease	own	rs3793127	2E-9	TSBP1-AS1	TSBP1-AS1, BTNL2	
+TSBP1	AD	none	no	mapped to another gene	39998322	Willett JDS	2025-02-01	Alzheimers Dement	Alzheimer's disease or family history of Alzheimer's disease	own	rs9268455	2E-9	TSBP1-AS1	TSBP1-AS1	
+TSBP1	AD	none	no	mapped to another gene	39998322	Willett JDS	2025-02-01	Alzheimers Dement	Alzheimer's disease or family history of Alzheimer's disease	own	rs9268522	5E-9	TSBP1-AS1	TSBP1-AS1 - HLA-DRA	
+TSBP1	AD	none	no	mapped to another gene	39998322	Willett JDS	2025-02-01	Alzheimers Dement	Alzheimer's disease or family history of Alzheimer's disease	own	rs9268627	7E-9	TSBP1-AS1	TSBP1-AS1 - HLA-DRA	
+TSBP1	SCZ	MAPPED_GENE	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs115558405	2E-13	TSBP1	TSBP1, TSBP1-AS1	10
+TSBP1	SCZ	MAPPED_GENE	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs116254153	4E-11	TSBP1	TSBP1-AS1, TSBP1	1
+TSBP1	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs114882497	2E-16	C6orf10	TSBP1-AS1 - HLA-DRA	7
+TSBP1	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs115165987	5E-11	C6orf10	NOTCH4 - TSBP1-AS1	2
+TSBP1	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs116460775	2E-10	C6orf10	NOTCH4 - TSBP1-AS1	8
+TSBP1	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs140865314	2E-12	C6orf10	PBX2	10
+TSBP1	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs149721896	3E-11	C6orf10	TSBP1-AS1 - HLA-DRA	9
+TSBP1	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs2760981	4E-11	C6orf10	HLA-DRB1 - HLA-DQA1	8
+TSBP1	SCZ	MAPPED_GENE	no	P not below 5e-8	26198764	Goes FS	2015-07-21	Am J Med Genet B Neuropsychiatr Genet	Schizophrenia	own	rs114473235	8E-7	TSBP1	TSBP1, TSBP1-AS1	
+TSBP1	SCZ	REPORTED GENE(S)	no	measured in patients	26876947	Saito T	2016-02-11	Biol Psychiatry	Clozapine-induced agranulocytosis/granulocytopenia in treatment-resistant schizophrenia	in_patients	rs1800625	3E-9	C6orf10	AGER - PBX2	15
+TSBP1	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs114904464	3E-15	C6orf10	FGFR3P1 - ZDHHC20P2	124
+TSBP1	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs115035678	1E-14	C6orf10	TSBP1-AS1	103
+TSBP1	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs115052633	2E-12	C6orf10	PRRC2A	75
+TSBP1	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs115344853	4E-14	C6orf10	NOTCH4	46
+TSBP1	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs115497191	4E-14	C6orf10	HLA-DMB	46
+TSBP1	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs116633139	6E-18	C6orf10	HLA-DQB1 - MTCO3P1	74
+TSBP1	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs140502984	5E-15	C6orf10	HCP5, MICB-DT	126
+TSBP1	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs145547914	3E-15	C6orf10	NOTCH4 - TSBP1-AS1	52
+TSBP1	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs146827975	3E-8	C6orf10	PBX2	66
+TSBP1	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs180778602	4E-12	C6orf10	HLA-DRB5 - RNU1-61P	29
+TSBP1	SCZ	REPORTED GENE(S)	no	list of more than 16 genes	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs369637	2E-10	C6orf10	TNXB	114
+TSBP1	SCZ	none	no	P not below 5e-8	22688191	Bergen SE	2012-06-12	Mol Psychiatry	Bipolar disorder and schizophrenia	cross_trait	rs3117099	3E-6	TSBP1-AS1	TSBP1-AS1	
+TSBP1	SCZ	none	no	mapped to another gene	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs114086406	1E-12	TSBP1-AS1	TSBP1-AS1	
+TSBP1	SCZ	none	no	mapped to another gene	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs116047537	2E-9	TSBP1-AS1	TSBP1-AS1 - HLA-DRA	
+TSBP1	SCZ	none	no	mapped to another gene	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs138748649	1E-12	TSBP1-AS1	NOTCH4 - TSBP1-AS1	
+TSBP1	SCZ	none	no	mapped to another gene	28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs142601889	4E-11	TSBP1-AS1	NOTCH4 - TSBP1-AS1	
+TSBP1-AS1	AD	MAPPED_GENE	yes		35851147	Adewuyi EO	2022-07-18	Commun Biol	Alzheimer's disease or gastroesophageal reflux disease	cross_trait	rs28895026	2E-8	TSBP1-AS1	TSBP1-AS1 - HLA-DRA	
+TSBP1-AS1	AD	MAPPED_GENE	yes		35851147	Adewuyi EO	2022-07-18	Commun Biol	Alzheimer's disease or gastroesophageal reflux disease and/or peptic ulcer disease	cross_trait	rs28895026	5E-9	TSBP1-AS1	TSBP1-AS1 - HLA-DRA	
+TSBP1-AS1	AD	MAPPED_GENE	yes		39998322	Willett JDS	2025-02-01	Alzheimers Dement	Alzheimer's disease or family history of Alzheimer's disease	own	rs3793127	2E-9	TSBP1-AS1	TSBP1-AS1, BTNL2	
+TSBP1-AS1	AD	MAPPED_GENE	yes		39998322	Willett JDS	2025-02-01	Alzheimers Dement	Alzheimer's disease or family history of Alzheimer's disease	own	rs9268455	2E-9	TSBP1-AS1	TSBP1-AS1	
+TSBP1-AS1	AD	MAPPED_GENE	yes		39998322	Willett JDS	2025-02-01	Alzheimers Dement	Alzheimer's disease or family history of Alzheimer's disease	own	rs9268522	5E-9	TSBP1-AS1	TSBP1-AS1 - HLA-DRA	
+TSBP1-AS1	AD	MAPPED_GENE	yes		39998322	Willett JDS	2025-02-01	Alzheimers Dement	Alzheimer's disease or family history of Alzheimer's disease	own	rs9268627	7E-9	TSBP1-AS1	TSBP1-AS1 - HLA-DRA	
+TSBP1-AS1	AD	MAPPED_GENE	no	P not below 5e-8	34743297	Kulminski AM	2021-11-06	Geroscience	Alzheimer's disease or educational attainment (pleiotropy)	cross_trait	rs140677956	3E-7	TSBP1-AS1	TSBP1-AS1	
+TSBP1-AS1	AD	MAPPED_GENE	no	P not below 5e-8	39129223	Zhang YR	2024-08-11	Alzheimers Dement	Alzheimer's disease, proxy Alzheimer's disease or related dementias	own	rs9268480	2E-6	TSBP1-AS1	TSBP1-AS1, BTNL2	
+TSBP1-AS1	SCZ	MAPPED_GENE	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs114086406	1E-12	TSBP1-AS1	TSBP1-AS1	
+TSBP1-AS1	SCZ	MAPPED_GENE	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs114882497	2E-16	TSBP1-AS1	TSBP1-AS1 - HLA-DRA	
+TSBP1-AS1	SCZ	MAPPED_GENE	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs115035678	1E-14	TSBP1-AS1	TSBP1-AS1	
+TSBP1-AS1	SCZ	MAPPED_GENE	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs115165987	5E-11	TSBP1-AS1	NOTCH4 - TSBP1-AS1	
+TSBP1-AS1	SCZ	MAPPED_GENE	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs115558405	2E-13	TSBP1-AS1	TSBP1, TSBP1-AS1	
+TSBP1-AS1	SCZ	MAPPED_GENE	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs116047537	2E-9	TSBP1-AS1	TSBP1-AS1 - HLA-DRA	
+TSBP1-AS1	SCZ	MAPPED_GENE	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs116254153	4E-11	TSBP1-AS1	TSBP1-AS1, TSBP1	
+TSBP1-AS1	SCZ	MAPPED_GENE	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs116460775	2E-10	TSBP1-AS1	NOTCH4 - TSBP1-AS1	
+TSBP1-AS1	SCZ	MAPPED_GENE	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs138748649	1E-12	TSBP1-AS1	NOTCH4 - TSBP1-AS1	
+TSBP1-AS1	SCZ	MAPPED_GENE	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs142601889	4E-11	TSBP1-AS1	NOTCH4 - TSBP1-AS1	
+TSBP1-AS1	SCZ	MAPPED_GENE	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs145547914	3E-15	TSBP1-AS1	NOTCH4 - TSBP1-AS1	
+TSBP1-AS1	SCZ	MAPPED_GENE	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs149721896	3E-11	TSBP1-AS1	TSBP1-AS1 - HLA-DRA	
+TSBP1-AS1	SCZ	MAPPED_GENE	no	P not below 5e-8	22688191	Bergen SE	2012-06-12	Mol Psychiatry	Bipolar disorder and schizophrenia	cross_trait	rs3117099	3E-6	TSBP1-AS1	TSBP1-AS1	
+TSBP1-AS1	SCZ	MAPPED_GENE	no	P not below 5e-8	26198764	Goes FS	2015-07-21	Am J Med Genet B Neuropsychiatr Genet	Schizophrenia	own	rs114473235	8E-7	TSBP1-AS1	TSBP1, TSBP1-AS1	
+WNT3	AD	MAPPED_GENE	yes		34743297	Kulminski AM	2021-11-06	Geroscience	Alzheimer's disease or educational attainment (pleiotropy)	cross_trait	rs199503	2E-8	WNT3	WNT3	
+WNT3	AD	MAPPED_GENE	yes		35379992	Bellenguez C	2022-04-04	Nat Genet	Alzheimer's disease	own	rs199515	9E-13	WNT3	WNT3	
+WNT3	AD	MAPPED_GENE	yes		37198259	Lake J	2023-05-18	Mol Psychiatry	Alzheimer's disease	own	rs199498	3E-12	WNT3	WNT3	
+WNT3	AD	MAPPED_GENE	yes		37985413	Dalmasso MC	2023-11-20	Alzheimers Dement	Alzheimer's disease	own	rs199515	7E-9	WNT3	WNT3	
+WNT3	AD	MAPPED_GENE	yes		42237039	EADB	2026-06-03	Nat Genet	Alzheimer's disease	own	rs139495016	6E-12	WNT3	WNT3	
+WNT3	AD	MAPPED_GENE	yes		42237039	EADB	2026-06-03	Nat Genet	Alzheimer's disease or related dementias	own	rs139495016	3E-12	WNT3	WNT3	
+WNT3	AD	MAPPED_GENE	no	P not below 5e-8	25778476	Jun G	2015-03-17	Mol Psychiatry	Alzheimer's disease in APOE e4- carriers	own	rs199499	6E-6	WNT3	WNT3	1
+WNT3	AD	MAPPED_GENE	no	P not below 5e-8	40676597	Rajabli F	2025-07-17	Genome Biol	Alzheimer's disease (adjusted for APOE e4 dosage)	own	rs430685	7E-8	WNT3	WNT3	
+WNT3	SCZ	MAPPED_GENE	yes		33686288	Peyrot WJ	2021-03-08	Nat Genet	Schizophrenia vs autism spectrum disorder (ordinary least squares (OLS))	cross_trait	rs199503	3E-9	WNT3	WNT3	
+WNT3	SCZ	MAPPED_GENE	yes		37467357	Tang M	2023-07-19	Schizophr Bull	Schizophrenia or ER positive breast cancer (pleiotropy)	cross_trait	rs199498	1E-12	WNT3	WNT3	
+WNT3	SCZ	MAPPED_GENE	yes		37467357	Tang M	2023-07-19	Schizophr Bull	Schizophrenia or breast cancer (pleiotropy)	cross_trait	rs199498	1E-12	WNT3	WNT3	
+WNT3	SCZ	MAPPED_GENE	no	P not below 5e-8	35396580	Trubetskoy V	2022-04-08	Nature	Schizophrenia	own	rs199497	7E-6	WNT3	WNT3	
+YPEL3	SCZ	REPORTED GENE(S)	yes		25056061	Ripke S	2014-07-22	Nature	Schizophrenia	own	rs12691307	5E-11	YPEL3	KCTD13-DT	16
+YPEL3	SCZ	REPORTED GENE(S)	yes		28540026	Anney RJL	2017-05-22	Mol Autism	Autism spectrum disorder or schizophrenia	cross_trait	rs8054556	4E-10	YPEL3	TMEM219	16
+YPEL3	SCZ	REPORTED GENE(S)	yes		28991256	Li Z	2017-10-09	Nat Genet	Schizophrenia	own	rs3814881	8E-13	YPEL3	TAOK2	10
+YPEL3	SCZ	REPORTED GENE(S)	yes		29483656	Pardinas AF	2018-02-26	Nat Genet	Schizophrenia	own	rs11646127	6E-13	YPEL3	TMEM219	16

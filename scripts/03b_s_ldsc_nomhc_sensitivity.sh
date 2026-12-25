@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # ==== AD-SCZ shared genetic architecture -- analysis code (ADJ-D-26-02921, R1) ====
 # Stage 03 (Partitioned heritability): S-LDSC with the MHC region excluded
-# Manuscript: Sec 2.13
+# Manuscript: additional check, not reported in the manuscript
 # Run on: Local (Windows; Git Bash)
 # Main outputs: results/s_ldsc/*_noMHC.results
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.

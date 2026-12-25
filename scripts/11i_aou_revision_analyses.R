@@ -1,7 +1,7 @@
 #!/usr/bin/env Rscript
 # ==== AD-SCZ shared genetic architecture -- analysis code (ADJ-D-26-02921, R1) ====
 # Stage 11 (All of Us PRS validation): R1: participant characteristics, 95% CIs, narrower-definition sensitivities, delayed-entry Cox with PH checks; writes masked *_export.tsv
-# Manuscript: Sec 2.12, 3.12; Table S17
+# Manuscript: Sec 2.11, 3.12; Table S17
 # Run on: All of Us Researcher Workbench
 # Main outputs: rev_01/02/03_*_export.tsv
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.

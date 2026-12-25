@@ -1,7 +1,7 @@
 #!/usr/bin/env Rscript
 # ==== AD-SCZ shared genetic architecture -- analysis code (ADJ-D-26-02921, R1) ====
 # Stage 11 (All of Us PRS validation): LDpred2-auto PRS (in-sample LD), AD and SCZ
-# Manuscript: Sec 2.12
+# Manuscript: Sec 2.11
 # Run on: All of Us Researcher Workbench
 # Main outputs: bucket: prs/prs_scores_aou.tsv (individual-level; never exported)
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.

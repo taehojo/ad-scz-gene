@@ -225,7 +225,7 @@ run_mr <- function(exposure_snps, exposure_dt, outcome_dt, direction_label) {
         BetaOutcome = "BetaOutcome", BetaExposure = "BetaExposure",
         SdOutcome   = "SdOutcome",   SdExposure   = "SdExposure",
         OUTLIERtest = TRUE, DISTORTIONtest = TRUE,
-        data = presso_df, NbDistribution = MRPRESSO_NBOOT, SignifThreshold = 0.05
+        data = presso_df, NbDistribution = 1000L, SignifThreshold = 0.05   # as in the first submission; the reported MR-PRESSO results are from 08d
       ),
       error = function(e) { cat("  MR-PRESSO error:", conditionMessage(e), "\n"); NULL }
     )

@@ -1,0 +1,57 @@
+There were 23 warnings (use warnings() to see them)
+[1] "Running primary model"
+[1] "Calculating Standardized Results"
+[1] "Calculating SRMR"
+elapsed 
+   1.51 
+M2-identified AD~~AD: 0.02369451  PD~~PD: 0.0194561 
+
+=== M4-fixed spec ===
+ F_psych =~ SCZ + MDD + ASD
+F_neuro =~ AD + PD
+F_psych ~~ F_neuro
+AD ~~ SCZ
+AD ~~ 0.023695*AD
+PD ~~ 0.019456*PD 
+
+[1] "Running primary model"
+[1] "Calculating Standardized Results"
+[1] "Calculating SRMR"
+elapsed 
+    1.8 
+CONVERGED. CFI: 1  SRMR: 0.01864968  chisq: 3.054276  df: 5 
+
+       lhs op     rhs Unstand_Est          Unstand_SE STD_Genotype
+10 F_psych =~     SCZ 0.208649348  0.0179987417414328   0.45229715
+9  F_psych =~     MDD 0.276364826  0.0219622695713663   0.86717157
+8  F_psych =~     ASD 0.200618626  0.0176984010524934   0.55764566
+4  F_neuro =~      AD 0.059300994   0.016195631683637   0.26336333
+5  F_neuro =~      PD 0.096992438  0.0144434376515342   0.97900966
+6  F_psych ~~ F_neuro 0.009347209  0.0727643064352144   0.02031313
+13     SCZ ~~      AD 0.005976205 0.00238573483048244   0.07761405
+14     SCZ ~~     SCZ 0.168810512 0.00850794330444674   0.79542722
+11     MDD ~~     MDD 0.025396792   0.012027332939889   0.24801359
+2      ASD ~~     ASD 0.089071902  0.0112988218419354   0.68903127
+1       AD ~~      AD 0.023695000                       0.02369500
+12      PD ~~      PD 0.019456000                       0.01945600
+7  F_psych ~~ F_psych 1.000000000                       1.00000000
+3  F_neuro ~~ F_neuro 1.000000000                       1.00000000
+      STD_Genotype_SE      p_value
+10 0.0389688875036855 4.501200e-31
+9  0.0686955584518734 2.598483e-36
+8  0.0491373309383011 8.762116e-30
+4  0.0569424664610921 2.507013e-04
+5  0.0515975215455155 1.876422e-11
+6  0.0457894383744846 8.977860e-01
+13 0.0293186259680903 1.224602e-02
+14 0.0399987776077741 1.304589e-87
+11  0.117875935160843 3.472166e-02
+2  0.0872216679010943 3.188689e-15
+1                               NA
+12                              NA
+7                               NA
+3                               NA
+
+>>> Residual AD-SCZ covariance (M4-fixed): est=0.00598 SE=0.00239 Z=2.505 P=0.01225
+
+Saved: results/genomic_sem/m4_fixed_variance_results.tsv, m4_fixed_variance_fit.tsv

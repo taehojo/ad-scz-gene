@@ -8,6 +8,15 @@
 # 06_susie_coloc.R
 # Colocalization analysis: AD vs SCZ using coloc.abf
 # Identifies loci with shared causal variants (H4) or independent signals (H3)
+#
+# The loci are defined in two steps (column scan_step of the result files):
+#   1  lead SNPs of each trait from LD clumping (P < 5e-8, r2 < 0.001, 10 Mb), window +-500 kb;
+#   2  every genome-wide-significant variant of either trait that lies in none of the tested
+#      windows starts a new window, strongest first, until none is left (R1, 2026-12-24).
+# Clumping puts a variant into the clump of a stronger lead SNP when r2 > 0.001 within 10 Mb.
+# A separate locus several Mb from that lead SNP can therefore be outside its +-500 kb window,
+# and before step 2 was added such a locus was not tested. ADAM10 was one of them (in the clump
+# of the APH1B lead SNP, 4.5 Mb away). The loci of step 1 and their results have not changed.
 
 library(coloc)
 library(susieR)
@@ -21,31 +30,53 @@ dir.create(res_dir, showWarnings = FALSE, recursive = TRUE)
 
 cat("=== [06] SuSiE-coloc start:", format(Sys.time()), "===\n")
 
-# ── 1. Load and annotate sumstats with CHR/BP ─────────────────────────────────
-cat("[1/5] Loading sumstats and bim for CHR/BP annotation...\n")
+# ── 1. Genome-wide-significant variants with CHR/BP ───────────────────────────
+cat("[1/5] Loading the genome-wide-significant variants...\n")
 
-bim <- fread(paste0(MERGED_PLINK, ".bim"),
-             col.names = c("CHR","SNP","CM","BP","REF_A1","REF_A2"))
-# REF_A1/REF_A2 are kept for the LD-based step 6 only; coloc.abf (steps 3-5) does not use them.
-bim <- bim[, .(SNP, CHR, BP, REF_A1, REF_A2)]
-cat("  BIM SNPs:", nrow(bim), "\n")
+BIM_FILE   <- paste0(MERGED_PLINK, ".bim")
+BIM_TYPES  <- c(CHR = "integer", SNP = "character", CM = "numeric", BP = "integer",
+                REF_A1 = "character", REF_A2 = "character")
+GWAS_TYPES <- c(SNP = "character", A1 = "character", A2 = "character", BETA = "numeric",
+                SE = "numeric", P = "numeric", N = "numeric")
 
-load_sumstats <- function(gz_file, label) {
-  dt <- fread(gz_file)
-  dt <- merge(dt, bim, by = "SNP", all.x = FALSE)
-  dt <- dt[!is.na(CHR) & !is.na(BP)]
-  cat("  ", label, "SNPs after CHR/BP merge:", nrow(dt), "\n")
-  dt
+# Reads a table without quotes (plain or .gz) in blocks of rows and returns the rows for which
+# keep(block) is TRUE. The AD file has 21 million rows and the panel 10 million; read at once
+# they need about 5 GB of memory.
+read_rows <- function(file, types, keep, header = TRUE, block_rows = 1000000L) {
+  con <- gzfile(file, "rt")
+  on.exit(close(con))
+  if (header) stopifnot(identical(strsplit(readLines(con, 1L), "\t")[[1]], names(types)))
+  out <- list()
+  repeat {
+    lines <- readLines(con, block_rows)
+    if (length(lines) == 0) break
+    dt <- fread(text = lines, sep = "\t", header = FALSE, colClasses = unname(types), col.names = names(types))
+    out[[length(out) + 1L]] <- dt[which(keep(dt))]
+  }
+  rbindlist(out)
 }
 
-ad  <- load_sumstats(AD_PREP_GZ,  "AD")
-scz <- load_sumstats(SCZ_PREP_GZ, "SCZ")
+# Rows of the panel's .bim file. REF_A1/REF_A2 are kept for the LD-based step 6 only;
+# coloc.abf (steps 3-5) does not use them.
+read_panel <- function(keep)
+  read_rows(BIM_FILE, BIM_TYPES, keep, header = FALSE)[, .(SNP, CHR, BP, REF_A1, REF_A2)]
+
+ad_gws  <- read_rows(AD_PREP_GZ,  GWAS_TYPES, function(d) d$P < PVAL_GWAS)
+scz_gws <- read_rows(SCZ_PREP_GZ, GWAS_TYPES, function(d) d$P < PVAL_GWAS)
+panel   <- read_panel(function(d) d$SNP %chin% c(ad_gws$SNP, scz_gws$SNP))
+cat("  Rows with P < 5e-8: AD", nrow(ad_gws), ", SCZ", nrow(scz_gws), "\n")
+ad_gws  <- merge(ad_gws,  panel, by = "SNP")
+scz_gws <- merge(scz_gws, panel, by = "SNP")
+cat("  With a position in the panel: AD", nrow(ad_gws), ", SCZ", nrow(scz_gws), "\n")
 
 # ── 2. Define GWAS significant loci ──────────────────────────────────────────
 cat("[2/5] Defining genome-wide significant loci (P < 5e-8)...\n")
 
-# plink LD clumping for locus definition (r2 < 0.001)
-plink_clump_loci <- function(dt, bfile, p_thresh = PVAL_GWAS, r2 = LD_CLUMP_R2, kb = LD_CLUMP_KB, window_kb = COLOC_WINDOW_KB) {
+# plink LD clumping for locus definition (r2 < 0.001). Only genome-wide-significant variants can
+# become lead SNPs, so the table of these variants is enough as input.
+no_clump <- data.table(clump_lead = character(), SNP = character())
+clump_of <- list(AD = no_clump, SCZ = no_clump)   # lead SNP of the clump of every clumped variant
+plink_clump_loci <- function(label, dt, bfile, p_thresh = PVAL_GWAS, r2 = LD_CLUMP_R2, kb = LD_CLUMP_KB, window_kb = COLOC_WINDOW_KB) {
   plink_bin <- Sys.which("plink")
   if (plink_bin == "") {
     for (p in c(PLINK_BIN, "plink2")) {
@@ -73,15 +104,17 @@ plink_clump_loci <- function(dt, bfile, p_thresh = PVAL_GWAS, r2 = LD_CLUMP_R2, 
   if (!file.exists(clump_file)) { cat("  plink clump failed — fallback to distance\n"); return(NULL) }
 
   clumped <- fread(clump_file)
+  clump_of[[label]] <<- clumped[SP2 != "NONE", .(SNP = sub("\\(.*$", "", unlist(strsplit(SP2, ",", fixed = TRUE)))),
+                                by = .(clump_lead = SNP)]
   leads <- dt[SNP %in% clumped$SNP][order(CHR, BP)]
   leads[, `:=`(locus_start = BP - window_kb*1000L, locus_stop = BP + window_kb*1000L)]
   cat("  Loci (plink LD r2<", r2, "):", nrow(leads), "\n")
   leads
 }
 
-define_loci <- function(dt, window_kb = COLOC_WINDOW_KB) {
+define_loci <- function(label, dt, window_kb = COLOC_WINDOW_KB) {
   bfile <- MERGED_PLINK
-  loci_dt <- plink_clump_loci(dt, bfile, window_kb = window_kb)
+  loci_dt <- plink_clump_loci(label, dt, bfile, window_kb = window_kb)
 
   if (is.null(loci_dt)) {
     # Fallback: greedy distance-based clumping
@@ -101,8 +134,49 @@ define_loci <- function(dt, window_kb = COLOC_WINDOW_KB) {
   loci_dt
 }
 
-ad_loci  <- define_loci(ad)
-scz_loci <- define_loci(scz)
+ad_loci  <- define_loci("AD",  ad_gws)[,  scan_step := 1L]
+scz_loci <- define_loci("SCZ", scz_gws)[, scan_step := 1L]
+
+# TRUE for windows that overlap the MHC. These are not tested (complex LD, see step 3).
+overlaps_mhc <- function(chr, start, stop)
+  MHC_EXCLUDE & chr == MHC_CHR & start < MHC_BP_END & stop > MHC_BP_START
+
+# TRUE for each position that lies in one of the windows `win`
+in_windows <- function(chr, bp, win)
+  !is.na(win[data.table(CHR = chr, BP = bp), on = .(CHR, locus_start <= BP, locus_stop >= BP),
+             mult = "first", which = TRUE])
+
+# Step 2: genome-wide-significant variants of both traits that lie in none of the windows above
+window_bp <- COLOC_WINDOW_KB * 1000L
+rest <- rbind(ad_gws[, .(SNP, CHR, BP, P, trait = "AD")], scz_gws[, .(SNP, CHR, BP, P, trait = "SCZ")])
+rest[, mhc := overlaps_mhc(CHR, BP - window_bp, BP + window_bp)]
+cat("  Genome-wide-significant variants whose window overlaps the MHC (left out):", sum(rest$mhc), "\n")
+win_1 <- rbind(ad_loci, scz_loci)[!overlaps_mhc(CHR, locus_start, locus_stop)]
+rest  <- rest[!mhc & !in_windows(CHR, BP, win_1)]
+cat("  Other genome-wide-significant variants outside the windows of step 1:", nrow(rest), "\n")
+setorder(rest, P, CHR, BP, trait)
+added <- rest[0]
+while (nrow(rest) > 0) {
+  lead  <- rest[1]
+  added <- rbind(added, lead)
+  rest  <- rest[!(CHR == lead$CHR & BP >= lead$BP - window_bp & BP <= lead$BP + window_bp)]
+}
+add_loci <- function(loci, gws, label) {
+  new <- gws[SNP %in% added[trait == label, SNP]][order(CHR, BP)]
+  new[, `:=`(locus_start = BP - window_bp, locus_stop = BP + window_bp, scan_step = 2L)]
+  cat("  ", label, "loci added in step 2:", nrow(new), "\n")
+  rbind(loci, new)
+}
+ad_loci  <- add_loci(ad_loci,  ad_gws,  "AD")
+scz_loci <- add_loci(scz_loci, scz_gws, "SCZ")
+
+# The variants of all windows, from both GWAS files, sorted by rsID
+all_win <- rbind(ad_loci, scz_loci)
+panel <- read_panel(function(d) in_windows(d$CHR, d$BP, all_win))
+in_panel <- function(d) d$SNP %chin% panel$SNP
+ad  <- merge(read_rows(AD_PREP_GZ,  GWAS_TYPES, in_panel), panel, by = "SNP")
+scz <- merge(read_rows(SCZ_PREP_GZ, GWAS_TYPES, in_panel), panel, by = "SNP")
+cat("  Panel variants in the windows:", nrow(panel), "; rows of AD", nrow(ad), ", SCZ", nrow(scz), "\n")
 
 # R1 correction (2026-12-15): rsIDs that occur on more than one row of a GWAS (multi-allelic
 # sites). The loci were defined above from the tables as they were, so the lead SNPs are the
@@ -126,7 +200,7 @@ run_coloc_locus <- function(lead_snp, locus_chr, locus_start, locus_stop, ad_dt,
     data.table(lead_snp = lead_snp, chr = locus_chr, locus_start = locus_start, locus_stop = locus_stop,
                nsnps = n, status = reason)
   # Exclude MHC: complex LD structure violates coloc.abf independence assumption
-  if (MHC_EXCLUDE && locus_chr == MHC_CHR && locus_start < MHC_BP_END && locus_stop > MHC_BP_START) {
+  if (overlaps_mhc(locus_chr, locus_start, locus_stop)) {
     cat("  Skipping MHC locus (", paste0("chr", MHC_CHR), ":", locus_start, "-", locus_stop, ")\n")
     return(not_tested("not tested: window overlaps the MHC"))
   }
@@ -165,14 +239,19 @@ run_coloc_locus <- function(lead_snp, locus_chr, locus_start, locus_stop, ad_dt,
   })
 }
 
-# Splits the rows of one scan into the tested loci (written to coloc_<trait>_loci.tsv, with the
-# same columns as before) and the status of every lead SNP.
+# Splits the rows of one scan into the tested loci (written to coloc_<trait>_loci.tsv) and the
+# status of every lead SNP. For the loci of step 2 the status table also gives the lead SNP of
+# the clump that held the new lead SNP (clump_lead) and its distance in kb.
 scan_status <- list()
-tested_only <- function(res, set_label) {
-  scan_status[[set_label]] <<- res[, .(set = set_label, lead_snp, chr, locus_start, locus_stop, nsnps, status)]
+tested_only <- function(res, set_label, loci, gws, trait) {
+  res[, scan_step := loci$scan_step]           # one row per locus, in the same order
+  st <- res[, .(set = set_label, lead_snp, chr, locus_start, locus_stop, nsnps, status, scan_step)]
+  st[scan_step == 2L, clump_lead := clump_of[[trait]]$clump_lead[match(lead_snp, clump_of[[trait]]$SNP)]]
+  st[, clump_lead_kb := round(abs(gws$BP[match(clump_lead, gws$SNP)] - (locus_start + locus_stop) / 2) / 1000)]
+  scan_status[[set_label]] <<- st
   out <- res[status == "tested"][, status := NULL]
   setcolorder(out, c("lead_snp", "chr", "locus_start", "locus_stop", "nsnps",
-                     "H0", "H1", "H2", "H3", "H4", "H4_sens", "H4_delta"))
+                     "H0", "H1", "H2", "H3", "H4", "H4_sens", "H4_delta", "scan_step"))
   out
 }
 
@@ -182,7 +261,7 @@ if (nrow(ad_loci) > 0) {
     run_coloc_locus(row$SNP, row$CHR, row$locus_start, row$locus_stop,
                     ad, scz, N_AD, N_SCZ, S_AD, S_SCZ)
   }), fill = TRUE)
-  coloc_ad_results <- tested_only(coloc_ad_results, "AD_loci")
+  coloc_ad_results <- tested_only(coloc_ad_results, "AD_loci", ad_loci, ad_gws, "AD")
 
   fwrite(coloc_ad_results, file.path(res_dir, "coloc_AD_loci.tsv"), sep = "\t")
   cat("  AD loci tested:", nrow(coloc_ad_results), "\n")
@@ -206,7 +285,7 @@ if (nrow(scz_loci) > 0) {
     run_coloc_locus(row$SNP, row$CHR, row$locus_start, row$locus_stop,
                     ad, scz, N_AD, N_SCZ, S_AD, S_SCZ)
   }), fill = TRUE)
-  coloc_scz_results <- tested_only(coloc_scz_results, "SCZ_loci")
+  coloc_scz_results <- tested_only(coloc_scz_results, "SCZ_loci", scz_loci, scz_gws, "SCZ")
 
   fwrite(coloc_scz_results, file.path(res_dir, "coloc_SCZ_loci.tsv"), sep = "\t")
   cat("  SCZ loci tested:", nrow(coloc_scz_results), "\n")
@@ -225,10 +304,10 @@ if (nrow(scz_loci) > 0) {
 cat("[5/5] Summary...\n")
 
 # Every lead SNP with what happened to it
-status_all <- rbindlist(scan_status)
+status_all <- rbindlist(scan_status, fill = TRUE)
 fwrite(status_all, file.path(res_dir, "coloc_scan_locus_status.tsv"), sep = "\t")
 cat("Lead SNPs by outcome:\n")
-print(status_all[, .N, by = .(set, status)][order(set, status)])
+print(status_all[, .N, by = .(set, scan_step, status)][order(set, scan_step, status)])
 
 all_h4 <- rbind(
   if (nrow(coloc_ad_results) > 0) coloc_ad_results[H4 > COLOC_H4_CANDIDATE_THRESH][, source := "AD_loci"] else data.table(),
@@ -237,11 +316,12 @@ all_h4 <- rbind(
 )
 # Keep highest H4 when same locus appears in both AD and SCZ loci sets
 all_h4 <- all_h4[all_h4[, .I[which.max(H4)], by = .(chr, locus_start)]$V1]
+setcolorder(all_h4, setdiff(names(all_h4), "scan_step"))        # scan_step is the last column
 
 if (nrow(all_h4) > 0) {
   fwrite(all_h4, file.path(res_dir, "coloc_H4_candidates.tsv"), sep = "\t")
   cat("\nH4 candidates (PP.H4 >", COLOC_H4_CANDIDATE_THRESH, "):", nrow(all_h4), "\n")
-  print(all_h4[order(-H4), .(lead_snp, chr, source, H3, H4)])
+  print(all_h4[order(-H4), .(lead_snp, chr, source, scan_step, H3, H4)])
 } else {
   cat("\nNo coloc H4 loci found (PP.H4 >", COLOC_H4_CANDIDATE_THRESH, ")\n")
 }
@@ -258,7 +338,7 @@ scz_ld <- align_to_reference(scz, "SCZ")
 
 run_susie_coloc <- function(lead_snp, locus_chr, locus_start, locus_stop, ad_dt, scz_dt,
                              n_ad, n_scz, s_ad, s_scz, bfile) {
-  if (MHC_EXCLUDE && locus_chr == MHC_CHR && locus_start < MHC_BP_END && locus_stop > MHC_BP_START) return(NULL)
+  if (overlaps_mhc(locus_chr, locus_start, locus_stop)) return(NULL)
   ad_reg  <- ad_dt[CHR == locus_chr & BP >= locus_start & BP <= locus_stop]
   scz_reg <- scz_dt[CHR == locus_chr & BP >= locus_start & BP <= locus_stop]
   common  <- intersect(ad_reg$SNP, scz_reg$SNP)

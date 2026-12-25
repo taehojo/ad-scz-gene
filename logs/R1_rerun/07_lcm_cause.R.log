@@ -1,0 +1,95 @@
+=== [07] CAUSE/LCM start: 2026-12-22 11:11:41 ===
+[1/5] Loading summary statistics...
+  AD: 21101103 | SCZ: 7107423 SNPs
+[2/5] Merging datasets (AD=trait1, SCZ=trait2)...
+Formatting X1
+There are  21101103  variants.
+Removing  30638  duplicated variants leaving  21040000 variants.
+Removing  1320250  variants with illegal alleles leaving  19719750 variants.
+Removed  3007516  variants with ambiguous strand.
+Flipping strand and effect allele so A1 is always A
+Returning  16712234  variants.
+Formatting X2
+There are  7107423  variants.
+Removing  0  duplicated variants leaving  7107423 variants.
+No variants have illegal alleles.
+Removed  1077041  variants with ambiguous strand.
+Flipping strand and effect allele so A1 is always A
+Returning  6030382  variants.
+After merging and removing variants with inconsistent alleles,  there are  5894570  variants that are present in both studies and can be used with CAUSE.
+  Common SNPs: 5894570 
+Formatting X1
+There are  7107423  variants.
+Removing  0  duplicated variants leaving  7107423 variants.
+No variants have illegal alleles.
+Removed  1077041  variants with ambiguous strand.
+Flipping strand and effect allele so A1 is always A
+Returning  6030382  variants.
+Formatting X2
+There are  21101103  variants.
+Removing  30638  duplicated variants leaving  21040000 variants.
+Removing  1320250  variants with illegal alleles leaving  19719750 variants.
+Removed  3007516  variants with ambiguous strand.
+Flipping strand and effect allele so A1 is always A
+Returning  16712234  variants.
+After merging and removing variants with inconsistent alleles,  there are  5894570  variants that are present in both studies and can be used with CAUSE.
+  Common SNPs (SCZ->AD): 5894570 
+[3/5] Estimating nuisance parameters...
+  Fitting mixture model (sample 1M SNPs for speed)...
+Estimating CAUSE parameters with  1000000  variants.
+1 0.04772995 
+2 2.030464e-05 
+3 4.780596e-08 
+  Params estimated and cached
+  Fitting SCZ->AD mixture model...
+Estimating CAUSE parameters with  1000000  variants.
+1 0.04728257 
+2 8.854044e-06 
+3 8.775174e-08 
+  Params estimated and cached
+[4/5] Running CAUSE...
+  Fitting: AD -> SCZ ...
+  Variants with p1 < 0.001 : 34520 | independent at r2 < 0.01 within 10000 kb: 1701 
+Estimating CAUSE posteriors using  1701  variants.
+Fitting confounder only model.
+Setting ranges
+Refining grid
+Fitting causal model.
+Setting ranges
+Refining grid
+  Fitting: SCZ -> AD ...
+  Variants with p1 < 0.001 : 143127 | independent at r2 < 0.01 within 10000 kb: 3073 
+Estimating CAUSE posteriors using  3073  variants.
+Fitting confounder only model.
+Setting ranges
+Refining grid
+Fitting causal model.
+Setting ranges
+Refining grid
+[5/5] Summarizing results...
+
+=== CAUSE: AD->SCZ ===
+Model comparison (res$elpd):
+   model1  model2 delta_elpd se_delta_elpd          z
+1    null sharing  0.1906405     0.3207865  0.5942909
+2    null  causal -1.0629713     1.8251287 -0.5824090
+3 sharing  causal -1.2536118     1.5439949 -0.8119275
+  z_elpd = -0.812 | p_causal = 2.08e-01 | gamma = 0.033 
+
+=== CAUSE: SCZ->AD ===
+Model comparison (res$elpd):
+   model1  model2 delta_elpd se_delta_elpd          z
+1    null sharing  -1.004809      1.055021 -0.9524067
+2    null  causal  -3.289810      2.760515 -1.1917377
+3 sharing  causal  -2.285000      1.727634 -1.3226186
+  z_elpd = -1.323 | p_causal = 9.30e-02 | gamma = 0.024 
+
+--- Summary ---
+Interpretation: z < -1.64 (p_causal < 0.05) supports causal model
+                z > 0 supports sharing (confounding) model
+   direction delta_elpd     z_elpd   p_causal gamma_median
+      <char>      <num>      <num>      <num>        <num>
+1:   AD->SCZ  -1.253612 -0.8119275 0.20841663   0.03320592
+2:   SCZ->AD  -2.285000 -1.3226186 0.09298112   0.02435484
+
+=== [07] CAUSE done: 2026-12-22 11:47:08 ===

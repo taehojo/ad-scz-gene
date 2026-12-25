@@ -1,7 +1,7 @@
 #!/bin/bash
 # ==== AD-SCZ shared genetic architecture -- analysis code (ADJ-D-26-02921, R1) ====
 # Stage 12 (SMR/HEIDI): SMR/HEIDI with GTEx v8 Brain Cortex eQTL at four of the five colocalization loci (chr16p11.2, chr17q21.31, chr2:97 Mb, chr11:123 Mb; not ACE)
-# Manuscript: Sec 2.6, 3.7; Table 5; Table S8
+# Manuscript: Sec 2.6, 3.7; Table S8
 # Run on: WSL2 / Linux
 # Main outputs: results/smr_heidi/*.smr
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.

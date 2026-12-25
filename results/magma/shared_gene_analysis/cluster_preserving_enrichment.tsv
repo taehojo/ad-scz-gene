@@ -1,0 +1,4 @@
+label	universe_n	K	n	observed_overlap	blocks_with_sig_AD	blocks_with_sig_SCZ	blocks_with_shared_genes	block_move_null_mean	block_move_null_p95	block_move_p	block_move_n_perm	shift_null_mean	shift_null_p95	shift_p	shift_n	block_move_redraws
+MAGMA 29-gene overlap (AD P<2.5e-6, SCZ P<2.5e-6)	18160	170	632	29	39	165	4	8.717	25	0.0294597	100000	5.915	16	0.00363436	18159	0
+TWAS 144-gene overlap (S-PrediXcan, brain-only, FDR<5%)	18277	551	2453	144	197	744	60	87.536	117	0.00193998	100000	73.947	94	5.47136e-05	18276	1
+TWAS 115-gene overlap (S-MultiXcan, FDR<5%)	18277	482	2180	115	188	651	51	68.429	96	0.00484995	100000	57.488	76	5.47136e-05	18276	0

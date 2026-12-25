@@ -27,7 +27,7 @@ SURFACE, INK, INK2, MUTED, GRID, BASE = "#fcfcfb", "#0b0b0b", "#52514e", "#89878
 BLUE, AQUA, VIOLET, GREYV = "#2a78d6", "#1baf7a", "#4a3aa7", "#b9b4dc"
 plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Segoe UI", "DejaVu Sans", "Arial"],
                      "text.color": INK, "axes.edgecolor": BASE, "axes.labelcolor": INK,
-                     "xtick.color": MUTED, "ytick.color": MUTED, "figure.facecolor": "white",
+                     "xtick.color": INK2, "ytick.color": INK2, "figure.facecolor": "white",
                      "axes.facecolor": "white", "savefig.facecolor": "white"})
 THR = 0.05 / 120
 
@@ -84,9 +84,9 @@ val = [H4["rs2532240"], H4["rs382362"], float(C["PP.H4"]), float(D["coloc_PP.H4_
 cols = [VIOLET, VIOLET, VIOLET, GREYV]
 bars = ax.bar(range(4), val, width=0.6, color=cols, zorder=3)
 for b, v in zip(bars, val):
-    ax.text(b.get_x() + b.get_width() / 2, v + 0.02, (f"{v:.3f}" if v > 0.99 else f"{v:.2f}"), ha="center", va="bottom", fontsize=7.5, color=INK2)
+    ax.text(b.get_x() + b.get_width() / 2, v + 0.02, (f"{v:.3f}" if v > 0.99 else f"{v:.2f}"), ha="center", va="bottom", fontsize=8.5, color=INK2)
 ax.axhline(0.8, color=MUTED, lw=1, ls=(0, (4, 3)), zorder=1)
-ax.set_xticks(range(4)); ax.set_xticklabels(lab, fontsize=7.5); ax.set_ylim(0, 1.08)
+ax.set_xticks(range(4)); ax.set_xticklabels(lab, fontsize=8); ax.set_ylim(0, 1.08)
 ax.set_ylabel("PP.H4", fontsize=9.5); ax.set_title("B. Colocalization", fontsize=10, weight="bold", loc="left")
 style(ax)
 
@@ -98,11 +98,11 @@ sc = [-math.log10(best.get((g, "SCZ"), 1)) for g in genes]
 ax.barh([v + h / 2 for v in y], ad, height=h, color=BLUE, label="AD", zorder=3)
 ax.barh([v - h / 2 for v in y], sc, height=h, color=AQUA, label="SCZ", zorder=3)
 ax.axvline(-math.log10(THR), color=MUTED, lw=1, ls=(0, (4, 3)), zorder=1)
-ax.text(-math.log10(THR) + 0.1, -0.95, "Bonferroni (120 tests)", fontsize=7, color=MUTED, va="center")
-ax.set_yticks(y); ax.set_yticklabels(genes, fontsize=7.5)
+ax.text(-math.log10(THR) + 0.1, -0.95, "Bonferroni (120 tests)", fontsize=8, color=INK2, va="center")
+ax.set_yticks(y); ax.set_yticklabels(genes, fontsize=8.5, color=INK)
 for t in ax.get_yticklabels():
     if t.get_text() == "MAPT":
-        t.set_fontweight("bold"); t.set_color(INK)
+        t.set_fontweight("bold")
 ax.set_xlabel("−log₁₀(P_SMR), best probe per gene", fontsize=9)
 ax.set_title("C. SMR across the inversion region", fontsize=10, weight="bold", loc="left")
 ax.set_ylim(-1.4, len(genes) - 0.4)
@@ -111,5 +111,8 @@ style(ax, grid="x"); ax.legend(frameon=False, fontsize=8, loc="lower right", bbo
 fig.suptitle("Regional sharing at chr17q21.31 (H1/H2 inversion region)", fontsize=11.5, weight="bold", x=0.01, ha="left", y=1.01)
 for ext in ("png", "pdf"):
     fig.savefig(f"{OUT}/Figure3_17q21_R1.{ext}", dpi=300, bbox_inches="tight")
-fig.savefig(f"{OUT}/Figure3_17q21_R1.tif", dpi=600, bbox_inches="tight", pil_kwargs={"compression": "tiff_lzw"})
+from PIL import Image
+fig.savefig(f"{OUT}/tmp_600.png", dpi=600, bbox_inches="tight")
+Image.open(f"{OUT}/tmp_600.png").convert("RGB").save(f"{OUT}/Figure3_17q21_R1.tif", dpi=(600, 600), compression="tiff_lzw")
+os.remove(f"{OUT}/tmp_600.png")
 print("genes in C:", genes)
