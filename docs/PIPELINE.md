@@ -73,7 +73,7 @@ Figure 2 was converted from its 300-dpi PNG to TIFF for submission. The other fi
 | 5 | `11d_aou_ldpred2.R` | LDpred2-auto PRS (in-sample LD) | §2.11 | AoU |
 | 6 | `11e_aou_analysis.R` | Same-trait and cross-trait prediction; age/sex strata; deciles | §3.12, Table S14 | AoU |
 | 7 | `11g_aou_survival.R` | Logistic and Cox models (age time scale) | §3.12, Table S14 | AoU |
-| 8 | `11h_aou_phewas.R` | PheWAS over ICD-10 3-character codes | §3.12, Table S14 | AoU |
+| 8 | `11h_aou_phewas.R` | PheWAS over three-character diagnosis-code groups (ICD-10-CM, with the V and E codes of ICD-9-CM) | §3.12, Table S14 | AoU |
 | 9 | `11i_aou_revision_analyses.R` | **R1** participant characteristics, 95% CIs, sensitivities, delayed-entry Cox with PH checks; writes masked `*_export.tsv` | §2.11, §3.12, Table S17 | AoU |
 | 10 | `11j_power_and_relative_risk.py` | **R1** cases needed for the cross-trait prediction, and the relative risk of AD implied by the genetic correlation; reads only the exported aggregate table | §2.12, §3.12, §4 | local Python |
 | – | `11h2_phewas_manhattan_from_export.R` | Redraws the PheWAS Manhattan plots locally from the exported aggregate table | Table S14 (PheWAS) | local R |

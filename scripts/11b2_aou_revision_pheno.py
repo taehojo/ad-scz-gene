@@ -32,8 +32,8 @@ import pandas as pd
 from google.cloud import bigquery
 
 WORKSPACE_BUCKET = os.environ["WORKSPACE_BUCKET"]
-# Verily Workbench does not inject WORKSPACE_CDR (see memory 2026-08-14):
-# export WORKSPACE_CDR="<project>.<dataset>" from the workspace Resources tab first.
+# The Workbench does not set WORKSPACE_CDR. Set it before running this script, with the value
+# shown in the Resources tab of the workspace: export WORKSPACE_CDR="<project>.<dataset>"
 WORKSPACE_CDR = os.environ["WORKSPACE_CDR"]
 client = bigquery.Client()
 

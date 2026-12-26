@@ -1,6 +1,6 @@
 #!/usr/bin/env Rscript
 # ==== AD-SCZ shared genetic architecture -- analysis code (ADJ-D-26-02921, R1) ====
-# Stage 11 (All of Us PRS validation): PheWAS of AD and SCZ PRS over ICD-10 3-character codes
+# Stage 11 (All of Us PRS validation): PheWAS of AD and SCZ PRS over three-character diagnosis-code groups
 # Manuscript: Sec 3.12; Table S14
 # Run on: All of Us Researcher Workbench
 # Main outputs: 01_phewas_results.tsv, 02/03_phewas_sig_*.tsv, 04_phewas_manhattan_*.pdf
@@ -8,7 +8,8 @@
 # ============================================================================
 # 11h_aou_phewas.R
 # PheWAS: scan of AD PRS and SCZ PRS against all AoU EHR phenotypes
-#   ICD-10 3-character codes -> phenotypes (>= MIN_PHEWAS_CASE cases)
+#   Diagnosis codes grouped by their first three characters -> phenotypes (>= MIN_PHEWAS_CASE cases)
+#   (ICD-10-CM codes; ICD-9-CM V and E codes are also included, because they begin with a letter)
 #   Logistic regression: phecode_case ~ PRS + age + sex + PCs
 #   Bonferroni + BH FDR correction
 #   Manhattan plot
@@ -137,7 +138,7 @@ code_freq <- bq_table_download(
   bigint = "integer64"
 )
 setDT(code_freq)
-cat(sprintf("  ICD-10 3-character codes analysed: %d\n", nrow(code_freq)))
+cat(sprintf("  Three-character code groups analysed: %d\n", nrow(code_freq)))
 
 # Stage 2: code x person matrix for the analysed codes (BigQuery)
 target_codes <- code_freq$icd3

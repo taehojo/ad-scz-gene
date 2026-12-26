@@ -12,7 +12,7 @@ Analysis code and summary-level results for:
 
 Do Alzheimer's disease (AD) and schizophrenia (SCZ) share genetic risk, and if so, where in the genome and through which genes? We combined 12 types of analysis of public GWAS summary statistics (AD, N = 487,511; SCZ, N = 130,644) and tested the resulting polygenic scores in the *All of Us* Research Program (N = 208,862).
 
-Every number, table and figure in the paper can be traced to a script and a result file in this repository, except the numbers of participants in the Cox models, which are not part of the exported *All of Us* tables.
+The results, tables and figures of the paper can be traced to a script and a result file in this repository. Not in the result files are the number of SNPs in each polygenic score and some numbers of participants in the *All of Us* analyses. The matched-tissue columns of Table S2 follow from `results/twas/spredixcan_all.tsv.gz` by the rule given in Section 2.6 of the paper.
 
 ## Results at a glance
 
