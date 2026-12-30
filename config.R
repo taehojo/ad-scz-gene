@@ -70,14 +70,9 @@ rm(.candidate)
 # ── Sample information ──────────────────────────────────────────────────────────
 # AD: Bellenguez 2022 Stage I discovery meta-analysis (N=487,511; cases=85,934
 # [39,106 clinically diagnosed + 46,828 UK Biobank by-proxy]; controls=401,577).
-# Corrected 2026-07-16: previously hardcoded as the paper's abstract-level combined
-# Stage I+II total (N=788,989; cases=111,326; controls=677,663), but Stage II was a
-# targeted replication of candidate loci with no genome-wide summary statistics
-# release -- the actual analyzed summary statistics (and Kumar et al. 2026's,
-# independently) are Stage I only. Verified directly against the raw sumstats file
-# (data/raw/bellenguez2022_AD.tsv.gz; per-SNP N caps at 487,511) and against Kumar
-# et al. 2026's own reported N (ALZ-22-e71278.pdf: "AD Bellenguez et al. 401,577
-# 85,934 487,511").
+# The public genome-wide summary statistics cover Stage I only (largest per-SNP N in the
+# file: 487,511), so the total of Stages I and II given in the abstract of that paper
+# (N=788,989) is not used.
 N_AD       <- 487511L
 N_AD_CASE  <- 85934L
 N_AD_CTRL  <- 401577L

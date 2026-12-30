@@ -24,11 +24,8 @@
 ## That is the central fit plus six perturbations. There is no setting in which only one of
 ## the two values is changed.
 ##
-## R1 change (2026-12-15): the seven fits are now written to
-## results/genomic_sem/m4_fixed_variance_sensitivity.tsv. Before, they were only printed to
-## the console, so the ranges quoted in the manuscript could not be traced to a file.
-## R1 change (2026-12-24): the script was rerun, and chi-square, df and its P value were
-## added as the last columns of the file.
+## The seven fits are written to results/genomic_sem/m4_fixed_variance_sensitivity.tsv.
+## Chi-square, df and its P value are the last columns.
 
 suppressPackageStartupMessages({library(GenomicSEM)})
 ROOT <- "C:/AD_Schizo"

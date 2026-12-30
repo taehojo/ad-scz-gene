@@ -7,26 +7,16 @@
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
 # ============================================================================
 # 02c_ldsc_rg_kunkle_sensitivity.sh
-# Sensitivity analysis for the headline AD-SCZ LDSC rg (Step 02), addressing
-# the by-proxy concern: Bellenguez 2022's AD GWAS includes ~half its cases as
-# UK Biobank "by-proxy" (informant-reported parental history) cases, which a
-# 2024 Nature Genetics paper (Pedersen et al., "A cautionary tale for
-# Alzheimer's disease GWAS by proxy") shows can introduce survival/
-# participation/measurement-error biases not present in clinically-diagnosed
-# case-control GWAS. Bellenguez 2022 itself never released a proxy-excluded
-# sensitivity sumstats (confirmed 2026-06-22 -- the cautionary-tale paper
-# states this explicitly). This script instead reruns the headline AD-SCZ rg
-# using Kunkle et al. 2019 (Nat Genet) -- the standard purely
-# clinically/autopsy-diagnosed AD GWAS (IGAP, no UK Biobank, no proxy cases
-# at all), publicly downloadable with no application (EBI GWAS Catalog FTP,
-# GCST007511) -- as an independent check on whether rg=0.131 depends on
-# proxy-case inclusion.
+# Sensitivity of the AD-SCZ rg to by-proxy AD cases. About half of the AD cases of Bellenguez
+# et al. 2022 are UK Biobank by-proxy cases (informant-reported parental history). Proxy cases
+# introduce survival and participation biases that clinically ascertained case-control GWAS do
+# not have (Wu et al. 2024, Nat Genet). The public summary statistics of Bellenguez et al.
+# include them. This script repeats the analysis with the AD GWAS of Kunkle et al. 2019
+# (Nat Genet; IGAP Stage 1; clinically or autopsy-diagnosed cases, no UK Biobank; EBI GWAS
+# Catalog GCST007511).
 #
-# Tradeoff to disclose: Kunkle 2019 (21,982 cases / 41,944 controls) has far
-# less power than Bellenguez 2022 Stage I (85,934 cases / 401,577 controls), so a
-# smaller/non-significant rg here would be ambiguous between "proxy bias"
-# and "underpowered" -- only a similar-magnitude, still-significant rg would
-# cleanly support "not a proxy-case artifact."
+# Kunkle et al. (21,982 cases / 41,944 controls) is much smaller than Bellenguez et al. Stage I
+# (85,934 cases / 401,577 controls), so a nonsignificant rg can also come from low power.
 set -euo pipefail
 
 source /c/AD_Schizo/config.sh
@@ -41,10 +31,8 @@ KUNKLE_RAW="${DATA_RAW}/kunkle2019_AD_stage1.txt.gz"
 KUNKLE_PREP="${DATA_PROCESSED}/AD_kunkle2019_prep.tsv.gz"
 KUNKLE_MUNGED="${DATA_PROCESSED}/AD_kunkle2019_munged"
 
-# Stage 1 fixed N (no per-SNP N column in the source file -- this is a
-# meta-analysis of genotyped+imputed data with a fixed nominal case/control
-# count; see Kunkle_etal_2019_IGAP_summary_statistics_README, confirmed
-# 2026-06-22 against the actual downloaded file).
+# Stage 1 case and control numbers, used for every variant because the source file has no
+# per-SNP N (see Kunkle_etal_2019_IGAP_summary_statistics_README).
 KUNKLE_NCASE=21982
 KUNKLE_NCON=41944
 
@@ -125,7 +113,7 @@ else
     check_output "${KUNKLE_MUNGED}.sumstats.gz"
 fi
 
-# ── 3. rg: Kunkle-2019-AD vs SCZ (same --no-intercept constraint as headline) ─
+# ── 3. rg: Kunkle-2019-AD vs SCZ, constrained intercepts (--no-intercept) ─────
 echo ""; echo "[3/3] LDSC rg: Kunkle-2019-AD vs SCZ..."
 OUT_RG="$(win "${RESULTS_DIR}/ldsc/AD_kunkle2019_SCZ_rg")"
 if [[ -f "${RESULTS_DIR}/ldsc/AD_kunkle2019_SCZ_rg.log" ]]; then
@@ -139,8 +127,7 @@ else
         --no-intercept
 fi
 
-# ── 4. rg: Kunkle-2019-AD vs SCZ, free intercept (matches the primary estimate's ──
-# specification, promoted 2026-08-06 -- see 02b for the same rationale.
+# ── 4. rg: Kunkle-2019-AD vs SCZ, free intercepts (as in the primary estimate) ──
 echo ""; echo "[4/4] LDSC rg: Kunkle-2019-AD vs SCZ, free intercept..."
 OUT_RG_FREE="$(win "${RESULTS_DIR}/ldsc/AD_kunkle2019_SCZ_rg_free_intercept")"
 if [[ -f "${RESULTS_DIR}/ldsc/AD_kunkle2019_SCZ_rg_free_intercept.log" ]]; then

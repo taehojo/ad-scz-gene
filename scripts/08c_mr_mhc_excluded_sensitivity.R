@@ -6,13 +6,9 @@
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
 # ============================================================================
 # 08c_mr_mhc_excluded_sensitivity.R
-# Sensitivity analysis: rerun 08_mr.R's MR (AD<->SCZ) after excluding MHC-region
-# instruments (chr6:25-35Mb, same boundary as config.R's MHC_EXCLUDE constants
-# used elsewhere in this project, e.g. coloc.abf). Motivation: 08_mr.R excludes
-# no region from instrument selection, despite the manuscript's own text noting
-# standard two-sample MR can be biased under sample overlap, and the MHC being
-# the most likely single source of unmodeled correlated pleiotropy shared by
-# both AD and SCZ GWAS.
+# Repeats the MR of 08_mr.R in both directions without instruments in the MHC (chr6:25-35 Mb, the
+# boundary of config.R that coloc.abf also uses). 08_mr.R excludes no region, and variants in the
+# MHC may affect the two disorders through different genes (pleiotropy).
 # 2026-12-24: fixed seed, 50,000 simulated distributions for MR-PRESSO (MRPRESSO_NBOOT in config.R; 1,000
 # before, not seeded), and the outlier-corrected P, 95% CIs, distortion-test P and rsIDs of the outliers
 # are saved, as in 08d. MR-PRESSO is run in matrix form (mr_presso_run() in 08_presso_matrix.R; see 08d).

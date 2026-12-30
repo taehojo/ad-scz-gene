@@ -6,12 +6,9 @@
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
 # ============================================================================
 # 06e_susie_credible_sets.R
-# Re-extracts SuSiE credible-set count/size for each H4 candidate locus
-# (06_susie_coloc.R computes coloc.susie() but never saved susie_get_cs()
-# output, so single- vs multi-causal-variant interpretation wasn't directly
-# checkable from saved files). Reuses the already-saved locus list
-# (coloc_H4_candidates.tsv) instead of redoing GWAS-significant-locus
-# discovery/clumping.
+# SuSiE credible sets of each candidate locus (PP.H4 > 0.5 in the genome-wide scan). The loci are
+# read from coloc_H4_candidates.tsv. 06_susie_coloc.R runs coloc.susie() at these loci but does
+# not save the credible sets.
 #
 # Outputs (results/susie_coloc/):
 #   coloc_susie_credible_sets.tsv   one row per lead SNP and trait: number and sizes of the

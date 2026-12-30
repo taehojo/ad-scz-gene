@@ -523,9 +523,7 @@ def parse_results():
         shared = sig["AD"] & sig["SCZ"]
         logging.info(f"  Shared TWAS hits (FDR<5% both): {len(shared)}")
 
-        # Cross-reference with the current MAGMA shared-gene list (count is
-        # whatever 09b's last run produced -- do not hardcode "36"; that was
-        # the pre-correction Sidak-proxy count and is stale)
+        # Overlap with the MAGMA shared-gene list written by 09b
         magma_f = ROOT / "results" / "magma" / "shared_gene_analysis" / \
                   "01_shared_genes_annotated.tsv"
         if magma_f.exists():

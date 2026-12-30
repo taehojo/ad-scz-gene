@@ -15,9 +15,7 @@ TRAITS <- c(
   file.path(ROOT,"data","external_munged","MDD.sumstats.gz"),
   file.path(ROOT,"data","external_munged","Parkinson.sumstats.gz"),
   file.path(ROOT,"data","external_munged","ASD.sumstats.gz"))
-# Corrected 2026-07-26: AD sample.prev previously hardcoded as 87163/762917 (a third,
-# unrelated AD GWAS's N -- see 14_multifactor_gsem.R's note for full explanation).
-# Now sourced from config.R to match the actual analyzed data (AD_munged.sumstats.gz).
+# Sample sizes of AD and SCZ: config.R; of MDD, PD and ASD: see 14_multifactor_gsem.R
 ldsc_out <- ldsc(traits=TRAITS,
   sample.prev=c(N_AD_CASE,N_SCZ_CASE,59851,33674,18381)/c(N_AD,N_SCZ,173005,482730,46350),
   population.prev=c(K_AD,K_SCZ,0.15,0.004,0.015),
@@ -66,12 +64,8 @@ if ("M2" %in% names(fits) && "M4" %in% names(fits)) {
 }
 
 cat("\n--- Wald tests ---\n")
-# M4 residual cov -- fits$M4 is frequently NULL here because M4's standardized fit
-# doesn't converge (Heywood case) and CFIcalc=TRUE's internal CFI computation errors
-# out even under suppressWarnings(), so the loop above never stores it in `fits`.
-# The dedicated M4 rerun further below (CFIcalc=FALSE) is the actual, robust source
-# of the Wald test reported in the manuscript -- this block is a best-effort extra
-# that silently does nothing if M4 isn't available here, rather than crashing.
+# Residual AD-SCZ covariance of M4. fits$M4 is NULL when usermodel() returns nothing because the
+# standardized solution of M4 does not converge (Heywood case); this block is then skipped.
 if (!is.null(fits$M4)) {
   res4 <- fits$M4$results
   row  <- res4[!is.na(res4$lhs) & res4$op=="~~" &
@@ -97,14 +91,10 @@ if (!is.null(fits$M3)) {
 write.table(mf, file.path(RESULTS,"model_comparison_lrt.tsv"), sep="\t", row.names=FALSE, quote=FALSE)
 cat("\nSaved model_comparison_lrt.tsv\n")
 
-# -- M4 run separately (without suppressWarnings, so its results are always collected) --
+# -- M4 fitted again without the CFI --
 cat("\n--- M4 (separate run, for the Wald test) ---\n")
-# Fixed 2026-07-28: this previously used tryCatch(..., warning=function(w) NULL),
-# which aborts the expression and discards its return value as soon as ANY warning
-# fires -- including the expected "standardized model failed to converge" warning,
-# even though usermodel() still returns valid unstandardized estimates (Unstand_Est/
-# Unstand_SE), which is all the Wald test below actually needs. suppressWarnings()
-# lets the call finish and keeps the result; only a genuine error discards it.
+# suppressWarnings() lets the call finish when usermodel() warns that the standardized solution
+# did not converge. The Wald test uses the unstandardized estimates (Unstand_Est, Unstand_SE).
 m4_result <- tryCatch(
   suppressWarnings(usermodel(covstruc=ldsc_out,
     model="F_psych =~ SCZ + MDD + ASD\nF_neuro =~ AD + PD\nF_psych ~~ F_neuro\nAD ~~ SCZ",
@@ -120,17 +110,8 @@ if (!is.null(m4_result)) {
                 est, se, est/se, 2*pnorm(-abs(est/se))))
   }
 } else {
-  # Fallback text removed 2026-07-28: this previously hardcoded a stale pre-ASD-fix
-  # Wald result (cov=0.00730 SE=0.00266 z=2.74 p=0.006) as a silent fallback whenever
-  # the standardized M4 fit failed -- printing a plausible-looking but wrong number
-  # instead of surfacing the failure.
-  # Also confirmed 2026-07-28: this specific model (Heywood case, non-identified AD
-  # loading) is numerically unstable enough that GenomicSEM's underlying optimizer can
-  # segfault here depending on runtime state, which tryCatch cannot recover from -- so
-  # `m4_result` being NULL may mean the process didn't return cleanly, not just an R
-  # warning. The authoritative source for this Wald test is 14_multifactor_gsem.R's
-  # M1-M4 loop, whose raw (unwrapped) usermodel() call reliably reproduces
-  # est=0.00793, SE=0.00271, Z=2.93, matching the manuscript.
+  # When the standardized solution does not converge, usermodel() only prints the unstandardized
+  # estimates (table above) and returns nothing. 14g_gsem_save_all_fits.R saves these estimates.
   cat("M4 standardized model failed to fit here -- no fallback value substituted. See 14_multifactor_gsem.R for the authoritative, reliably-reproducing Wald-test run.\n")
 }
 
@@ -157,12 +138,3 @@ if ("M2" %in% names(fits) && "M3" %in% names(fits)) {
       f_name, as.numeric(r$STD_Genotype[1]), as.numeric(r$p_value[1])))
   }
 }
-
-# FINAL SUMMARY removed 2026-07-28: this used to be a block of hardcoded cat() strings
-# (typed from an earlier successful run) rather than values read from `mf`/`m4_result`
-# above -- meaning a future rerun with different data or a code change could silently
-# leave this summary stale (as happened with the ASD sample-prevalence fix: the
-# hardcoded Wald z=2.74/p=0.006 here was already outdated before that fix even landed,
-# since it predated an earlier, separate AD-sample-prevalence correction). The `mf`
-# table and Wald-test cat() calls already printed above are the live, reproducible
-# summary; nothing further is added here.

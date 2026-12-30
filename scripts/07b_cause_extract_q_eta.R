@@ -6,11 +6,9 @@
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
 # ============================================================================
 # 07b_cause_extract_q_eta.R
-# Extracts CAUSE's q (sharing-mixture proportion) and eta (sharing effect)
-# posterior summaries from the saved fit objects -- 07_lcm_cause.R's
-# parse_cause_result() never extracted these, so the q/eta numbers cited in
-# presentation.html were never backed by a saved file. Re-derives them
-# directly from the .rds fit objects (no GWAS re-run needed).
+# Saves the posterior medians and 95% credible intervals of gamma, q (proportion of variants that
+# act through the shared factor) and eta (effect of the shared factor on the outcome) from the
+# fit objects (.rds) of 07_lcm_cause.R. No model is fitted again.
 #
 # summary.cause() returns $quants = list(sharing_model_matrix, causal_model_matrix),
 # each a 3x3 matrix: rows = c(median, lower, upper), cols = c("gamma","eta","q").

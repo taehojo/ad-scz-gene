@@ -8,29 +8,19 @@
 # ============================================================================
 # 02d_ldsc_rg_wightman_sensitivity.sh
 #
-# Internal pre-submission review: an independent AD GWAS
-# re-analysis (rg / MAGMA-29 overlap / 17q21 coloc) to address the concern that
-# this study's headline chr17q21.31/MAPT-KANSL1 finding was already reported by
-# Kumar et al. 2026 using the *same* underlying Bellenguez 2022 AD + Trubetskoy
-# 2022 SCZ GWAS pair -- so this study adds methods, not new data.
+# AD-SCZ rg with another AD GWAS: Wightman et al. 2021 (Nat Genet), in the public version without
+# UK Biobank and 23andMe (CNCR/VU SURF share,
+# PGCALZ2ExcludingUKBand23andME_METALInverseVariance_MetaAnalysis.txt.gz). Of the 85,934 AD cases
+# of Bellenguez et al. 2022, 46,828 are UK Biobank by-proxy cases, so this version leaves out the
+# largest component that the two AD GWAS share. They still have clinical cohorts in common.
+# 09j (MAGMA) and 13h (colocalization) use the same GWAS.
 #
-# This script reruns the headline AD-SCZ rg using Wightman et al. 2021 (Nat
-# Genet) AD GWAS, specifically the public release EXCLUDING BOTH UK Biobank
-# by-proxy cases AND 23andMe (downloaded via the CNCR/VU SURF share,
-# PGCALZ2ExcludingUKBand23andME_METALInverseVariance_MetaAnalysis.txt.gz) --
-# a genuinely more independent comparison than Kunkle 2019 (02c) on the UKB-
-# overlap axis specifically, since Bellenguez 2022 itself draws ~46,828 of its
-# 85,934 AD cases from UK Biobank by-proxy ascertainment (Methods S2.2).
+# This version is much smaller (N=74,004 vs 487,511), so a nonsignificant rg can also come from
+# low power.
 #
-# Tradeoff to disclose: this exclusion also removes most of Wightman's power
-# (case/control N=74,004 total here vs Bellenguez's 487,511), so a null/
-# attenuated result here is expected on power grounds alone and should not be
-# over-interpreted as evidence against the rg.
-#
-# Wightman's release has NO rsID column (only chr:pos:A1_A2 SNPID) -- this
-# script builds a chr:pos -> rsID lookup from the project's existing 1000G EUR
-# Phase3 GRCh37 .bim files (same build, already used for MAGMA/LD-score
-# reference) to recover rsIDs for munge_sumstats' --merge-alleles step.
+# The file has no rsID column (variants are given as chr:pos:A1_A2). The rsIDs are looked up by
+# position in the GRCh37 .bim files of the 1000 Genomes EUR panel, which MAGMA also uses, because
+# munge_sumstats needs them for --merge-alleles.
 set -euo pipefail
 
 source /c/AD_Schizo/config.sh
@@ -167,7 +157,7 @@ else
     check_output "${WIGHTMAN_MUNGED}.sumstats.gz"
 fi
 
-# ── 4. rg: Wightman-2021-AD vs SCZ (no-intercept, matches original headline spec) ──
+# ── 4. rg: Wightman-2021-AD vs SCZ, constrained intercepts (--no-intercept) ───
 echo ""; echo "[4a/4] LDSC rg: Wightman-2021-AD vs SCZ (no-intercept)..."
 OUT_RG="$(win "${RESULTS_DIR}/ldsc/AD_wightman2021_SCZ_rg")"
 if [[ -f "${RESULTS_DIR}/ldsc/AD_wightman2021_SCZ_rg.log" ]]; then
@@ -181,7 +171,7 @@ else
         --no-intercept
 fi
 
-# ── free-intercept (matches this study's actual primary rg specification) ────
+# ── free intercepts (as in the primary estimate) ──────────────────────────────
 echo ""; echo "[4b/4] LDSC rg: Wightman-2021-AD vs SCZ, free intercept..."
 OUT_RG_FREE="$(win "${RESULTS_DIR}/ldsc/AD_wightman2021_SCZ_rg_free_intercept")"
 if [[ -f "${RESULTS_DIR}/ldsc/AD_wightman2021_SCZ_rg_free_intercept.log" ]]; then

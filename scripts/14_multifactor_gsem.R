@@ -14,25 +14,11 @@
 ##   Model 2 (2-factor correlated): F_psychiatric (SCZ,MDD,ASD) + F_neuro (AD,PD)
 ##   Model 3 (2-factor, AD cross-loading): F_psychiatric (SCZ,MDD,ASD) + F_neuro (AD,PD)
 ##              with AD loading on both factors to test AD-psychiatric connection
-##   Interpretation: If AD loads on F_psych despite being in F_neuro, it supports
-##              a specific AD-psychiatric pathway beyond neurodegenerative biology.
 ##   Model 4 (2-factor plus a residual AD-SCZ covariance)
 ##
 ## Model names: M4 here is M3 in Table S12. M3 here (AD loading on both factors) is equivalent
-## to M2 by construction and is no longer in the paper. 14g saves the estimates of M4.
-##
-## Corrected 2026-08-02: cat()/fit_indices below previously read m1$CFI/m1$SRMR (and
-## m2/m3/m4 equivalents), which are NOT top-level fields on usermodel()'s return value --
-## they're nested at m1$modelfit$CFI/m1$modelfit$SRMR. The old code silently returned NULL
-## (no error), so multifactor_gsem_fit.tsv had always recorded CFI/SRMR as NA despite the
-## underlying model fits succeeding. This script's own fit-index output was therefore never
-## the actual source for the manuscript's cited CFI/SRMR values (0.957/0.060 for M1,
-## 0.986/0.027 for M2) -- those come from the separately-maintained, correctly-coded
-## scripts/14b_gsem_model_comparison.R (which always used $modelfit$CFI). Verified this
-## session: rerunning 14b with the current package versions (GenomicSEM 0.0.5, lavaan
-## 0.6.21) exactly reproduces every cited statistic (M1/M2/M3 chi2/CFI/SRMR, the M2-vs-M1
-## LRT P=1.3e-4, and this script's own M4 Wald test est=0.00793/SE=0.00271/Z=2.93/P=0.0034)
-## -- a genuine independent reproducibility check, not just a fix to this file's bug.
+## to M2 by construction and is no longer in the paper. The estimates and fit indices of
+## Table S12 are saved by 14g_gsem_save_all_fits.R.
 
 suppressPackageStartupMessages({
   library(GenomicSEM)
@@ -55,31 +41,12 @@ TRAITS   <- c(
 )
 TRAIT_NAMES <- c("AD", "SCZ", "MDD", "PD", "ASD")
 
-# Population sample sizes and prevalences for liability-scale conversion
-# AD/SCZ come from config.R (the canonical source, matching AD_munged/SCZ_munged.sumstats.gz).
-# MDD: N=173,005 (59,851 cases); PD: N=482,730 (33,674 cases); ASD: N=46,350 (18,381 cases)
-# Corrected 2026-07-26: AD previously hardcoded here as N=762,917/87,163 cases, a THIRD,
-# unrelated sample size matching neither the correct Bellenguez Stage I N (487,511/85,934)
-# nor the old-wrong abstract-total N (788,989/111,326) -- likely copy-pasted from a
-# different AD GWAS (closest to Wightman et al. 2021's non-23andMe total) while the actual
-# data fed into ldsc() below was always AD_munged.sumstats.gz (Bellenguez). Now sources
-# config.R directly so the liability-scale sample prevalence matches the data analyzed.
-# Corrected 2026-07-28: ASD case count was hardcoded as 11,986 (a 25.9% sample case
-# fraction), but data/external_munged/ASD.log (the actual munge_sumstats.py call for
-# this exact ASD.sumstats.gz file) shows "--N-cas 18381.0 --N-con 27969.0" -- the true
-# case count is 18,381 (a 39.7% sample case fraction), matching Grove et al. 2019's
-# published ASD case count. The wrong value had been copy-pasted into all five Step-14
-# GenomicSEM scripts (14, 14b, 14c, 14c_nomhc_sensitivity, 14d) and biased ASD's
-# liability-scale heritability (and therefore its covariance with SCZ/MDD/AD/PD in every
-# model) in all of them; all five fixed and rerun 2026-07-28.
-# Corrected 2026-07-28 (same pass): PD case count was hardcoded as 37,688, but
-# data/external_gwas/Parkinson_raw.tsv.gz (GWAS Catalog GCST009325, Nalls et al. 2019,
-# per scripts/13e_extended_rg_compute.py's own download comment) has a per-SNP N_cases
-# column that never exceeds 33,674, paired with N_controls never exceeding 449,056 --
-# both are exact: Nalls et al. 2019's excl-23andMe discovery meta-analysis reports
-# 15,056 diagnosed PD cases + 18,618 UK Biobank proxy-cases = 33,674, with 449,056
-# controls, matching this file exactly. 37,688 does not correspond to any reported
-# subset of this study. Fixed in all five Step-14 scripts and rerun 2026-07-28.
+# Sample sizes, cases and population prevalences for the liability-scale conversion
+#   AD, SCZ  config.R
+#   MDD      Wray et al. 2018 without 23andMe: N=173,005 (59,851 cases)
+#   PD       Nalls et al. 2019 without 23andMe (GCST009325): N=482,730 (15,056 diagnosed and
+#            18,618 UK Biobank by-proxy cases, together 33,674; 449,056 controls)
+#   ASD      Grove et al. 2019: N=46,350 (18,381 cases, 27,969 controls)
 N_TOTAL <- c(N_AD,      N_SCZ,      173005, 482730, 46350)
 N_CASE  <- c(N_AD_CASE, N_SCZ_CASE, 59851,  33674,  18381)
 PREV_POP  <- c(K_AD,    K_SCZ,      0.15,  0.004, 0.015)  # population prevalence

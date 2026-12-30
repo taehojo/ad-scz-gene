@@ -7,11 +7,9 @@
 # ============================================================================
 # 09j_magma_wightman_sensitivity.R
 #
-# Independent-AD-GWAS sensitivity: MAGMA 29-shared-gene overlap re-analysis using
-# Wightman et al. 2021 (excl. UKB + 23andMe) as an independent AD GWAS, instead
-# of Bellenguez 2022 -- reuses this study's existing, unchanged SCZ MAGMA result
-# (Trubetskoy 2022, results/magma/SCZ_gene_pval.tsv) since only the AD side
-# needs replacing for this specific sensitivity check.
+# MAGMA overlap with another AD GWAS: Wightman et al. 2021 (without UK Biobank and 23andMe) in
+# place of Bellenguez et al. 2022. The SCZ gene results are those of the main analysis (Trubetskoy
+# et al. 2022, results/magma/SCZ_gene_pval.tsv).
 #
 # Input: data/processed/AD_wightman2021_prep.tsv.gz (SNP/A1/A2/BETA/SE/P/N,
 # rsIDs already recovered from chr:pos via 1000G lookup -- see 02d).
@@ -34,7 +32,7 @@ wightman <- fread("C:/AD_Schizo/data/processed/AD_wightman2021_prep.tsv.gz")
 wightman <- merge(wightman, bim, by = "SNP")
 cat("  Wightman 2021:", nrow(wightman), "SNPs with CHR/BP\n")
 
-# ── 2. Run real MAGMA (same invocation pattern as 09_magma_fuma.R) ──────────
+# ── 2. Run MAGMA (same calls as in 09_magma_fuma.R) ───────────────────────────
 cat("[2/4] Running MAGMA gene-based test...\n")
 snp_file  <- file.path(out_dir, "wightman_snps.txt")
 annot_pfx <- file.path(out_dir, "wightman_annot")
@@ -96,7 +94,7 @@ cat("  SCZ significant (P<", P_THRESH, "):", length(scz_sig), "\n")
 cat("  Shared:", length(shared), "\n")
 if (length(shared) > 0) cat(" ", paste(sort(shared), collapse = ", "), "\n")
 
-# ── 4. Compare against the original 29 (Bellenguez-based) shared genes ──────
+# ── 4. Compare with the 29 shared genes of the main analysis ──────────────────
 cat("\n[4/4] Comparison against original Bellenguez-based 29-gene set...\n")
 orig29 <- fread(file.path(res_dir, "shared_gene_analysis", "01_shared_genes_annotated.tsv"))
 orig29_genes <- unique(orig29$gene)
@@ -106,7 +104,7 @@ cat("\n  Of the original 29, how many are AD-significant (P<", P_THRESH, ") usin
     length(still_sig), "/", length(orig29_genes), "\n")
 if (length(still_sig) > 0) cat("  ", paste(sort(still_sig), collapse = ", "), "\n")
 
-# per-gene P for the 3 headline chr17q21.31 genes specifically
+# P values of three genes at chr17q21.31
 headline <- c("MAPT", "KANSL1", "CRHR1")
 cat("\n  Headline chr17q21.31 genes, Wightman-2021 AD gene_p:\n")
 print(wightman_genes[gene %in% headline, .(gene, n_snps, gene_p)])

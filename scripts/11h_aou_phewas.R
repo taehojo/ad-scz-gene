@@ -52,8 +52,7 @@ if (!file.exists(config_local))
 source(config_local)
 
 # PRS_DIR: the shared PRS directory defined by config_aou.R (same path as 11d/11e).
-# Saved before WORK_DIR is redefined as this script's own output directory
-# (see 11g_aou_survival.R for the bug this prevents).
+# Saved before WORK_DIR is redefined as this script's own output directory.
 PRS_DIR  <- WORK_DIR
 WORK_DIR <- "/home/jupyter/aou_phewas"
 dir.create(WORK_DIR, recursive = TRUE, showWarnings = FALSE)

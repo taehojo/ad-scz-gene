@@ -45,10 +45,6 @@ if (HAVE_SURVMINER) library(survminer) else cat("  [WARNING] survminer not used.
 
 # PRS_DIR: the shared PRS directory defined by config_aou.R (same path as 11d/11e).
 # Saved before WORK_DIR is redefined as this script's own output directory.
-# (Without this, phenotype_aou.tsv/prs_scores_aou.tsv would be read from /home/jupyter
-#  directly, while 11d/11e always write to and read from /home/jupyter/aou_prs/ --
-#  so a stale cached copy could be used silently after re-running 11d.
-#  Fixed 2026-08-02.)
 PRS_DIR  <- WORK_DIR
 WORK_DIR <- "/home/jupyter/aou_survival"
 dir.create(WORK_DIR, recursive = TRUE, showWarnings = FALSE)
@@ -105,9 +101,7 @@ if (length(pc_cols) == 0)
 dat[, AD_PRS_z  := scale(AD_PRS)[,1]]
 dat[, SCZ_PRS_z := scale(SCZ_PRS)[,1]]
 
-# PC standardisation: raw-scale PCs in the Cox model produced numerical artefacts
-# such as HR~9.5e-26 (PC1) / 6.2e19 (PC9) (PRS_z was standardised but the PCs were not);
-# now uses the same rule as 11e.
+# PC standardisation, as in 11e: with PCs on their raw scale, the Cox model is numerically unstable.
 for (pc in pc_cols) dat[, (pc) := scale(get(pc))[,1]]
 
 cat(sprintf("Covariate PCs: %s (standardised)\n", paste(pc_cols, collapse=", ")))
@@ -173,10 +167,8 @@ run_logistic <- function(data, outcome, predictor, label) {
   if (is.null(fit)) return(NULL)
   cf  <- coef(summary(fit))[predictor, , drop=FALSE]
   ci  <- confint(fit, predictor, level = 0.95)
-  # n/n_case: glm() drops rows with missing values (e.g. PCs) via na.omit, so the
-  # complete-case sample actually used in the regression is reported (OR/P were always
-  # computed on that sample; earlier versions reported the pre-filter N in this column,
-  # which differed from 11e's explicit complete.cases() N).
+  # n/n_case: glm() drops rows with missing values (e.g. PCs), so the numbers reported are those of
+  # the sample used in the regression.
   n_used      <- nobs(fit)
   n_case_used <- sum(fit$model[[outcome]] == 1)
   data.table(label=label, n=n_used, n_case=n_case_used,

@@ -6,11 +6,11 @@
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
 # ============================================================================
 """
-Step 13g: Window-size sensitivity analysis for 17q21 coloc
-Same coloc.abf method as 13a_colocalization.py, same center SNP as Step 06's
-coloc.abf lead (rs382362, chr17:45,614,010 hg38 -- corrected 2026-06-17;
-43,691,377 is rs382362's hg19 position, not hg38), varying window half-width
-to characterize exactly where/how PP.H4 degrades into PP.H3 as the window widens.
+Step 13g: window-size sensitivity of the colocalization at chr17q21.31
+Same coloc.abf calculation as in 13a_colocalization.py. The windows are centered on rs382362, the
+AD lead SNP at MAPT-KANSL1 (06_susie_coloc.R; GRCh38 chr17:45,614,010, GRCh37 chr17:43,691,377).
+Their half-width goes from 250 kb to 1.5 Mb, to show how PP.H4 and PP.H3 change as the window
+widens.
 """
 import logging
 import sys
@@ -37,12 +37,9 @@ CHAIN = ROOT / "reference" / "liftover" / "hg19ToHg38.over.chain.gz"
 # the readers come from coloc_common.py (R1 correction 2026-12-15: allele-order-independent
 # merge; the same PP.H3 expression as 13a; numeric P values for the lead variants).
 CHROM = 17
-# rs382362's hg19 BP (from coloc_H4_candidates.tsv, derived from the hg19 1000G bim
-# used for clumping) is 43,691,377. This script operates in hg38 (AD GWAS native
-# build), so the correct center is the hg38 liftover of that position: 45,614,010
-# (verified via reference/liftover/hg19ToHg38.over.chain.gz). Using the raw hg19
-# number here would silently center the sweep ~1.9Mb away from the true region.
-CENTER_BP = 45_614_010  # rs382362 hg38 (Step 06 coloc.abf lead SNP for 17q21; corrected 2026-06-17, was hg19-as-hg38 bug)
+# The AD GWAS is in GRCh38, so the windows are centered on the GRCh38 position of rs382362
+# (GRCh37 43,691,377, lifted over with hg19ToHg38.over.chain.gz).
+CENTER_BP = 45_614_010  # rs382362, GRCh38
 HALF_WIDTHS_KB = [250, 500, 750, 1000, 1250, 1500]  # -> total window 500kb .. 3Mb
 MAX_HALF_WIDTH_BP = max(HALF_WIDTHS_KB) * 1000
 
@@ -84,10 +81,6 @@ def main():
                      f"lead_dist={row['lead_dist_kb']:.0f}kb")
 
     out = pd.DataFrame(results)
-    # 2026-06-22: write directly to the FIXED name -- the center-bp bug here
-    # was already corrected, so a future rerun should not recreate a
-    # plain-named file that could be confused with the old buggy one
-    # (renamed to coloc_17q21_window_sensitivity_OLD_wronghg19center.tsv).
     out.to_csv(RESULTS / "coloc_17q21_window_sensitivity_FIXED.tsv", sep="\t", index=False)
     print("\n" + "=" * 90)
     print(f"17q21 COLOC WINDOW-SIZE SENSITIVITY (center=rs382362, chr17:{CENTER_BP:,} hg38)")

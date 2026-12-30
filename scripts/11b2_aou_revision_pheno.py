@@ -7,9 +7,9 @@
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
 # ============================================================================
 """
-11b2_aou_revision_pheno.py  (ADJ R1 revision, Reviewer #1 comment 7; written 2026-12-09)
-Extra phenotype fields needed for the revision analyses (11i). Does NOT modify the
-canonical phenotype file from 11b; writes a separate file joined on person_id.
+11b2_aou_revision_pheno.py
+Extra phenotype fields for 11i. The phenotype file of 11b stays as it is; this script writes a
+separate file that is joined on person_id.
 
 Run on: AoU Workbench terminal, AFTER 11b (same EUR definition, same config).
 Output: {WORKSPACE_BUCKET}/revision/phenotype_revision_extra.tsv

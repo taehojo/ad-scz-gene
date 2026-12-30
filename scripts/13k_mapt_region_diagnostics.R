@@ -5,11 +5,11 @@
 # Main outputs: results/mapt_r1/
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
 # ============================================================================
-# 13k_mapt_region_diagnostics.R  (R1 revision, Reviewer #1 comment 2; 2026-12-10)
+# 13k_mapt_region_diagnostics.R
 #
-# chr17q21.31 (MAPT-KANSL1) diagnostics requested by the reviewer:
+# Diagnostics for chr17q21.31 (MAPT-KANSL1):
 #   A. variant harmonization / build / allele alignment / allele-frequency QC
-#   B. LD-reference suitability: 1000G EUR (n=489, used in the original analyses) vs a
+#   B. LD-reference suitability: 1000G EUR (n=489, used in the main analyses) vs a
 #      UK Biobank European LD reference (n=362,320; Prive et al. bigsnpr LD, HapMap3)
 #   C. coloc.abf and coloc.susie re-run with the UKB LD reference (HapMap3 variants)
 #   D. haplotype-aware conditional analysis on the H1/H2 inversion tag rs8070723

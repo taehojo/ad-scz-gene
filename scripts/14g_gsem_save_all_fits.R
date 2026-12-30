@@ -8,10 +8,10 @@
 #               (LDSC log: results/genomic_sem/5trait_ldsc_record_ldsc.log)
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
 # ============================================================================
-## Step 14g (R1, 2026-12-24): 14 and 14e print some numbers of Table S12 without saving them:
-## the unconstrained M4 fit and the fit indices of M4-fixed. This script fits the models of
-## Table S12 from the same input and saves all estimates and fit indices. It also saves the
-## LDSC matrix and its sampling covariance matrix, from which every model can be refitted.
+## Step 14g: fits the models of Table S12 from the same input as 14 and 14e and saves all
+## estimates and fit indices, among them the unconstrained M4 fit, which 14 and 14b only print.
+## It also saves the LDSC matrix and its sampling covariance matrix, from which every model can
+## be refitted.
 ##
 ## Model names: M4 in the scripts is M3 in Table S12, and M4-fixed is M3-fixed. M3 in the
 ## scripts (AD loading on both factors) is no longer in the paper.

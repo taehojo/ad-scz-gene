@@ -5,9 +5,7 @@
 # >= 50 cases). The plotting code is the Manhattan-plot block of 11h_aou_phewas.R,
 # unchanged except for reading the exported table instead of the in-workspace object.
 #
-# Why: the PDFs written inside the AoU workspace used category labels that the
-# workspace fonts could not render. Labels are now English (see 11h), and this script
-# reproduces the figures from the aggregate output without workspace access.
+# It needs only the exported table, so the figures can be drawn without access to the workspace.
 #
 # Run: Rscript scripts/11h2_phewas_manhattan_from_export.R
 # Output: results/aou/04_phewas_manhattan_{AD,SCZ}_PRS.pdf

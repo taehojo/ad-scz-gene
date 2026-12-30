@@ -9,28 +9,18 @@
 ##
 ## Model names: M4 here is M3 in Table S12, and M4-fixed is M3-fixed.
 ##
-## Context (added 2026-08-06, internal co-author review):
 ## M4 ("F_psych =~ SCZ+MDD+ASD \n F_neuro =~ AD+PD \n F_psych~~F_neuro \n AD~~SCZ",
-## from 14_multifactor_gsem.R / 14b_gsem_model_comparison.R) is a Heywood case in its
-## original, unconstrained specification: AD's own residual variance is estimated
-## negative (-52.5) and AD's loading onto F_neuro is not identified (7.25, SE about
-## 123,000; saved by 14g) -- the model's standardized fit does not converge
-## at all. The manuscript's originally-cited Wald test for the residual AD-SCZ
-## covariance (est=0.0079, SE=0.0027, Z=2.93, P=0.0034) came only from the
-## unstandardized fit, obtained with CFIcalc=FALSE specifically to sidestep the
-## standardization failure (see 14b's own comments) -- a real instability, not a
-## resolved caveat.
+## from 14_multifactor_gsem.R / 14b_gsem_model_comparison.R) is a Heywood case: the residual
+## variance of AD is estimated as negative (-52.5), the loading of AD on F_neuro is not
+## identified (7.25, SE about 123,000; saved by 14g), and the standardized fit does not converge.
+## Its residual AD-SCZ covariance (est=0.0079, SE=0.0027, Z=2.93, P=0.0034) comes from the
+## unstandardized fit.
 ##
-## Fix: fix AD's and PD's own residual variances to their values in M2 (2-factor, no
-## AD-SCZ residual term), as an identification constraint. The values come from the
-## same data. This refit converges cleanly (CFI=1.0, SRMR=0.019, chisq=3.05,
-## df=5, no Heywood case), and the residual AD-SCZ covariance is smaller and less
-## significant than in the unstable fit: est=0.0060, SE=0.0024, Z=2.50, P=0.012.
-## This P=0.012 is the manuscript's operative statistic for this claim (Results
-## Section 3.10, Table S12), not the original P=0.0034.
-##
-## R1 change (2026-12-24): the fit indices are now written to m4_fixed_variance_fit.tsv.
-## Before, they were only printed. The estimates did not change.
+## This script fixes the residual variances of AD and PD at their estimates in M2 (two factors,
+## no AD-SCZ covariance) as an identification constraint. The values come from the same data.
+## The fit converges without a Heywood case (CFI=1.0, SRMR=0.019, chisq=3.05, df=5). The residual
+## AD-SCZ covariance is 0.0060 (SE=0.0024, Z=2.50, P=0.012), the estimate reported in Section 3.10
+## and Table S12. The fit indices are written to m4_fixed_variance_fit.tsv.
 
 suppressPackageStartupMessages({library(GenomicSEM)})
 ROOT <- "C:/AD_Schizo"

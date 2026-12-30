@@ -8,13 +8,10 @@
 # ============================================================================
 """
 09h_magma_29gene_enrichment.py
-Hypergeometric enrichment test for the 29-gene AD-SCZ MAGMA overlap.
-
-Added 2026-08-02 in response to an internal pre-submission review: the manuscript's
-headline 29-gene intersection (171 AD-significant genes x 632 SCZ-significant genes,
-out of ~18,200 tested per trait) never had a formal enrichment test against chance,
-unlike the analogous TWAS 124-gene overlap (which already has a hypergeometric test,
-see 12c_twas_overlap_hypergeometric.py).
+Hypergeometric test of the overlap between the genes that MAGMA found significant for AD (171)
+and for SCZ (632), out of about 18,200 genes tested per trait: are the 29 shared genes more
+than expected by chance? This test treats genes as independent. The primary test of the overlap
+permutes whole LD blocks (09i_block_permutation_enrichment_1M.py).
 
 Universe = genes tested (i.e., assigned a MAGMA gene_p) in BOTH the AD and SCZ runs,
 since a gene must be eligible for significance in both traits to be a candidate for

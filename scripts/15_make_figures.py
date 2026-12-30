@@ -7,7 +7,7 @@
 # ============================================================================
 """
 Generate publication figures for the AD-SCZ shared genetic architecture manuscript.
-All data pulled directly from results/ files (no invented numbers).
+The data are read from the files in results/.
 Palette: blue = AD, green = SCZ in every figure; the loci of Figure 2 use blue, yellow, violet and dark green.
 """
 import csv
@@ -118,14 +118,8 @@ ax.axhline(thresh, color=INK_MUTED, linewidth=1.0, linestyle=(0, (4, 3)), zorder
 ax.text(thresh + 0.15, ax.get_ylim()[1] if False else max(ys_all) * 1.02, "P = 2.5×10⁻⁶",
         color=INK_MUTED, fontsize=8, va="top", ha="left")
 
-# label a few key genes directly (selective labels only), with per-gene offsets to avoid collisions.
-# Fixed 2026-08-03: KANSL1's original offset (7,-11) placed its label almost on top of
-# TBX6's point (a different, chr16p11.2/blue gene at nearly the same AD significance,
-# ~0.3 lower in SCZ significance) with no leader line, making it visually ambiguous which
-# dot "KANSL1" referred to -- a real problem since this is the headline chr17q21.31 locus.
-# Moved KANSL1's label further from the dense cluster and added a thin leader line to
-# every labeled point so label-to-point correspondence is unambiguous regardless of local
-# point density.
+# Label a few key genes only. Every label has its own offset and a thin leader line to its point,
+# so that it is clear which point it names where points lie close together (KANSL1 and TBX6).
 LABEL_OFFSETS = {
     "MAPT": (14, -18),
     "CRHR1": (-42, 10),

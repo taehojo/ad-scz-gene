@@ -5,11 +5,11 @@
 # Main outputs: results/sc_ldsc/R1_tau_star_difference_all265.tsv, R1_tau_star_jackknife15.tsv
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
 # ============================================================================
-"""10d_celltype_tau_star_difference.py  (R1 revision, Reviewer #1 comment 8; 2026-12-10)
+"""10d_celltype_tau_star_difference.py
 
-Reviewer: raw S-LDSC coefficients (tau) are not on a scale comparable across GWAS with
-different sample sizes / heritability, and testing only the union of each trait's top-8
-cell types is a post-selection comparison.
+Raw S-LDSC coefficients (tau) are not on a scale comparable across GWAS with different sample
+sizes / heritability, and testing only the union of each trait's top-8 cell types is a
+post-selection comparison.
 
 This script
  1. converts every cell-type coefficient to the standardized tau* (Gazal et al. 2017):

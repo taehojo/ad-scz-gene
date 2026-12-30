@@ -95,10 +95,7 @@ SCZ_NCON=77258      # EUR controls
 
 # ── Prevalence / sample case fraction (for liability-scale h2 conversion) ───────
 # AD: Bellenguez 2022 Stage I discovery meta-analysis (N=487,511; cases=85,934 [39,106 clinical + 46,828 UKB-by-proxy]; controls=401,577)
-# Corrected 2026-07-26: previously used the abstract-level combined Stage I+II total (788,989/111,326),
-# which does not correspond to any genome-wide summary statistics file (Stage II was a targeted
-# candidate-locus replication only) — see config.R's N_AD note. This mirror was missed in the
-# 2026-07-16 fix to config.R/config_aou.R/config_aou.json; now synced.
+# The public genome-wide summary statistics cover Stage I only (see config.R).
 K_S_AD="0.1763"    # 85934/487511 sample case fraction
 K_AD="0.05"        # population prevalence
 

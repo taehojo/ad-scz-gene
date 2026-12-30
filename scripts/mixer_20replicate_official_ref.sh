@@ -7,10 +7,9 @@
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
 # ============================================================================
 # mixer_20replicate_official_ref.sh
-# Runs the full MiXeR fit1/fit2/test1/test2 pipeline 20 times with different seeds,
-# using the OFFICIAL comorment/mixer reference data (not the locally-computed LD),
-# to address both the "single-replicate" and "non-standard LD reference" caveats
-# in the manuscript (§3.8/§4 Limitations) at once.
+# Runs MiXeR (fit1, fit2, test1, test2) 20 times with different seeds and the reference data
+# distributed with MiXeR (comorment/mixer). The paper reports the mean, SD and range over the 20
+# replicates (Section 3.8, Table S9).
 #
 # Designed to run fully detached (launched via `setsid ... </dev/null &`) so it
 # survives the launching shell/session ending.

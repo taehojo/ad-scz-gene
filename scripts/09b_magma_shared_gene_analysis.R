@@ -7,7 +7,7 @@
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
 # ============================================================================
 # 09b_magma_shared_gene_analysis.R
-# Follow-up analyses of the AD-SCZ MAGMA shared genes (29 genes from the real MAGMA re-test; not the earlier 36-gene Sidak proxy)
+# Follow-up analyses of the 29 genes that MAGMA found significant for both AD and SCZ
 #   1. regional cluster classification + annotation
 #   2. cross-check against coloc H4 loci
 #   3. GO / KEGG / Reactome pathway enrichment (clusterProfiler)
@@ -256,10 +256,8 @@ if (HAS_CP && HAS_ORGHS) {
   enrich_list <- list(GO_BP = go_bp, GO_MF = go_mf,
                       KEGG = go_kegg, Reactome = go_reactome)
 
-  # Remove any stale 03_enrich_<label>.tsv from a previous run before this
-  # loop runs -- a "no significant term" result below skips fwrite(), which
-  # otherwise leaves an old file (possibly from a completely different gene
-  # list) on disk looking like current output.
+  # Files of a previous run are deleted first: fwrite() is not called when no term is
+  # significant, and the old file would then stay.
   for (nm in names(enrich_list)) {
     old_f <- file.path(OUT_DIR, sprintf("03_enrich_%s.tsv", nm))
     if (file.exists(old_f)) file.remove(old_f)
@@ -329,10 +327,8 @@ if (HAS_STRING && HAS_IGRAPH) {
       )
 
       if (!is.null(interactions) && nrow(interactions) > 0) {
-        # STRINGdb::get_interactions() returns each edge duplicated (same
-        # from/to/score row twice) -- confirmed 2026-06-19, every row in a
-        # prior run appeared exactly twice. Dedupe before saving so downstream
-        # interaction/degree counts aren't silently inflated 2x.
+        # STRINGdb::get_interactions() returns every edge twice (the same from/to/score row), so
+        # duplicate rows are removed before saving.
         interactions <- unique(as.data.table(interactions))
         fwrite(interactions,
                file.path(OUT_DIR, "04_string_interactions.tsv"), sep = "\t")

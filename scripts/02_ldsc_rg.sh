@@ -27,7 +27,7 @@ OUT_H2_SCZ="$(win "${RESULTS_DIR}/ldsc/SCZ_h2")"
 
 OUT_RG_FREE="$(win "${RESULTS_DIR}/ldsc/AD_SCZ_rg_free_intercept")"
 
-# ── 1a. rg with --no-intercept (power-maximizing estimate) ────────────────────
+# ── 1a. rg with constrained intercepts (--no-intercept; sensitivity analysis) ──
 echo "[1/4] LDSC rg: AD vs SCZ (no-intercept)..."
 if [[ -f "${RESULTS_DIR}/ldsc/AD_SCZ_rg.log" ]]; then
     echo "  → cache exists, skipping (delete ${RESULTS_DIR}/ldsc/AD_SCZ_rg.log to rerun)"
@@ -40,13 +40,11 @@ else
         --no-intercept
 fi
 
-# ── 1b. rg without --no-intercept (estimates cross-trait intercept) ───────────
-# NOTE: The cross-trait intercept (gcov_int) from this run reflects BOTH sample
-# overlap AND residual population stratification between the two studies.
-# AD (Bellenguez 2022) and SCZ (PGC3 EUR) are independent cohorts, so any
-# non-zero gcov_int is likely driven by shared ancestry structure.
-# Downstream: 05_lava_local_rg.R uses gcov_int as a sample-overlap proxy —
-# this is an approximation and may slightly over-correct local rg estimates.
+# ── 1b. rg with free intercepts (the primary estimate) ────────────────────────
+# The cross-trait intercept (gcov_int) of this run can reflect sample overlap (the two GWAS
+# may share controls) and residual population stratification. Summary statistics cannot
+# separate the two. 05_lava_local_rg.R uses gcov_int to correct for sample overlap, which may
+# slightly over-correct the local rg.
 echo "[2/4] LDSC rg: AD vs SCZ (free intercept -- cross-trait intercept estimated)..."
 if [[ -f "${RESULTS_DIR}/ldsc/AD_SCZ_rg_free_intercept.log" ]]; then
     echo "  → cache exists, skipping"

@@ -5,7 +5,7 @@
 # Main outputs: figures/FigureS2_chr17q21_regional.{tif,pdf,png}
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
 # ============================================================================
-"""13k_plot_mapt_region.py -- regional association plots for chr17q21.31 (R1, Reviewer #1 c2).
+"""13k_plot_mapt_region.py -- regional association plots for chr17q21.31 (Figure S2).
 Panels: AD, SCZ (-log10 P, GRCh37; colored by r2 with H1/H2 tag rs8070723 from UKB LD),
         then both traits conditional on rs8070723 (HapMap3 SNPs), then a gene track.
 Output: figures/FigureS2_chr17q21_regional.{tif,pdf}  (600 dpi TIFF)

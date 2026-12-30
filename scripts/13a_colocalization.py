@@ -44,8 +44,8 @@ CHAIN   = ROOT / "reference" / "liftover" / "hg19ToHg38.over.chain.gz"
 # ──────────────────────────────────────────────────────────
 def define_loci():
     """
-    Group MAGMA shared genes into loci (merge within 1Mb of each other).
-    Returns list of (locus_name, chrom, center_hg38, gene_list).
+    Returns the loci to test as a list of (locus_name, chrom, start, end, gene_list), GRCh38.
+    The windows are those of KNOWN_LOCI.
     """
     magma_f = ROOT / "results" / "magma" / "shared_gene_analysis" / \
               "01_shared_genes_annotated.tsv"
@@ -54,11 +54,8 @@ def define_loci():
         return []
 
     mg = pd.read_csv(magma_f, sep="\t")
-    # Need chromosome positions — use NCBI gene positions from MAGMA output
-    # The file has: gene, ensembl, chr, ...
-    # We need start/end positions. Let's use the MAGMA annotated gene file.
-    # Fallback: use known positions for our key genes
-    # Try to get gene coords from MAGMA gene analysis output
+    # Gene positions of the MAGMA annotation file, if it exists. They are read but not used: the
+    # windows come from KNOWN_LOCI below.
     magma_annot = ROOT / "results" / "magma" / "ad_scz_magma.genes.annot"
     if not magma_annot.exists():
         magma_annot = next(ROOT.glob("results/magma/*.genes.annot"), None)
@@ -80,7 +77,7 @@ def define_loci():
                     except Exception:
                         pass
 
-    # Known loci from our analysis (hg38 coordinates)
+    # Loci to test (GRCh38 windows)
     # R1 correction (2026-12-22): the chr17q21.31 window. It was 43.5-46.0 Mb, which are the
     # GRCh37 positions of the locus used as GRCh38 positions. In GRCh38 that window ends before
     # the end of MAPT and leaves out KANSL1, and it includes the separate AD signal at GRN
@@ -176,9 +173,7 @@ def run_coloc_all(only=None):
         return
 
     out = pd.DataFrame(results).sort_values("PP.H4", ascending=False)
-    # Canonical output name (2026-06-22): the formula above is now correct,
-    # so this script's own output is the single source of truth -- no
-    # separate "_FIXED" companion file needed going forward.
+    # Main output file (all loci), or a separate file when only one locus is run
     out_name = "coloc_results_CANONICAL.tsv" if not only else f"coloc_results_{only}_only.tsv"
     out.to_csv(RESULTS / out_name, sep="\t", index=False)
     logging.info(f"\nSaved {out_name} ({len(out)} loci)")

@@ -7,11 +7,11 @@
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
 # ============================================================================
 """Figure 3 (R1): regional sharing at chr17q21.31.
-A  MAGMA gene-level -log10 P (MAPT, CRHR1, KANSL1), unchanged from v5.
-B  Colocalization PP.H4: original lead-SNP windows (results/susie_coloc), the HapMap3 variants
+A  MAGMA gene-level -log10 P (MAPT, CRHR1, KANSL1).
+B  Colocalization PP.H4: lead-SNP windows (results/susie_coloc), the HapMap3 variants
    harmonized against the UK Biobank reference, and after conditioning on the H1/H2 inversion
    tag rs8070723 (results/mapt_r1). coloc.abf does not use LD; the third bar differs from the
-   first two in the variant set, not in the LD reference (label corrected in R1, 2026-12-15).
+   first two in the variant set.
 C  SMR across the region: best P_SMR per gene (eQTL or sQTL, Brain Cortex) for every gene
    passing the Bonferroni threshold (0.05/120) in either trait; MAPT highlighted.
 Writes Manuscript/Figures/Main/Figure3_17q21_R1.{png,tif,pdf}."""

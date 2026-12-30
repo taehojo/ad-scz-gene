@@ -18,8 +18,7 @@ TRAITS <- c(
   file.path(ROOT,"data","external_munged","ASD.sumstats.gz"))
 
 cat("Running 5-trait LDSC (this takes a few minutes)...\n")
-# Corrected 2026-07-26: AD sample.prev previously hardcoded as 87163/762917 (a third,
-# unrelated AD GWAS's N) -- see 14_multifactor_gsem.R's note. Now sourced from config.R.
+# Sample sizes of AD and SCZ: config.R; of MDD, PD and ASD: see 14_multifactor_gsem.R
 ldsc_out <- ldsc(traits=TRAITS,
   sample.prev=c(N_AD_CASE,N_SCZ_CASE,59851,33674,18381)/c(N_AD,N_SCZ,173005,482730,46350),
   population.prev=c(K_AD,K_SCZ,0.15,0.004,0.015),

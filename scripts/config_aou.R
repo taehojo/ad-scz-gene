@@ -15,12 +15,9 @@
 #   gsutil cp scripts/config_aou.json gs://YOUR_BUCKET/scripts/  <- for the Python scripts
 
 # ── Sample information (same values as config.R) ───────────────────────────────
-# Corrected 2026-07-16: N_AD was hardcoded to Bellenguez et al. 2022's abstract-level
-# combined Stage I+II total (788,989/111,326/677,663), but this project's actual AD
-# sumstats file is Stage I only (no genome-wide summary stats exist for the combined
-# total) — see config.R for full provenance note. This duplicate copy had drifted
-# out of sync with config.R and must be re-uploaded to AoU (gsutil cp) before rerunning
-# 11d/11e/11g/11h.
+# AD: Stage I of Bellenguez et al. 2022, the part with public genome-wide summary statistics
+# (see config.R). If these values change in config.R, change them here too and upload this
+# file again before running 11d, 11e, 11g or 11h.
 N_AD       <- 487511L;  N_AD_CASE  <- 85934L;   N_AD_CTRL  <- 401577L
 N_SCZ      <- 130644L;  N_SCZ_CASE <- 53386L;   N_SCZ_CTRL <- 77258L
 
@@ -31,7 +28,7 @@ K_S_AD  <- N_AD_CASE  / N_AD    # ≈ 0.1763 (sample case fraction)
 K_S_SCZ <- N_SCZ_CASE / N_SCZ   # ≈ 0.4088
 
 # n_eff = 4 * N_case * N_ctrl / N_total (Lee et al. 2012)
-AD_NEFF  <- 4 * N_AD_CASE  * N_AD_CTRL  / N_AD    # ≈ 283,247
+AD_NEFF  <- 4 * N_AD_CASE  * N_AD_CTRL  / N_AD    # 283,145
 SCZ_NEFF <- 4 * N_SCZ_CASE * N_SCZ_CTRL / N_SCZ   # ≈ 126,280
 
 # ── Analysis thresholds ─────────────────────────────────────────────────────────
@@ -79,11 +76,8 @@ MIN_LDREF_MATCH_SNP  <- 50000L   # minimum SNPs matched to the LDpred2 LD refere
 N_PCS                <- 10L      # number of PCs included in regressions
 
 # ── Canonical PRS-method tag ────────────────────────────────────────────────────
-# 11d_aou_ldpred2.R is the canonical PRS script. Earlier exploratory alternatives
-# (weights scored with plink2 or Hail) could write the same prs_scores_aou.tsv, so every
-# 11d script writes a 'method' column with its own name, and 11e/11g/11h check that
-# column when loading the scores. Only 11d_aou_ldpred2.R is included in this
-# repository, as it is the method reported in the paper.
+# 11d_aou_ldpred2.R, the method reported in the paper, writes this name into the 'method'
+# column of prs_scores_aou.tsv. 11e, 11g, 11h and 11i check it when they load the scores.
 CANONICAL_PRS_METHOD <- "ldpred2_bigsnpr"
 
 # ── Analysis thresholds (additional) ────────────────────────────────────────────

@@ -190,7 +190,7 @@ assign_to_genes_fast <- function(ss_dt, genes_dt, label = "") {
   # Aggregate per gene: n_snps, min_p, Sidak-corrected gene p
   # NOTE: Sidak assumes SNP independence within the gene window.
   # SNPs in LD will cause gene_p to be over-conservative (effective N < n_snps).
-  # Real MAGMA uses LD-aware regression; this is an approximation.
+  # MAGMA takes LD into account; this is an approximation.
   result <- hits[, .(
     n_snps    = .N,
     min_snp_p = min(P),
@@ -203,7 +203,7 @@ assign_to_genes_fast <- function(ss_dt, genes_dt, label = "") {
   result
 }
 
-# ── Run gene analysis: real MAGMA if available, else Sidak proxy ──────────────
+# ── Run gene analysis: MAGMA if available, else the Sidak approximation ───────
 run_magma_gene <- function(ss_dt, label) {
   cat("  Running real MAGMA for", label, "...\n")
   snp_file    <- file.path(res_dir, paste0(label, "_snps.txt"))

@@ -6,13 +6,15 @@
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
 # ============================================================================
 """
-Step 13e: Extended Genetic Correlation — Actual LDSC Computation
-Downloads GWAS sumstats for MDD (Wray 2018), Parkinson (Nalls 2019),
-munges them, and runs bivariate LDSC rg against Bellenguez 2022 AD.
+Step 13e: genetic correlation of AD with other disorders (LDSC)
+Downloads the GWAS summary statistics of MDD (Wray et al. 2018) and Parkinson's disease (Nalls
+et al. 2019), munges them for GenomicSEM (step 14), and runs bivariate LDSC with the AD GWAS of
+Bellenguez et al. 2022 (constrained intercepts).
 
-ASD already computed (rg=-0.0243, ns) in prior run.
-BPD and ADHD: no publicly-available genome-wide sumstats found;
-published rg from Anttila 2018 included in final merged table.
+For ASD the table takes the value of an earlier LDSC run (rg=-0.0243, not significant; see
+GWAS_CONFIGS), and for BPD and ADHD published values (Anttila et al. 2018). The genetic
+correlations reported in the paper (Table S3) have free intercepts; they come from
+14_multifactor_gsem.R and are saved by 14g_gsem_save_all_fits.R.
 """
 import gzip
 import logging
@@ -47,11 +49,10 @@ RESULTS_DIR = ROOT / "results" / "extended_rg"
 for d in [GWAS_DIR, MUNGE_DIR, RESULTS_DIR]:
     d.mkdir(parents=True, exist_ok=True)
 
-# Downloads use the default SSL context, so server certificates are verified. (The run
-# version switched verification off for the EBI server; that is not needed and was removed
-# for this release.) If a download fails, for example behind a proxy, fetch the file by hand
-# from the URL in GWAS_CONFIGS and save it as data/external_gwas/<trait>_raw.tsv.gz
-# (MDD_raw.tsv.gz, Parkinson_raw.tsv.gz); the script then skips the download.
+# Downloads use the default SSL context, so server certificates are verified. If a download
+# fails, for example behind a proxy, fetch the file by hand from the URL in GWAS_CONFIGS and save
+# it as data/external_gwas/<trait>_raw.tsv.gz (MDD_raw.tsv.gz, Parkinson_raw.tsv.gz); the script
+# then skips the download.
 SSL_CTX = ssl.create_default_context()
 
 HM3_CANDIDATES = [

@@ -6,12 +6,10 @@
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
 # ============================================================================
 # 09e_magma_postprocess_real.R
-# Picks up the REAL MAGMA .genes.out.txt files (AD_genes.genes.out.txt /
-# SCZ_genes.genes.out.txt) that 09_magma_fuma.R's run_magma_gene() actually
-# produced successfully but then mis-reported as "failed" due to a filename
-# suffix bug (MAGMA v1.10 appends .txt; the wrapper checked for the name
-# without .txt -- now fixed in 09_magma_fuma.R for future runs, but this
-# script avoids re-running the ~30-40 min MAGMA computation a third time).
+# Reads the MAGMA gene results of 09_magma_fuma.R (AD_genes.genes.out.txt,
+# SCZ_genes.genes.out.txt; MAGMA v1.10 adds .txt to the file names), adds gene symbols, and writes
+# AD_gene_pval.tsv, SCZ_gene_pval.tsv and shared_genes.tsv (genes below PVAL_MAGMA for both
+# disorders).
 
 library(data.table)
 source("C:/AD_Schizo/config.R")
@@ -64,8 +62,8 @@ shared_dt <- merge(ad_uniq, scz_uniq, by = "gene")
 fwrite(shared_dt, file.path(res_dir, "shared_genes.tsv"), sep = "\t")
 cat("Saved shared_genes.tsv (", nrow(shared_dt), "genes )\n")
 
-# Comparison against the old Sidak-proxy shared gene list (the 36 genes used
-# throughout the rest of the project / presentation up to now)
+# Comparison with the gene list in shared_gene_analysis/01_shared_genes_annotated.tsv. The labels
+# printed below refer to a list of 36 genes from the Sidak approximation of 09_magma_fuma.R.
 old_shared <- fread(file.path(res_dir, "shared_gene_analysis", "01_shared_genes_annotated.tsv"))$gene
 cat("\n=== Comparison: Sidak-proxy 36 genes vs real MAGMA", length(shared), "genes ===\n")
 cat("In both:        ", length(intersect(old_shared, shared)), "\n")

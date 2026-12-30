@@ -6,13 +6,9 @@
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
 # ============================================================================
 # 14c_gsem_nomhc_sensitivity.R
-# MHC-exclusion sensitivity check for the 5-trait GenomicSEM common-factor
-# model (Step 14b: AD/SCZ/MDD/PD/ASD, M1 1-factor vs M2 2-factor).
-#
-# 2026-06-22: items 02b/03b already confirmed LDSC rg and S-LDSC functional
-# enrichment are robust to MHC exclusion -- but GenomicSEM fits a structural
-# covariance model (CFI/SRMR/factor loadings), a categorically different
-# statistic that wasn't covered by either check. This closes that gap.
+# Repeats the comparison of the GenomicSEM models M1 (one factor) and M2 (two factors) of
+# 14b_gsem_model_comparison.R without the MHC (AD, SCZ, MDD, PD and ASD). 02b and 03b do the same
+# for the genome-wide rg and for S-LDSC.
 #
 # Reuses the existing AD/SCZ noMHC sumstats from 02b_ldsc_rg_sensitivity.sh
 # (same chr6:25-35Mb boundary) and builds matching noMHC versions for
@@ -76,8 +72,7 @@ traits_nomhc <- c(ad_nomhc, scz_nomhc, mdd_nomhc, pd_nomhc, asd_nomhc)
 cat("\n[2/3] GenomicSEM ldsc() (MHC excluded, 5 traits)...\n")
 ldsc_out_nomhc <- ldsc(
   traits          = traits_nomhc,
-  # Corrected 2026-07-26: AD sample.prev previously hardcoded as 87163/762917 (a third,
-  # unrelated AD GWAS's N) -- see 14_multifactor_gsem.R's note. Now sourced from config.R.
+  # Sample sizes of AD and SCZ: config.R; of MDD, PD and ASD: see 14_multifactor_gsem.R
   sample.prev     = c(N_AD_CASE,N_SCZ_CASE,59851,33674,18381)/c(N_AD,N_SCZ,173005,482730,46350),
   population.prev = c(K_AD,K_SCZ,0.15,0.004,0.015),
   ld              = file.path(REF_DIR, "eur_w_ld_chr"),

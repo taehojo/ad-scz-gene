@@ -7,15 +7,13 @@
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
 # ============================================================================
 # 08b_mr_sensitivity.R
-# Follow-up to 08_mr.R: formal MR-Steiger directionality test + leave-one-out (LOO)
-# sensitivity for the SCZ -> AD result, which is the headline significant finding
-# but has Cochran Q=297.9 (P=2.2e-15) heterogeneity. Re-derives the exact same
-# harmonized/Steiger-filtered instrument set 08_mr.R used, then asks:
-#   1) Is the SCZ->AD direction itself well-supported (r2_exposure > r2_outcome,
-#      tested formally, not just per-SNP filtered)?
-#   2) Is the IVW significance (P=0.045) driven by one or a few SNPs?
-# 2026-12-24: added the number of variants left after each step of the instrument selection (both
-# directions), and the AD -> SCZ estimate with the instruments that the per-variant Steiger filter removes.
+# MR-Steiger directionality test and leave-one-out analysis for the SCZ -> AD estimate of 08_mr.R
+# (IVW P = 0.045; Cochran Q = 297.9, P = 2.2e-15), with the same harmonized and Steiger-filtered
+# instruments:
+#   1) Do the instruments together explain more variance in SCZ than in AD?
+#   2) Does the IVW result depend on one or a few variants?
+# The script also writes the number of variants left after each step of the instrument selection
+# (both directions), and the AD -> SCZ estimate without the per-variant Steiger filter.
 
 library(MendelianRandomization)
 library(data.table)
@@ -74,10 +72,9 @@ r2_exp_f <- r2_exp[keep]; r2_out_f <- r2_out[keep]
 cat("Final harmonized + Steiger-filtered IVs:", nrow(exp_sub_f), "\n")
 
 # ── 1) Formal MR-Steiger directionality test (Hemani et al 2017 approach) ─────
-# Aggregate variance explained across instruments (sum of per-SNP r2, the
-# standard MR-Steiger "total r2" approach), then a Fisher-z test for the
-# difference between two INDEPENDENT correlations (exposure GWAS and outcome
-# GWAS use non-overlapping samples here).
+# Variance explained, summed over the instruments, in the exposure and in the outcome, then a
+# Fisher z test for the difference between the two correlations. The test treats the two GWAS as
+# independent samples; possible sample overlap is not taken into account.
 R2_exposure <- sum(r2_exp_f)
 R2_outcome  <- sum(r2_out_f)
 r_exp <- sqrt(min(R2_exposure, 0.999))

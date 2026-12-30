@@ -77,9 +77,8 @@ def get_hg19_window():
     from pyliftover import LiftOver
     chain = ROOT / "reference" / "liftover" / "hg38ToHg19.over.chain.gz"
     if not chain.exists():
-        # fall back to inverting the hg19->hg38 chain's own direction isn't
-        # possible without a proper reverse chain; try the expected filename
-        # variants this project may have downloaded previously.
+        # The reverse chain (hg19 to hg38) cannot be used for this direction; the message only says
+        # whether it is there.
         alt = ROOT / "reference" / "liftover" / "hg19ToHg38.over.chain.gz"
         raise FileNotFoundError(
             f"{chain} not found (only found {alt if alt.exists() else 'neither chain'}); "

@@ -10,14 +10,9 @@
 # LDpred2-auto PRS computation: AD PRS + SCZ PRS
 # Run on: AoU Researcher Workbench (NOT Windows local)
 #
-# CANONICAL METHOD (decided 2026-06-17 audit): this end-to-end bigsnpr script is the
-# documented/described pipeline for the paper's Methods section. 11d_ldpred2_weights.R +
-# 11d_plink2_prs_score.py and 11d_ldpred2_weights.R + 11d_hail_prs_score.py were parallel
-# exploratory implementations (weights exported to plink2/Hail for scoring instead of
-# scoring within bigsnpr) kept for reference but are NOT the reported method -- see their
-# headers. Rationale: doing weight estimation and scoring in one tool avoids an extra
-# allele/strand round-trip through an external file format, which is the most common place
-# this kind of pipeline silently breaks.
+# LDpred2-auto with in-sample LD is the method reported in the paper (Section 2.11). The weights
+# are estimated and applied within bigsnpr, so alleles and strands do not have to be matched
+# again through an external weight file.
 #
 # Prerequisites: 11b (phenotype), 11c (genotype QC) done
 #       upload sumstats: gsutil cp results/prs/ldpred2_input/*.tsv.gz gs://BUCKET/sumstats/
@@ -25,12 +20,9 @@
 #
 # Run: Rscript 11d_aou_ldpred2.R
 #
-# LD: computed in-sample; no external LD reference panel is downloaded.
-# Downloading the external LD reference (Privé/bigsnpr public data, tens of GB) repeatedly
-# crashed the AoU session, so this script uses the bigsnpr-documented alternative of
-# computing LD directly with snp_cor() on the AoU QC'd genotypes (see the Step 2 / 4-1b
-# comments). The only external download is the small genetic-map file used by
-# snp_asGeneticPos() (a few MB per chromosome).
+# LD: computed from the quality-controlled AoU genotypes with snp_cor() (see the comments of
+# Steps 2 and 4-1b). No external LD reference panel (tens of GB) is needed; the only download is
+# the genetic map used by snp_asGeneticPos() (a few MB per chromosome).
 #
 
 # bigsnpr is the core package of this script (not optional) -- install it if missing,
@@ -290,9 +282,7 @@ cat(sprintf("  AD_PRS  — mean=%.4f, SD=%.4f\n",
 cat(sprintf("  SCZ_PRS — mean=%.4f, SD=%.4f\n",
             mean(prs_out$SCZ_PRS, na.rm=TRUE), sd(prs_out$SCZ_PRS, na.rm=TRUE)))
 
-# method tag: record in the output file itself which script produced it
-# (previously this was only in a separate ldpred2_metadata.tsv, so a copy of
-# prs_scores_aou.tsv alone did not show its provenance).
+# method tag: the output file records which script produced it
 prs_out[, method := "ldpred2_bigsnpr"]  # must match CANONICAL_PRS_METHOD
 
 # warn if the existing file was produced by another method (it is still overwritten)

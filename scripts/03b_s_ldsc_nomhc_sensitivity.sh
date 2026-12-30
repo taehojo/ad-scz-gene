@@ -7,29 +7,14 @@
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
 # ============================================================================
 # 03b_s_ldsc_nomhc_sensitivity.sh
-# Sensitivity check for Step 03's headline S-LDSC functional-annotation
-# enrichment claims (AD -> SuperEnhancer/H3K27ac/microglia; SCZ -> FetalDHS/
-# H3K4me1/fetal neuron) -- 2026-06-22: the
-# existing MHC sensitivity (02b) only showed the bivariate rg is robust to
-# MHC exclusion. That does NOT generalize to S-LDSC's functional enrichment
-# conclusions, which are a different statistic and specifically target
-# immune-related annotations -- exactly the kind of signal the MHC region
-# (chr6:25-35Mb) is famous for. AD's MHC association is large and well known,
-# so it's plausible the "AD enriched for immune annotations" finding is
-# substantially or entirely driven by MHC alone, which would be a materially
-# different (more circumscribed) claim than "diffuse genome-wide immune
-# enrichment."
+# Repeats the S-LDSC analysis of 03_s_ldsc.sh without the MHC (chr6:25-35 Mb, GRCh37). Several of
+# the annotations are immune-related and the MHC is associated with both disorders, so this one
+# region could drive their enrichment.
 #
-# Reuses the MHC-excluded sumstats already built by 02b_ldsc_rg_sensitivity.sh
-# (AD_munged_noMHC.sumstats.gz / SCZ_munged_noMHC.sumstats.gz) for methodological
-# consistency -- same MHC boundary (chr6:25-35Mb, GRCh37/hg19), same exclusion
-# method. Everything else (baseline annotations, regression weights, frq files)
-# is identical to 03_s_ldsc.sh -- only the GWAS sumstats fed via --h2 changes.
-# Note: SLDSC_WEIGHTS_PREFIX already points at the standard "weights_hm3_no_MHC"
-# distribution (MHC excluded from regression weights by default, per LDSC's own
-# recommended usage) -- that alone is NOT the same check as this script, since
-# the GWAS sumstats themselves (and thus MHC's actual per-SNP effect sizes)
-# still flow into baseline.results without this script's sumstats swap.
+# Input: the summary statistics without the MHC from 02b_ldsc_rg_sensitivity.sh
+# (AD_munged_noMHC.sumstats.gz, SCZ_munged_noMHC.sumstats.gz). The annotations, regression weights
+# and frequency files are those of 03_s_ldsc.sh. The regression weights (weights_hm3_no_MHC) leave
+# out the MHC in both scripts; here its variants are also removed from the summary statistics.
 set -euo pipefail
 
 source /c/AD_Schizo/config.sh

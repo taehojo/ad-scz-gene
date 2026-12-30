@@ -7,21 +7,14 @@
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
 # ============================================================================
 # 02b_ldsc_rg_sensitivity.sh
-# Sensitivity analyses for the headline AD-SCZ LDSC rg (Step 02), promoted
-# from ad-hoc interactive commands (2026-06-17) into a reproducible script
-# (2026-06-22) -- the noMHC/gencov0only
-# runs existed only as cached .log files with no script ever having produced
-# them, so a clean rerun could not reproduce the numbers already cited in
-# presentation.html. This script regenerates them from scratch and verifies
-# they match.
+# Sensitivity analyses of the genome-wide AD-SCZ rg. The primary estimate has free intercepts
+# (02_ldsc_rg.sh; rg = 0.0777).
 #
-# Two independent sensitivity dimensions:
-#   (a) MHC exclusion -- does the headline rg depend on chr6:25-35Mb (the
-#       same boundary config.R's MHC_BP_START/MHC_BP_END use for LAVA/coloc)?
-#   (b) Intercept constraint -- --no-intercept (headline, h2 intercepts
-#       fixed=1 AND gcov_int fixed=0) vs --intercept-gencov 0,0 (lighter
-#       constraint, h2 intercepts free, only gcov_int fixed=0) vs free
-#       intercept (everything estimated, already produced by 02_ldsc_rg.sh).
+#   (a) MHC excluded (chr6:25-35 Mb, the boundary of config.R that LAVA and coloc also use),
+#       with constrained and with free intercepts.
+#   (b) All variants, constrained intercepts. --no-intercept fixes both h2 intercepts at 1 and
+#       the cross-trait intercept at 0 (run in 02_ldsc_rg.sh; rg = 0.1305).
+#       --intercept-gencov 0,0 fixes only the cross-trait intercept at 0 (rg = 0.1678).
 set -euo pipefail
 
 source /c/AD_Schizo/config.sh
@@ -66,7 +59,7 @@ AD_M="$(win "${AD_SUMSTATS_MUNGED}.sumstats.gz")"
 SCZ_M="$(win "${SCZ_SUMSTATS_MUNGED}.sumstats.gz")"
 LD="$(win "${LD_SCORE_DIR}/")"
 
-# ── 2. rg on MHC-excluded data (no-intercept, same constraint as headline) ──
+# ── 2. rg without the MHC, constrained intercepts (--no-intercept) ────────────
 echo "[2/3] LDSC rg: AD vs SCZ, MHC excluded (no-intercept)..."
 OUT_NOMHC="$(win "${RESULTS_DIR}/ldsc/AD_SCZ_rg_noMHC")"
 if [[ -f "${RESULTS_DIR}/ldsc/AD_SCZ_rg_noMHC.log" ]]; then
@@ -80,12 +73,10 @@ else
         --no-intercept
 fi
 
-# ── 3. rg on full (MHC-included) data, lighter intercept constraint ─────────
-# --intercept-gencov 0,0 fixes only the cross-trait intercept at 0, leaving
-# both h2 intercepts free -- a lighter constraint than --no-intercept (which
-# also fixes both h2 intercepts at 1). Quantifies how much of the headline
-# rg=0.1305 vs free-intercept rg=0.0777 gap is attributable to the h2
-# intercept constraint specifically vs the gcov_int constraint.
+# ── 3. rg with all variants, only the cross-trait intercept fixed ─────────────
+# --intercept-gencov 0,0 fixes the cross-trait intercept at 0 and leaves both h2 intercepts
+# free; --no-intercept also fixes both h2 intercepts at 1. Together with the two runs of
+# 02_ldsc_rg.sh, this run separates the effects of the two constraints.
 echo "[3/3] LDSC rg: AD vs SCZ, gcov_int=0 only (h2 intercepts free)..."
 OUT_GENCOV0="$(win "${RESULTS_DIR}/ldsc/AD_SCZ_rg_gencov0only")"
 if [[ -f "${RESULTS_DIR}/ldsc/AD_SCZ_rg_gencov0only.log" ]]; then
@@ -101,12 +92,7 @@ else
         --out "${OUT_GENCOV0}"
 fi
 
-# ── 4. rg on MHC-excluded data, free intercept (matches the primary estimate's ──
-# specification, promoted 2026-08-06 after the manuscript's primary rg was
-# switched from --no-intercept (0.1305) to free-intercept (0.0777): the noMHC
-# and Kunkle sensitivity checks below had only ever been run against the old
-# --no-intercept primary, leaving the new primary without its own robustness
-# checks. This reruns both under free intercept for consistency.
+# ── 4. rg without the MHC, free intercepts (as in the primary estimate) ───────
 echo "[4/4] LDSC rg: AD vs SCZ, MHC excluded, free intercept..."
 OUT_NOMHC_FREE="$(win "${RESULTS_DIR}/ldsc/AD_SCZ_rg_free_intercept_noMHC")"
 if [[ -f "${RESULTS_DIR}/ldsc/AD_SCZ_rg_free_intercept_noMHC.log" ]]; then

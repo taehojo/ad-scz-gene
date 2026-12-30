@@ -58,7 +58,7 @@ prep_ldpred2 <- function(gz_path, n_eff_fixed, label) {
 
 # ── 1. AD (Bellenguez 2022) ──────────────────────────────────────────────────
 ad_out   <- file.path(OUT_DIR, "AD_ldpred2_input.tsv.gz")
-AD_NEFF  <- 4 * N_AD_CASE * N_AD_CTRL / N_AD   # ≈ 283,247 (corrected 2026-07-16; was ≈382,470 under the old wrong N_AD=788,989)
+AD_NEFF  <- 4 * N_AD_CASE * N_AD_CTRL / N_AD   # 283,145
 
 if (!file.exists(ad_out)) {
   ad <- prep_ldpred2(AD_PREP_GZ, AD_NEFF, "AD")

@@ -9,7 +9,7 @@
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
 # ============================================================================
 # 05_lava_local_rg.R
-# Local genetic correlation using LAVA (replaces rho-HESS: Python 2 only, not Windows-compatible)
+# Local genetic correlation with LAVA
 # LAVA: Local Analysis of [co]Variant Association (Werme et al. 2022)
 # ref.prefix must point to a SINGLE merged plink file (LAVA does not support per-chr prefix natively)
 
@@ -18,7 +18,7 @@ library(data.table)
 
 source("C:/AD_Schizo/config.R")
 ref_dir <- REF_DIR
-res_dir <- file.path(RES_DIR, "lava")   # originally "rho_hess" (legacy name); files were then copied to results/lava/
+res_dir <- file.path(RES_DIR, "lava")
 dir.create(res_dir, showWarnings = FALSE, recursive = TRUE)
 
 cat("=== [05] LAVA local rg start:", format(Sys.time()), "===\n")
@@ -116,10 +116,9 @@ if (file.exists(ldsc_free_log)) {
     if (is.na(gcov_int)) {
       cat("  WARNING: could not parse gcov_int from LDSC log line:", int_lines[3], "\n")
     }
-    # NOTE: gcov_int reflects both sample overlap AND residual population stratification.
-    # For AD (Bellenguez 2022) and SCZ (PGC3 EUR), cohorts are independent — any
-    # gcov_int > 0 likely reflects shared ancestry structure, not actual sample overlap.
-    # Using it as a sample overlap correction may slightly over-correct LAVA local rg.
+    # gcov_int can reflect sample overlap (the two GWAS may share controls) and residual
+    # population stratification. Using all of it as sample overlap may slightly over-correct the
+    # local rg.
     if (!is.na(gcov_int)) {
       cat("  Cross-trait LDSC intercept (gcov_int):", gcov_int, "\n")
       # Write LAVA sample overlap file — LAVA expects a square covariance MATRIX

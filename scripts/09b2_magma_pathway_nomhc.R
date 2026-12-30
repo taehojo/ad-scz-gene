@@ -7,8 +7,8 @@
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
 # ============================================================================
 # 09b2_magma_pathway_nomhc.R
-# MHC-exclusion sensitivity: remove the chr6 HLA genes from the shared genes (shared_genes.tsv, 29 genes from real MAGMA)
-# and re-run the GO/KEGG enrichment -> compare with the original result
+# Repeats the GO/KEGG enrichment without the five shared genes on chr6, all in the MHC, and
+# compares it with the result for all 29 shared genes (shared_genes.tsv)
 #
 # Run: Rscript C:/AD_Schizo/scripts/09b2_magma_pathway_nomhc.R
 
@@ -134,10 +134,8 @@ compare_results(res_full, res_nomhc, "GO_MF")
 compare_results(res_full, res_nomhc, "KEGG")
 
 # ── Save results ────────────────────────────────────────────────────────────────
-# Always delete files from a previous run first: if a new run has zero significant terms,
-# fwrite() is never called, and an old result file (built from a different gene list)
-# would otherwise remain and look current (the same bug was first found and fixed in
-# 09b_magma_shared_gene_analysis.R and propagated here on 2026-06-22).
+# Files of a previous run are deleted first: fwrite() is not called when no term is significant,
+# and the old file would then stay.
 for (nm in c("nomhc_GO_BP", "nomhc_GO_MF", "nomhc_KEGG")) {
   old_f <- file.path(out_dir, paste0(nm, ".tsv"))
   if (file.exists(old_f)) file.remove(old_f)

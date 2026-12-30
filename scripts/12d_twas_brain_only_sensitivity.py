@@ -8,19 +8,11 @@
 """
 12d_twas_brain_only_sensitivity.py
 
-Added 2026-08-03. An internal audit found that scripts/12a_twas_spredixcan.py's
-S-PrediXcan FDR/shared-gene computation (the source of the manuscript's "124
-shared TWAS genes" figure) was run across ALL_TISSUES = BRAIN_TISSUES +
-["Whole_Blood"] (14 tissues total), while Methods (Section 2.6) describes the
-analysis as "across 13 GTEx v8 brain tissues" -- Whole_Blood is not a brain
-tissue and was never mentioned in Methods. This script recomputes the
-S-PrediXcan FDR/shared-gene/hypergeometric-enrichment numbers restricted to
-the stated 13 brain tissues only, reusing the already-computed per-tissue
-S-PrediXcan output (results/twas/spredixcan_all.tsv.gz) -- no need to rerun
-the prediction models themselves. S-MultiXcan's 87-shared-gene figure is
-already brain-tissue-only by construction (scripts/12a's model_dbs list for
-S-MultiXcan was always restricted to BRAIN_TISSUES) and is unaffected; this
-script does not touch it.
+S-PrediXcan results for the 13 GTEx v8 brain tissues, the analysis reported in the paper
+(Sections 2.6 and 3.7). The S-PrediXcan run of 12a_twas_spredixcan.py also includes whole blood
+and computes FDR over all 14 tissues. This script takes the rows of the 13 brain tissues from
+results/twas/spredixcan_all.tsv.gz and computes FDR, the shared genes and the hypergeometric test
+again. S-MultiXcan in 12a uses only the brain tissues, so its results stay as they are.
 
 2026-12-24: counts after the correction of the variant IDs in 12a (before it in brackets):
 144 shared genes in the 13 brain tissues (105), 167 with whole blood (124), 115 for S-MultiXcan (87).
@@ -127,11 +119,10 @@ out = pd.concat(rows).sort_values(["gene", "trait"])
 out.to_csv(f"{RESULTS}/twas_shared_genes_brain_only_sensitivity.tsv", sep="\t", index=False)
 print(f"\nSaved: twas_overlap_hypergeometric_brain_only_sensitivity.tsv, twas_shared_genes_brain_only_sensitivity.tsv")
 
-# ── Canonical files used downstream (added for the code release) ──────────────
+# ── Files used downstream ─────────────────────────────────────────────────────
 # The 13-brain-tissue analysis above is the one reported in the paper (144 shared genes;
-# Section 3.7, Table S2). On 2026-08-03 its outputs were copied by hand to the canonical
-# file names used for the tables; this block does the same
-# so that no manual step is needed. Run order: 12a -> 12c -> 12d.
+# Section 3.7, Table S2). This block writes it to the file names that the tables and the later
+# scripts use. Run order: 12a -> 12c -> 12d.
 #   twas_shared_genes.tsv           = the brain-only shared-gene table written above
 #   twas_overlap_hypergeometric.tsv = S-PrediXcan row from this script (brain-only)
 #                                     + S-MultiXcan row from 12c (brain-only by construction)

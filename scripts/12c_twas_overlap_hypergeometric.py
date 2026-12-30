@@ -7,15 +7,11 @@
 # ============================================================================
 """
 12c_twas_overlap_hypergeometric.py
-Tests whether the AD-FDR<5% x SCZ-FDR<5% gene-set overlap (the "shared TWAS
-genes" count; 167 with whole blood and 115 for S-MultiXcan) is more than expected by
-chance. Reuses the exact same per-trait significant-gene definition already
-used everywhere else in this project (scripts/12a_twas_spredixcan.py: a gene
-counts as significant if ANY of its per-tissue rows has fdr<0.05, where fdr is
-BH-corrected once across the full per-tissue x gene p-value distribution --
-not recomputed here) so the 167/115 counts reproduce exactly, then adds a
-hypergeometric enrichment test on top, against a background restricted to
-genes tested in BOTH traits.
+Tests whether the number of genes with FDR < 5% in the TWAS of both AD and SCZ (167 with whole
+blood; 115 for S-MultiXcan) is larger than expected by chance. For S-PrediXcan, a gene counts as
+significant for a trait if any of its tissue rows in the output of 12a_twas_spredixcan.py has
+fdr < 0.05 (Benjamini-Hochberg over all gene-tissue tests of that trait). The hypergeometric test
+uses the genes tested in both traits as background.
 
 2026-12-24: the counts were 124 and 87 before the variant IDs were corrected in 12a.
 """

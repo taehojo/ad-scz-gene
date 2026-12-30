@@ -99,7 +99,7 @@ pc_cols <- intersect(paste0("pc", 1:N_PCS), names(dat))
 # PC standardisation: the raw PCs in ancestry_preds.tsv differ greatly in scale
 # (PC1 has far larger variance than PC10). Scaling them to unit variance, like PRS_z,
 # makes coefficients comparable and avoids numerical instability in likelihood-based
-# models such as Cox (the cause of the HR~1e-26/1e19 artefact first seen in 11g).
+# models such as Cox.
 for (pc in pc_cols) dat[, (pc) := as.numeric(scale(get(pc)))]
 pc_formula <- if (length(pc_cols) > 0) {
   paste("+", paste(pc_cols, collapse = " + "))

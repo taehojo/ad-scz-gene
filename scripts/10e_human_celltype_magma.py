@@ -5,7 +5,7 @@
 # Main outputs: results/sc_ldsc/R1_human_hpa_magma_celltype.tsv
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
 # ============================================================================
-"""10e_human_celltype_magma.py  (R1 revision, Reviewer #1 comment 8; 2026-12-10)
+"""10e_human_celltype_magma.py
 
 Human single-cell reference for the cell-type analysis. The primary S-LDSC analysis used
 mouse (Zeisel 2018 / Bryois 2020) marker sets; here we test human brain cell types from the

@@ -6,11 +6,11 @@
 # Main outputs: rev_01/02/03_*_export.tsv
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
 # ============================================================================
-# 11i_aou_revision_analyses.R  (ADJ R1 revision, Reviewer #1 comment 7; written 2026-12-09)
+# 11i_aou_revision_analyses.R
 #
 # Prereq: 11b (phenotype_aou.tsv), 11b2 (revision/phenotype_revision_extra.tsv),
-#         11d (prs_scores_aou.tsv). Run 11e/11g/11h as before for the canonical numbers;
-#         this script adds what the reviewer asked for:
+#         11d (prs_scores_aou.tsv). The other AoU analyses are in 11e, 11g and 11h; this script
+#         adds:
 #   (1) descriptives: age distributions, sex, EHR coverage, F25 counts, control eligibility
 #   (2) logistic self/cross prediction with 95% CI + narrower-definition sensitivities
 #   (3) Cox with age timescale, delayed entry (left truncation at first EHR visit),
