@@ -45,7 +45,7 @@ OUT = Path(f"{BASE}/results/mapt_r1")
 LO, HI = 43_500_000, 44_950_000                  # GRCh37, the inversion window of 13k
 TAG = "rs8070723"
 TOP = ["rs4510068", "rs7225002", "rs2532240", "rs2696466"]
-LEADS = ["rs382362"]                             # second lead SNP of Table 2
+LEADS = ["rs382362"]                             # second lead SNP of Table 3
 PALINDROMIC = ({"A", "T"}, {"C", "G"})
 sys.stdout.reconfigure(encoding="utf-8")
 

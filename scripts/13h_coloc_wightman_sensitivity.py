@@ -1,6 +1,6 @@
 # ==== AD-SCZ shared genetic architecture -- analysis code (ADJ-D-26-02921, R1) ====
-# Stage 06 (Colocalization): colocalization with the Wightman 2021 AD GWAS at the loci of Table 2
-# Manuscript: Sec 2.12, 3.5; Table 2, Table S15
+# Stage 06 (Colocalization): colocalization with the Wightman 2021 AD GWAS at the loci of Table 3
+# Manuscript: Sec 2.12, 3.5; Table 3, Table S15
 # Run on: Local (Windows; Python)
 # Main outputs: results/coloc/coloc_wightman_sensitivity_17q21.tsv, results/coloc/coloc_wightman_table2_loci.tsv
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
@@ -8,7 +8,7 @@
 """
 13h_coloc_wightman_sensitivity.py
 
-Sensitivity to the AD GWAS: re-run colocalization at every locus of Table 2 using
+Sensitivity to the AD GWAS: re-run colocalization at every locus of Table 3 using
 Wightman et al. 2021 (excl. UKB + 23andMe), a partially independent AD GWAS, instead of
 Bellenguez 2022 -- reuses this study's existing SCZ data (Trubetskoy 2022, PGC3) unchanged.
 
@@ -20,11 +20,11 @@ hg19 SCZ) -- match directly on hg19 chr:pos:alleles.
 Windows (R1, 2026-12-15; gene-centered window corrected 2026-12-22, see 13a). The first
 row of the output is the gene-centered window of 13a. The next rows are the lead-SNP-centered
 windows of the genome-wide scan (script 06; +-500 kb around the chr17q21.31 lead SNPs of
-Table 2), read from results/susie_coloc/coloc_H4_candidates.tsv in GRCh37 positions. The
+Table 3), read from results/susie_coloc/coloc_H4_candidates.tsv in GRCh37 positions. The
 primary result (PP.H4=0.88-0.93) was obtained in these windows, so they are the windows on
 which this check can be compared with it.
 
-All loci of Table 2 (R1, 2026-12-24). The check was first run at chr17q21.31 only. It now
+All loci of Table 3 (R1, 2026-12-24). The check was first run at chr17q21.31 only. It now
 covers the +-500 kb window of every lead SNP with PP.H4 > 0.5 in the genome-wide scan
 (coloc_H4_candidates.tsv), with the same reading, merge and formula, and also gives PP.H4 at
 p12 = 1e-6 and 5e-5 (output coloc_wightman_table2_loci.tsv). The chr17q21.31 rows are written
@@ -94,7 +94,7 @@ def get_hg19_window():
 
 def read_candidates():
     """The lead SNPs with PP.H4 > 0.5 in the genome-wide scan (script 06) and their +-500 kb
-    windows in GRCh37 (Table 2)."""
+    windows in GRCh37 (Table 3)."""
     cand = pd.read_csv(ROOT / "results" / "susie_coloc" / "coloc_H4_candidates.tsv", sep="\t")
     cand["chr"] = cand["chr"].astype(str)
     return cand.sort_values(["chr", "locus_start"], key=lambda c: c.astype(int))
@@ -166,7 +166,7 @@ def coloc_window(name, start_hg19, end_hg19, region, chrom=CHROM, rsids=None):
 
 
 def table2_rows(cand, regions):
-    """The check at every lead SNP of Table 2, next to the primary result (Bellenguez AD GWAS)."""
+    """The check at every lead SNP of Table 3, next to the primary result (Bellenguez AD GWAS)."""
     rows = []
     for r in cand.itertuples():
         start, end = int(r.locus_start), int(r.locus_stop)
@@ -216,7 +216,7 @@ def main():
     table2 = table2_rows(cand, regions)
     table2.to_csv(RESULTS / "coloc_wightman_table2_loci.tsv", sep="\t", index=False)
     print("\n" + "=" * 70)
-    print("COLOCALIZATION (Wightman 2021 AD, excl. UKB+23andMe) at the lead SNPs of Table 2")
+    print("COLOCALIZATION (Wightman 2021 AD, excl. UKB+23andMe) at the lead SNPs of Table 3")
     print("=" * 70)
     show = ["lead_snp", "chr", "n_snps", "min_P_AD", "min_P_SCZ", "PP.H0", "PP.H1", "PP.H2", "PP.H3", "PP.H4",
             "PP.H4_p12_1e-06", "PP.H4_p12_5e-05", "PP.H4_primary", "PP.H4_AD_with_itself"]

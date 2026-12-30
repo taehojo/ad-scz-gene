@@ -3,7 +3,7 @@
 # R1 note (2026-12-15): the block file is now set in config.R (LD_BLOCK_FILE) and must be
 #   GRCh37, the build of the reference panel. The runs reported up to R1 used
 #   reference/hess/hess_loci.bed, which holds GRCh38 block boundaries (MacDonald et al. 2022).
-# Manuscript: Sec 2.2, 3.3; Table 3
+# Manuscript: Sec 2.2, 3.3; Table 1
 # Run on: Local (Windows; R 4.5.3)
 # Main outputs: results/lava/LAVA_local_rg_all.tsv, LAVA_univ.tsv
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.

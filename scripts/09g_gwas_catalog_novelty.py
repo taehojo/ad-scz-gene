@@ -1,6 +1,6 @@
 # ==== AD-SCZ shared genetic architecture -- analysis code (ADJ-D-26-02921, R1) ====
 # Stage 09 (Gene-based association (MAGMA)): Assigns the prior-evidence tiers of the 29 shared genes from the GWAS Catalog (2026-06-22 release)
-# Manuscript: Sec 2.3, 3.4; Table 4; Table S6
+# Manuscript: Sec 2.3, 3.4; Table 2; Table S6
 # Run on: Local (Windows; Python)
 # Main outputs: results/magma/shared_gene_analysis/gwas_catalog_novelty*.tsv
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
@@ -34,7 +34,7 @@ C16orf92 of FIMP1 and gave SPPL2C a tier for P=6.7e-8. The tiers are now written
 
 Outputs (results/magma/shared_gene_analysis/)
   gwas_catalog_novelty.tsv                      counts and tiers per gene
-  gwas_catalog_novelty_TIERED_2026-12-24.tsv    tiers with their sources (Table 4, Table S6)
+  gwas_catalog_novelty_TIERED_2026-12-24.tsv    tiers with their sources (Table 2, Table S6)
   gwas_catalog_novelty_ENTRIES_2026-12-24.tsv   every matching entry, counted or not, with the reason
 """
 import csv
