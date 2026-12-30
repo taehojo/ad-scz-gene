@@ -1,6 +1,6 @@
 {
   "_comment": "Shared constants for the AoU analyses (Python scripts). Same study parameters as config_aou.R.",
-  "_comment_N_AD": "Corrected 2026-07-16: N_AD is the Bellenguez et al. 2022 Stage I discovery meta-analysis (the actual genome-wide summary statistics used), not the paper's abstract-level combined Stage I+II total (788,989/111,326/677,663) — see config.R for full provenance note.",
+  "_comment_N_AD": "AD: Stage I of Bellenguez et al. 2022, the part with public genome-wide summary statistics (see config.R).",
 
   "N_AD":       487511, "N_AD_CASE":   85934, "N_AD_CTRL":  401577,
   "N_SCZ":      130644, "N_SCZ_CASE":  53386, "N_SCZ_CTRL":  77258,
