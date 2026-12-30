@@ -6,23 +6,17 @@
 # Run order and inputs: see README.md and MANIFEST.tsv at the repository root.
 # ============================================================================
 # 09f_magma_geneset_competitive.R
-# Competitive MAGMA gene-set analysis (--gene-set) against full per-gene
-# Z-statistics, as opposed to post-hoc ORA on the small (29-gene) significant
-# subset (09b_magma_shared_gene_analysis.R). ORA only has power over a tiny
-# selected gene list; a competitive test uses every gene's association
-# strength directly and isn't limited by that selection step. This was a
-# genuine gap identified by a 2026-06-22 process audit -- no script in this
-# project previously ran MAGMA's own --gene-set mode.
+# MAGMA competitive gene-set test against KEGG pathways, run separately for AD and SCZ.
+# It uses the gene-level Z-statistics of all tested genes. The over-representation analysis
+# of the 29 shared genes is in 09b_magma_shared_gene_analysis.R.
 #
-# Builds a KEGG gene-set file (Entrez ID per line, MAGMA's required format)
-# from KEGGREST/org.Hs.eg.db (already installed; no new downloads needed
-# beyond what KEGGREST fetches live from KEGG's REST API), runs MAGMA
-# --gene-set on AD and SCZ separately using the already-computed
-# AD_genes.genes.raw / SCZ_genes.genes.raw (no need to redo the SNP-level
-# gene test), then intersects the two gene-set result tables to ask: which
-# KEGG pathways are independently competitive-test significant in BOTH AD
-# and SCZ -- a higher-powered, selection-bias-free analogue to the ORA-based
-# "shared pathway" claims elsewhere in this project.
+# Steps:
+#   1. Build the gene-set file (one KEGG pathway per line, Entrez gene IDs) with KEGGREST.
+#      Pathways with fewer than five genes are left out.
+#   2. Run MAGMA (--gene-results with --set-annot) on AD_genes.genes.raw and
+#      SCZ_genes.genes.raw, which 09_magma_fuma.R writes.
+#   3. Apply the Bonferroni correction and list the pathways that are significant in each
+#      trait and in both.
 
 source("C:/AD_Schizo/config.R")
 library(data.table)
